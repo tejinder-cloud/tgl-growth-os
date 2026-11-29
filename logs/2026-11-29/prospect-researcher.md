@@ -1,0 +1,29 @@
+### Run — 09:30 IST (Chennai · hospitals)
+- **Scheduled Pair:** Chennai × hospitals
+- **Rubric:** v2 (qualified at 65 or above, benched from 50)
+- **Qualified Accounts:** 10 / 20
+- **Benched This Run (saved with status bench):** 2 (2 verified in the prospects table)
+- **Benched Re-score (v2, before discovery):** 0 eligible · 0 promoted · 0 still benched · 0 rejected · 0 not probed
+- **Dim 4 Probes (gemini):** 13 completed · 0 failed · 0 skipped at daily cap · 0 skipped, engine unavailable · probe spend $0.1367 USD
+- **Validator Funnel:**
+  - Raw Candidates (Places API): 60 (from 4 searches; 46 needed no separate details call)
+  - Live DNS Passed: 38 (Failed: 12)
+  - Playbook C Disqualified (Enterprise Chains): 10
+  - Place Details Enriched: 14 (Failed: 0)
+  - Email Verified via Hunter: 0
+  - Published Business Email (own website): 25
+  - Places Phone Verified (Owner-Run <50 staff only): 0
+  - Contact Unverified / Dropped: 13
+  - Fit Score >= 65: 10 (Sub-cutoff: 15, of which benched: 2, Not probed: 0)
+  - Write Gate Validated: 10 (Rejected: 0)
+- **Places API Daily Quota:** 18 / 95 calls
+- **Estimated Run Cost:** $0.0321 USD
+- **Review Card:** Not posted (Slack dispatch unavailable or skipped)
+
+#### Standup Contribution (18:00 IST):
+- **Did:** Sourced and qualified 10 accounts for Door AEO in Chennai (hospitals) with avg fit score 78.5 (Shortfall of 10 accounts: 60 candidates discovered via Places, 38 DNS alive, 10 disqualified by Playbook C, 14 Place Details enriched, 0 email verified via Hunter, 0 owner phones, 10 scored >= 65, 2 benched); Places API quota: 18/95 calls; Dim 4 probes: 13 ($0.1367).
+- **Blocked:** None.
+- **Need from the Architect:** Architect review on the daily approval card in #revenue.
+- **Next:** Next pair in rotation: Kochi · cosmetic_dental.
+
+
