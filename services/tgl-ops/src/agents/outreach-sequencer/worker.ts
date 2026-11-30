@@ -54,6 +54,8 @@ export interface TickPorts {
   listDue: (now: Date) => Promise<DueTouch[]>;
   /** Touches already sent (or dry-run) since IST midnight. */
   countToday: (now: Date) => Promise<number>;
+  /** First emails (touch 1) actually sent today, IST. Used to keep the first-email slots honest across ticks. */
+  countFirstToday?: (now: Date) => Promise<number>;
   /** Build the message, attach the one-pager on the one-pager touch, send through GHL when mode is live, persist state. */
   execute: (item: DueTouch, mode: SendMode) => Promise<ExecuteResult>;
   /** Post a plain-text line to #alerts. */
@@ -152,7 +154,7 @@ export async function runTick(ports: TickPorts): Promise<TickSummary> {
   if (due.length === 0) return { ...base, sentToday, ran: true, reason: "nothing_due" };
   if (remaining === 0) return { ...base, sentToday, due: due.length, deferredByCap: due.length, ran: true, reason: "cap_reached" };
 
-  const batch = due.slice(0, remaining);
+  const batch = splitBatch(due, remaining, firstEmailSlots(ports.env), ports.countFirstToday ? await ports.countFirstToday(now) : 0);
   const outcomes: TickOutcome[] = [];
 
   for (const item of batch) {
@@ -242,4 +244,33 @@ export function guardedCap(env: NodeJS.ProcessEnv, now: Date, health: SendHealth
       ? `${health.bounced} bounce${health.bounced === 1 ? "" : "s"} in ${health.sent} emails over the last 7 days (${Math.round(rate * 1000) / 10}%, the limit is under 3%)`
       : "";
   return reason ? { cap: previous, held: reason } : { cap: scheduled };
+}
+
+
+/**
+ * Slots kept each day for first emails (Architect, 30 Nov 2026): follow-ups had taken every slot since 26 Nov
+ * while approved businesses queued. Default 2; OUTREACH_FIRST_EMAIL_SLOTS overrides (0 turns it off).
+ */
+export function firstEmailSlots(env: NodeJS.ProcessEnv = process.env): number {
+  const n = Number.parseInt((env.OUTREACH_FIRST_EMAIL_SLOTS || "").trim(), 10);
+  return Number.isFinite(n) && n >= 0 ? Math.min(n, 50) : 2;
+}
+
+/**
+ * Today's batch from a list already sorted follow-ups first. First emails get up to their slots (less any first
+ * emails already sent today); follow-ups get the rest; a share one side cannot use goes to the other. Pure.
+ */
+export function splitBatch<T extends { touch: number }>(sorted: T[], remaining: number, slots: number, firstSentToday: number): T[] {
+  if (remaining <= 0) return [];
+  const follow = sorted.filter((d) => d.touch !== 1);
+  const first = sorted.filter((d) => d.touch === 1);
+  const firstShare = Math.min(Math.max(0, slots - firstSentToday), first.length, remaining);
+  const followCount = Math.min(follow.length, remaining - firstShare);
+  const firstCount = Math.min(first.length, remaining - followCount);
+  return [...follow.slice(0, followCount), ...first.slice(0, firstCount)];
+}
+
+/** How many businesses to add to the sequence now: only enough to keep the first-email queue at its daily slots. */
+export function enrolRoom(slots: number, waitingFirst: number, cap: number): number {
+  return Math.max(0, Math.min(cap, slots - waitingFirst));
 }

@@ -9,11 +9,11 @@ import { suggestReply, handleSuggestedReplyAction, draftReply } from "./agents/o
 const AUDIT: any = { visibility_percent: 0, mentions: 0, total_queries: 15, mentions_by_engine: { gemini: 0, chatgpt: 0, perplexity: 0 }, top_competitors: ["The Smile Designers"], top_cited_domains: ["justdial.com"], audited_at: "2026-11-26T05:30:00Z", competitor_mentions: { "The Smile Designers": 6 }, weakest_query: "Best dental clinic in Chandigarh Tricity", weakest_competitor: "The Smile Designers" };
 
 async function main() {
-  // 1. Follow-ups take the daily slots before first emails.
+  // 1. Follow-ups take the daily slots before first emails (with first-email slots off; see test-first-slots.ts).
   const sent: number[] = [];
   await runTick({
     now: () => new Date("2026-11-27T04:00:00Z"),
-    env: { OUTREACH_LIVE: "1", OUTREACH_DAILY_SEND_CAP: "2" } as any,
+    env: { OUTREACH_LIVE: "1", OUTREACH_DAILY_SEND_CAP: "2", OUTREACH_FIRST_EMAIL_SLOTS: "0" } as any,
     countToday: async () => 0,
     listDue: async () => [
       { prospectId: "new1", company: "A", touch: 1, channel: "Email", dueAt: "2026-11-25T04:00:00Z" },
