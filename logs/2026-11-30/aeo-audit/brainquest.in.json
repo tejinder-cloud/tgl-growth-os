@@ -1,0 +1,1016 @@
+{
+  "brand": {
+    "name": "BrainQuest Science Academy",
+    "primaryDomain": "brainquest.in",
+    "domains": [
+      "brainquest.in"
+    ],
+    "variants": [
+      "BrainQuest Science Academy",
+      "brainquest"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-11-30T05:32:20.868Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "ALLEN Career Institute": 5,
+      "Aakash Institute": 6,
+      "PW Vidyapeeth": 4,
+      "Physics Wallah": 5,
+      "SPIPA": 5,
+      "DICS": 5,
+      "Delhi Institute for Civil Services": 6,
+      "Liberty Career Academy": 3,
+      "Chahal Academy": 6,
+      "Endeavor Careers": 5,
+      "Endeavor": 2,
+      "T.I.M.E": 4,
+      "IMS Learning Resources": 1,
+      "Career Launcher": 4,
+      "Navkar Institute": 5,
+      "J.K. Shah Classes": 5,
+      "Kanan International": 4,
+      "LegalEdge": 1,
+      "Allen": 5,
+      "Aakash": 6,
+      "IMS Ahmedabad": 2,
+      "Jamboree Education": 1,
+      "Bothra Classes": 1,
+      "T.I.M.E. Ahmedabad": 1,
+      "Kanan Prep": 1,
+      "Rao Consultants": 3,
+      "Career Point": 2,
+      "IMS Learning": 1,
+      "Pyramid Overseas": 1,
+      "Jamboree": 1
+    },
+    "citationDomains": {
+      "instiwise.com": 3,
+      "gokalki.com": 4,
+      "eahmedabad.in": 2,
+      "onlinecoaching4u.in": 1,
+      "tuition.in": 2,
+      "bodhdisha.com": 4,
+      "justdial.com": 5,
+      "indianyellowpages.com": 2,
+      "drasticcoaching.com": 1,
+      "threebestrated.in": 2,
+      "collegedunia.com": 5,
+      "quora.com": 1,
+      "youtube.com": 1,
+      "aakash.ac.in": 1,
+      "bothraclasses.com": 1,
+      "dics.co": 2,
+      "ahmedabad.careerpoint.ac.in": 2,
+      "toppersacademy.app": 1,
+      "chanakyacoachingcenter.com": 1,
+      "entrancecoaching.com": 1,
+      "shiksha.com": 1,
+      "swecvisaconsultant.com": 1,
+      "gurukulgalaxy.com": 1,
+      "collegedekho.com": 1,
+      "whataftercollege.com": 1,
+      "linkedin.com": 1,
+      "careerlauncherahmedabad.com": 1,
+      "academycheck.com": 1
+    },
+    "totalCostUsd": 0.094,
+    "totalCostInr": 8.71
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "Aakash Institute",
+    "winningCompetitorCount": 6,
+    "topCitationGap": "justdial.com",
+    "formattedText": "BrainQuest Science Academy was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name BrainQuest Science Academy in any of the 5 questions. Aakash Institute was named most often instead, in 6 of 15 answers. The questions where BrainQuest Science Academy did worst: \"Best coaching institute in Ahmedabad\" (0 of 3 assistants named BrainQuest Science Academy); \"Top coaching institute near me in Ahmedabad\" (0 of 3 assistants named BrainQuest Science Academy)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Ahmedabad",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one “best” coaching institute for every student—it depends on the exam or subject. For JEE/NEET , compare ALLEN, Aa..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Ahmedabad",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "“Best” depends on the subject and your area. For JEE/NEET , ALLEN and Aakash are among the established Ahmedabad options; local..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Ahmedabad has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one clear “best” coaching institute in Ahmedabad—the right choice depends on the exam. For JEE/NEET, Career Point A..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Ahmedabad and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "Coaching fees in Ahmedabad vary a lot by exam and course length . As a rough guide: - School tuition: about ₹2,500–₹6,000 per s..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Ahmedabad should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one trustworthy “best” institute for every student—it depends on the exam or subject . For JEE/NEET, Ahmedabad opti..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Ahmedabad",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "“Best” depends on what you’re preparing for. Which course or exam do you mean—**JEE/NEET, UPSC/GPSC, CAT, IELTS, CA, or something else**? Tell me your area in Ahmedabad too, and I can suggest options to compare.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [],
+      "costUsd": 0.000532
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Ahmedabad",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because the “best” coaching institute depends heavily on the specific exam or career path you are pursuing, here is a breakdown of the top-rated and most reputable coaching institutes in Ahmedabad categorized by field:\n\n---\n\n### 1. Engineering & Medical Entrances (JEE Main/Advanced & NEET)\n* **Allen Career Institute:** (Branches: Navrangpura, S.G. Highway, Chandkheda, Maninagar)\n  * Widely considered the market leader in Ahmedabad for JEE and NEET preparation with comprehensive study material and consistent top ranks.\n* **Aakash Institute:** (Branches: Navrangpura, Maninagar, Chandkheda)\n  * Highly reputed, especially for medical entrance (NEET) coaching, with experienced faculty and regular testing modules.\n* **PW Vidyapeeth (Physics Wallah):**\n  * A fast-growing, budget-friendly offline center providing quality test preparation for both JEE and NEET.\n* **Resonance / FIITJEE:**\n  * Known for rigorous training and test series specifically geared toward JEE Advanced.\n\n---\n\n### 2. Civil Services (UPSC & GPSC)\n* **SPIPA (Sardar Patel Institute of Public Administration):**\n  * A premier Gujarat government-run institute. Admission is through a competitive entrance exam, and it offers unmatched infrastructure and mentorship for UPSC aspirants.\n* **Delhi Institute for Civil Services (DICS):** (Navrangpura)\n  * Well-known for UPSC and GPSC foundation batches, structured test series, and bilingual study modules (English and Gujarati).\n* **Liberty Career Academy:**\n  * One of Gujarat’s oldest and largest institutes for GPSC (Class 1, 2, and 3), Talati, and other state government recruitment exams.\n* **Chahal Academy:**\n  * Offers structured, small-batch UPSC and GPSC mentorship with decent answer-writing guidance.\n\n---\n\n### 3. Management Entrances (CAT, CMAT, XAT)\n* **Endeavor Careers:** (CG Road, Navrangpura)\n  * Founded in Ahmedabad, Endeavor has a deep local presence and strong track record for CAT, CMAT, and IPMAT prep.\n* **T.I.M.E. (Triumphant Institute of Management Education):** (Navrangpura)\n  * Renowned nationally for its AIMCAT test series and comprehensive CAT preparation.\n* **IMS Learning Resources:**\n  * Offers strong mentoring, high-quality mocks, and personalized GD/PI/WAT preparation.\n* **Career Launcher (CL):**\n  * Strong for CAT, IPMAT, and Law entrance exams (CLAT).\n\n---\n\n### 4. Chartered Accountancy & Commerce (CA, CS, CMA)\n* **Navkar Institute:** (Navrangpura / CG Road)\n  * The premier commerce institute in Gujarat. It dominates CA Foundation, Inter, and Final preparation and regularly produces all-India rankers.\n* **J.K. Shah Classes:**\n  * National presence with strong faculty for CA and CS aspirants.\n\n---\n\n### 5. Study Abroad & English Proficiency (IELTS, TOEFL, GRE, GMAT)\n* **Kanan International:**\n  * One of the largest institutes in Gujarat for IELTS, visa counseling, and overseas education.\n* **IDP Education / Canam Consultants:**\n  * Top choices for authorized test booking, IELTS coaching, and university applications.\n* **Endeavor Careers:**\n  * Excellent for quantitative and verbal training required for GRE and GMAT.\n\n---\n\n### 6. Law Entrance (CLAT, AILET)\n* **Career Launcher (LST - Law School Tutorials):**\n  * Dedicated curriculum for national law university entrances.\n* **LegalEdge:**\n  * Highly regarded specifically for CLAT preparation and all-India test series.\n\n---\n\n### Tips Before Enrolling:\n1. **Attend Demo Classes:** Most institutes in hubs like **Navrangpura, CG Road, and SG Highway** provide 2–3 free trial sessions.\n2. **Review Recent Local Results:** Check the track record specifically from the Ahmedabad center, not just national marketing results.\n3. **Faculty Continuity:** Ask whether the permanent faculty teaches the full batch or if guest lecturers rotate frequently.\n4. **Batch Size:** Ensure the student-to-teacher ratio allows for personal doubt-clearing sessions.\n\n***\n\n*If you are preparing for a specific exam or field (e.g., CAT, UPSC, NEET, or Study Abroad), feel free to specify so you can get more targeted recommendations.*",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "ALLEN Career Institute",
+          "Aakash Institute",
+          "PW Vidyapeeth",
+          "Physics Wallah",
+          "SPIPA",
+          "DICS",
+          "Delhi Institute for Civil Services",
+          "Liberty Career Academy",
+          "Chahal Academy",
+          "Endeavor Careers",
+          "Endeavor",
+          "T.I.M.E",
+          "IMS Learning Resources",
+          "Career Launcher",
+          "Navkar Institute",
+          "J.K. Shah Classes",
+          "Kanan International",
+          "LegalEdge"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.006901
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Ahmedabad",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one “best” coaching institute for every student—it depends on the exam or subject. For **JEE/NEET**, compare **ALLEN, Aakash, and FIITJEE**; for **UPSC/GPSC**, consider **Samarthya IAS, Delhi Institute for Civil Services, or Chahal Academy**; and for **CAT/GMAT**, look at **Logic Academy or Career Launcher**.[1][3][4][10]\n\nBefore enrolling, visit a nearby branch and compare the specific faculty, batch size, recent results, fees, and demo classes. Which exam or subject are you preparing for?",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Allen",
+          "Aakash",
+          "Delhi Institute for Civil Services",
+          "Chahal Academy",
+          "Career Launcher"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "instiwise.com",
+          "url": "https://instiwise.com/ahmedabad/coaching",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/ahmedabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "eahmedabad.in",
+          "url": "https://www.eahmedabad.in/subcategories/coaching.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "onlinecoaching4u.in",
+          "url": "https://www.onlinecoaching4u.in/coaching-ahmedabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tuition.in",
+          "url": "https://www.tuition.in/ahmedabad/best-coaching-centers/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bodhdisha.com",
+          "url": "https://bodhdisha.com/coaching-in-ahmedabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Ahmedabad/Coaching-Centers/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indianyellowpages.com",
+          "url": "https://www.indianyellowpages.com/ahmedabad/coaching-classes.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drasticcoaching.com",
+          "url": "https://drasticcoaching.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "threebestrated.in",
+          "url": "https://threebestrated.in/coaching-classes-in-ahmedabad-gj",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00114
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Ahmedabad",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "“Best” depends on the course, and I can’t see your exact location in Ahmedabad. What are you preparing for—**JEE/NEET, UPSC/GPSC, CAT, IELTS, or school/board exams**—and which area are you near (for example, Navrangpura, Maninagar, or Satellite)? Coaching listings vary by exam and neighborhood. ([collegedunia.com](https://collegedunia.com/coaching/ahmedabad-institutes?utm_source=openai))",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/ahmedabad-institutes?utm_source=openai",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.01114
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Ahmedabad",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because \"coaching institute\" can refer to several competitive exams and academic fields, here are the top-rated coaching institutes in Ahmedabad categorized by domain, along with their key locations:\n\n---\n\n### 1. Engineering & Medical (IIT-JEE, NEET, Foundation)\n* **ALLEN Career Institute**\n  * *Known for:* Strong track record in JEE Main/Advanced and NEET.\n  * *Key Locations:* S.G. Highway, Navrangpura, Maninagar, Chandkheda, Bopal.\n* **Aakash Institute**\n  * *Known for:* Medical (NEET) entrance prep, Olympiads, and JEE.\n  * *Key Locations:* Navrangpura, Maninagar, Bopal, Chandkheda.\n* **Physics Wallah (PW Vidyapeeth)**\n  * *Known for:* Cost-effective offline classroom coaching for JEE and NEET with tech integration.\n  * *Key Locations:* Navrangpura, Nikol, Chandkheda.\n* **Motion Education / Resonance**\n  * *Known for:* Kota-style coaching curriculum for engineering and medical entrances.\n\n---\n\n### 2. Civil Services (UPSC & GPSC)\n* **DICS (Delhi Institute for Civil Services)**\n  * *Known for:* Comprehensive UPSC (IAS/IPS) and GPSC foundation programs.\n  * *Key Locations:* Navrangpura, Gandhinagar branch nearby.\n* **Chahal Academy**\n  * *Known for:* Small batch sizes, personalized mentorship, and interview guidance for UPSC/GPSC.\n  * *Key Locations:* Navrangpura.\n* **Liberty Career Academy**\n  * *Known for:* Longstanding reputation for state exams (GPSC, Talati, DySO, Police).\n  * *Key Locations:* Ashram Road, Maninagar.\n* *(Note: If eligible, check out **SPIPA**—the Gujarat government-funded premier training institute, which requires cracking an entrance test).*\n\n---\n\n### 3. Management Entrances (CAT, CMAT, IPMAT)\n* **IMS Ahmedabad**\n  * *Known for:* Structured CAT/CMAT test prep, GD-PI guidance, and IPMAT coaching.\n  * *Key Locations:* Navrangpura, Vastrapur.\n* **T.I.M.E. (Triumphant Institute of Management Education)**\n  * *Known for:* National-level test series (AIMCAT), Quant and DILR preparation.\n  * *Key Locations:* Drive-In Road, Navrangpura.\n* **Endeavor Careers**\n  * *Known for:* CAT, CMAT, BBA entrance exams, and comprehensive mentor support.\n  * *Key Locations:* Navrangpura, Vastrapur.\n\n---\n\n### 4. Commerce & Professional Courses (CA, CS, CMA)\n* **Navkar Institute**\n  * *Known for:* Widely regarded as Gujarat's premier institute for CA (Foundation, Inter, Final), CS, and CPA.\n  * *Key Locations:* Drive-In Road, Gulbai Tekra (Navrangpura).\n* **J.K. Shah Classes**\n  * *Known for:* Reputed faculty network across India for CA/CS coaching.\n  * *Key Locations:* Navrangpura.\n\n---\n\n### 5. Study Abroad & Language Tests (IELTS, TOEFL, GRE, GMAT)\n* **Kanan International**\n  * *Known for:* IELTS coaching alongside end-to-end foreign university admissions.\n  * *Key Locations:* Drive-In Road, Maninagar.\n* **Y-Axis / IDP Education**\n  * *Known for:* IELTS test booking, preparation modules, and visa consulting.\n  * *Key Locations:* S.G. Highway, Ashram Road.\n* **Jamboree Education**\n  * *Known for:* Specialized coaching for GMAT, GRE, and SAT.\n  * *Key Locations:* Vastrapur / S.G. Highway.\n\n---\n\n### How to Choose the Right One:\n1. **Locality:** Most major hubs are concentrated in **Navrangpura, Vastrapur, Drive-In Road, and S.G. Highway** in the West, and **Maninagar** in the East. Choose one that minimizes daily transit.\n2. **Demo Lectures:** Always request 2–3 trial classes to gauge faculty teaching style before paying fees.\n3. **Past Results vs. Batch Size:** Ask specifically about batch strengths; very large batches (150+ students) may make individual doubt-solving difficult.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "ALLEN Career Institute",
+          "Aakash Institute",
+          "Physics Wallah",
+          "PW Vidyapeeth",
+          "DICS",
+          "Delhi Institute for Civil Services",
+          "Chahal Academy",
+          "Liberty Career Academy",
+          "SPIPA",
+          "IMS Ahmedabad",
+          "T.I.M.E",
+          "Endeavor Careers",
+          "Navkar Institute",
+          "J.K. Shah Classes",
+          "Kanan International",
+          "Jamboree Education"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.00628
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Ahmedabad",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "“Best” depends on the subject and your area. For **JEE/NEET**, ALLEN and Aakash are among the established Ahmedabad options; local directories also list institutes such as Physics Academy in Ambli and Sayta Medical Coaching Institute in Ghatlodia.[4][7] For **school tuition or other exams**, options vary by neighborhood and course.[5][8]\n\nTell me your **locality** (for example, Satellite, Maninagar, Chandkheda) and **what you need coaching for**, and I can narrow it down to nearby choices.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Allen",
+          "Aakash"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/ahmedabad-institutes",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/ahmedabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "instiwise.com",
+          "url": "https://instiwise.com/ahmedabad/coaching",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "eahmedabad.in",
+          "url": "https://www.eahmedabad.in/subcategories/coaching.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Ahmedabad/Coaching-Centres/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indianyellowpages.com",
+          "url": "https://www.indianyellowpages.com/ahmedabad/coaching-classes.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Ahmedabad/Institutes/nct-10268288",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Ahmedabad/Coaching/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bodhdisha.com",
+          "url": "https://bodhdisha.com/coaching-in-ahmedabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/ahmedabad-institutes/page-2",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00116
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Ahmedabad has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "Which exam or course are you looking for—**JEE, NEET, UPSC, CAT, CA**, or something else? The best-reviewed institute in Ahmedabad varies a lot by subject.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [],
+      "costUsd": 0.000527
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Ahmedabad has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because the \"best\" coaching institute depends heavily on the specific exam or career path, the top-rated coaching institutes in Ahmedabad are categorized below by exam track:\n\n---\n\n### 1. Engineering & Medical Entrance (IIT-JEE & NEET)\n* **ALLEN Career Institute** *(SG Highway, Bodakdev, Maninagar, Chandkheda)*\n  * **Reputation:** Consistently delivers the top AIR ranks from Gujarat in JEE Advanced and NEET-UG.\n  * **Feedback:** Excellent test series, competitive peer group, and rigorous curriculum. Some reviews mention that class sizes can be large, so disciplined self-study is required.\n* **Aakash Institute** *(Multiple centers across Ahmedabad)*\n  * **Reputation:** Strongest contender for **NEET-UG**. \n  * **Feedback:** Highly praised for NCERT-aligned biology materials and routine doubt-clearing sessions.\n* **Alternative Local Mentorship:** **Bothra Classes** and **Physics Wallah (PW Vidyapeeth)** (budget-friendly alternative with growing popularity).\n\n---\n\n### 2. Commerce & Chartered Accountancy (CA / CMA / CS)\n* **Navkar Institute** *(Vijay Cross Roads / Navrangpura)*\n  * **Reputation:** The undisputed benchmark for CA Foundation, Inter, and Final in Gujarat. Navkar has consistently produced All India Rankers (AIR 1 included) over the decades.\n  * **Feedback:** Comprehensive study material, deeply experienced faculties, and strong exam mock environments.\n* **J.K. Shah Classes** *(C.G. Road / Maninagar)*\n  * **Reputation:** National giant in commerce coaching with high-level conceptual teaching and experienced visiting faculty.\n\n---\n\n### 3. MBA Entrance (CAT / XAT / CMAT / SNAP)\n* **IMS Ahmedabad** *(University Road / Navrangpura)*\n  * **Reputation:** Widely regarded as the top CAT coaching institute in Ahmedabad in terms of individual student reviews and IIM call conversions.\n  * **Feedback:** Appreciated for personalized GD-PI mentorship and strong mentor accessibility.\n* **T.I.M.E. Ahmedabad** *(Navrangpura / Vastrapur)*\n  * **Reputation:** Best known for its **AIMCAT** test series, which closely mimics the actual CAT interface and difficulty.\n* **Career Launcher (CL)** *(Drive-In Road)*\n  * **Reputation:** Known for strong Quant and Verbal faculty and smaller batch sizes.\n\n---\n\n### 4. Civil Services (UPSC / GPSC)\n* **SPIPA (Sardar Patel Institute of Public Administration)** *(Drive-In Road)*\n  * **Reputation:** Run by the Government of Gujarat, it is the premier platform in the state for UPSC preparation. Admission is via an entrance exam.\n  * **Feedback:** Subsidized, library-centric, with high civil service selection rates.\n* **DICS (Delhi Institute for Civil Services)** *(Memnagar)*\n  * **Reputation:** The most popular private institute in Ahmedabad for both UPSC and GPSC. \n  * **Feedback:** Known for structured bilingual study notes (Gujarati and English) and routine answer-writing practice.\n* **Liberty Career Academy** *(Ashram Road)*\n  * **Reputation:** A veteran institute with a strong focus on **GPSC Class 1, 2 & 3** recruitments.\n\n---\n\n### 5. Study Abroad / Tests (IELTS / GRE / GMAT)\n* **Endeavor Careers** *(Navrangpura / Satellite)*\n  * Known for high GRE and GMAT scores, strong verbal training, and structured admissions consulting.\n* **Rao Consultants** & **Kanan Prep**\n  * Market leaders in Gujarat for IELTS preparation coupled with university visa consulting.\n\n---\n\n### Quick Recommendation\n* **For JEE/NEET:** **ALLEN** or **Aakash**\n* **For CA/Commerce:** **Navkar Institute**\n* **For CAT/MBA:** **IMS Ahmedabad**\n* **For UPSC/GPSC:** **SPIPA** (if you clear entrance) or **DICS**",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "ALLEN Career Institute",
+          "Aakash Institute",
+          "Bothra Classes",
+          "PW Vidyapeeth",
+          "Physics Wallah",
+          "Navkar Institute",
+          "J.K. Shah Classes",
+          "IMS Ahmedabad",
+          "T.I.M.E. Ahmedabad",
+          "Career Launcher",
+          "SPIPA",
+          "DICS",
+          "Delhi Institute for Civil Services",
+          "Liberty Career Academy",
+          "Endeavor Careers",
+          "Kanan Prep",
+          "Rao Consultants",
+          "Allen",
+          "Aakash"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "quora.com",
+          "url": null,
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aakash.ac.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bothraclasses.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dics.co",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.035716
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Ahmedabad has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one clear “best” coaching institute in Ahmedabad—the right choice depends on the exam. **For JEE/NEET, Career Point Ahmedabad looks like a strong option:** it reports a 4.9/5 Google rating from 120+ reviews and lists JEE Main 2025 results, including an AIR 15 claim[1]. Those figures are institute-reported, so verify them before enrolling.\n\nFor a useful comparison, Physics Wallah Ahmedabad and Aakash Institute Ahmedabad are also listed among leading JEE/NEET centres, with ratings of 4.6 and 4.4 respectively[8]. For other exams—such as CAT, GPSC, or board tutoring—the best fit may be different.\n\nBefore deciding, attend a demo class and ask for **recent, independently verifiable results for your specific exam**, the actual teacher and batch size, and contact details for current students. Ratings alone don’t establish teaching quality or results.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Career Point",
+          "Physics Wallah",
+          "Aakash Institute"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "ahmedabad.careerpoint.ac.in",
+          "url": "https://ahmedabad.careerpoint.ac.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/ahmedabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Ahmedabad/Coaching-Centres/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "toppersacademy.app",
+          "url": "https://toppersacademy.app/top-iit-jee-coaching-in-ahmedabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Ahmedabad/Tutorials/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/ahmedabad-institutes",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "toppersacademy.app",
+          "url": "https://toppersacademy.app/top-neet-coaching-in-ahmedabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bodhdisha.com",
+          "url": "https://bodhdisha.com/coaching-in-ahmedabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Ahmedabad/Coaching/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "chanakyacoachingcenter.com",
+          "url": "https://chanakyacoachingcenter.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.0012
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Ahmedabad and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "“Coaching institute” could mean JEE/NEET, UPSC/GPSC, CAT, IELTS, or something else—and the price varies a lot. As a rough Ahmedabad guide:\n\n- **JEE/NEET:** local-centre listings show roughly **₹35,000–₹92,000**, though fees are indicative; a larger programme can cost more. One Ahmedabad provider advertises one-year tuition at **₹1.18 lakh after a scholarship**, with other charges listed separately—so ask for the full payable amount. ([entrancecoaching.com](https://www.entrancecoaching.com/coaching/jee-main-1/ahmedabad?utm_source=openai))\n- **UPSC:** about **₹1.05 lakh for a 14-month offline programme** at one provider; longer programmes cost more. ([dics.co](https://dics.co/upsc-foundation-english-medium.php?utm_source=openai))\n- **CAT:** around **₹15,000–₹65,000**, depending on course and format. ([shiksha.com](https://www.shiksha.com/mba/articles/cat-coaching-institutes-in-ahmedabad-blogId-235921?utm_source=openai))\n- **IELTS:** one Ahmedabad provider lists courses starting at **₹10,000**. ([swecvisaconsultant.com](https://swecvisaconsultant.com/coachings/?utm_source=openai))\n\n**Which one is worth it?** Don’t choose by brand or advertised results alone. Attend a demo, check that the advertised teachers will teach *your* batch, ask about batch size and doubt support, and get the full fee, refund terms, and any extra charges in writing. A smaller class with accessible teachers may be better value than a famous institute’s overcrowded batch.\n\nTell me **which exam/course, your class or level, and your approximate budget**, and I can narrow this down to suitable Ahmedabad options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "DICS"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "entrancecoaching.com",
+          "url": "https://www.entrancecoaching.com/coaching/jee-main-1/ahmedabad?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dics.co",
+          "url": "https://dics.co/upsc-foundation-english-medium.php?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "shiksha.com",
+          "url": "https://www.shiksha.com/mba/articles/cat-coaching-institutes-in-ahmedabad-blogId-235921?utm_source=openai",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "swecvisaconsultant.com",
+          "url": "https://swecvisaconsultant.com/coachings/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011768
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Ahmedabad and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because coaching costs and reputation vary significantly depending on the exam you are preparing for, here is a breakdown of the typical fees and the most reputable institutes in Ahmedabad across the major categories:\n\n---\n\n### 1. Medical & Engineering Entrance (NEET / JEE)\nAhmedabad has major national coaching hubs located primarily around **SG Highway, Bodakdev, and Navrangpura**.\n\n* **Average Cost:**\n  * **1-Year Program (Class 12 / Droppers):** ₹1,00,000 – ₹1,80,000\n  * **2-Year Integrated (Class 11 + 12):** ₹2,50,000 – ₹3,50,000\n* **Top Institutes:**\n  * **Allen Career Institute:** Often considered the top choice in Ahmedabad for both NEET and JEE. Strong test series, disciplined study environment, and experienced national faculty.\n  * **Aakash Institute:** Outstanding track record specifically for NEET biology/chemistry preparation.\n  * **FIITJEE / Resonance:** Solid options for pure JEE Advanced preparation.\n* **Which is worth it?**\n  * For **NEET**, **Allen** (S.G. Highway or Navrangpura branch) or **Aakash** are the best bets.\n  * *Tip:* Always sit for their scholarship tests (like **TALLENTEX** or **ANTHE**), which can reduce tuition costs by 20% to 90%.\n\n---\n\n### 2. Chartered Accountancy (CA / CS / Commerce)\nAhmedabad is one of India's strongest hubs for commerce coaching, centered mostly in **Navrangpura and Drive-In Road**.\n\n* **Average Cost:**\n  * **CA Foundation:** ₹25,000 – ₹40,000\n  * **CA Intermediate:** ₹60,000 – ₹95,000 (both groups)\n  * **CA Final:** ₹80,000 – ₹1,30,000\n* **Top Institutes:**\n  * **Navkar Institute:** The legacy leader in Ahmedabad for CA/CS. Huge alumni network and strong local faculty.\n  * **J.K. Shah Classes:** Highly reputed nationwide, excellent structured study material and recorded backup lectures.\n* **Which is worth it?**\n  * **Navkar Institute** and **J.K. Shah Classes** dominate this space in Ahmedabad; both are worth the money, though J.K. Shah offers slightly more flexibility if you prefer hybrid/online lecture backups.\n\n---\n\n### 3. Civil Services (UPSC / GPSC)\n* **Average Cost:**\n  * **GPSC (State PSC):** ₹35,000 – ₹70,000\n  * **UPSC (Full GS + CSAT):** ₹80,000 – ₹1,60,000\n* **Top Institutes:**\n  * **SPIPA (Sardar Patel Institute of Public Administration):** State government-backed; virtually free or nominal fees if you clear their entrance exam. It has produced the majority of Gujarat’s top civil servants.\n  * **Chahal Academy / Chanakya IAS / Liberty Academy:** Popular private choices for dual UPSC/GPSC preparation.\n* **Which is worth it?**\n  * Try for **SPIPA first**—it offers library access, stipends, and guest lectures from Delhi faculty. Among private players, choose an institute that offers dedicated Gujarati or English medium batches depending on your language comfort.\n\n---\n\n### 4. MBA Entrance (CAT / CMAT / XAT)\n* **Average Cost:**\n  * **Comprehensive CAT Course:** ₹55,000 – ₹85,000\n  * **Crash Course / CMAT Only:** ₹25,000 – ₹40,000\n* **Top Institutes:**\n  * **T.I.M.E. (Navrangpura / Gandhinagar):** Known for its AIMCAT test series, which is the industry benchmark.\n  * **Endeavor Careers:** Born in Ahmedabad, very popular locally with strong mentoring and personal interview prep.\n  * **IMS Learning:** Excellent one-on-one doubt clearing and mock portal.\n* **Which is worth it?**\n  * **T.I.M.E.** is typically worth it if you are targeting top-tier IIMs primarily due to their test series. **Endeavor** is a close contender if you value closer mentor interaction.\n\n---\n\n### 5. Study Abroad & IELTS / GRE\n* **Average Cost:**\n  * **IELTS / PTE Prep:** ₹10,000 – ₹25,000 (usually 1–2 months)\n  * **GRE / GMAT:** ₹30,000 – ₹55,000\n* **Top Institutes:**\n  * **Rao Consultants**, **Kanan International**, **Endeavor**, and **Pyramid Overseas**.\n* **Which is worth it?**\n  * Many visa consultancies bundle coaching for free or at a discount if you process your university application through them. However, for standalone coaching quality, **Endeavor** or the **British Council / IDP official preparation material** are generally the most reliable.\n\n---\n\n### Checklist Before You Pay\n1. **Demo Classes:** Never pay full fees upfront without attending 2–3 trial lectures with the actual batch teachers (not just sales counselors).\n2. **Batch Size:** A class of 120+ students makes personal doubt clearing difficult. Confirm the batch strength before signing up.\n3. **Refund Policy:** Read the cancellation and refund terms carefully, as most national institutes do not offer fee refunds once the term begins.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "ALLEN Career Institute",
+          "Aakash Institute",
+          "Allen",
+          "Aakash",
+          "Navkar Institute",
+          "J.K. Shah Classes",
+          "SPIPA",
+          "Chahal Academy",
+          "T.I.M.E",
+          "Endeavor Careers",
+          "IMS Learning",
+          "Endeavor",
+          "Rao Consultants",
+          "Pyramid Overseas",
+          "Kanan International"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.007658
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Ahmedabad and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "Coaching fees in Ahmedabad vary a lot by **exam and course length**. As a rough guide:\n\n- **School tuition:** about ₹2,500–₹6,000 per subject per month.[1]\n- **JEE classroom coaching:** commonly around ₹85,000–₹1.4 lakh per year in published fee listings; examples include Allen at ₹1.38 lakh and Resonance at ₹1.05 lakh.[4]\n- **CA:** approximate fees range from ₹30,000–₹55,000 for Foundation, ₹80,000–₹1.3 lakh for Intermediate, and ₹1–₹1.5 lakh for Final.[2]\n\n**Which is worth it?** There isn’t one best institute without knowing the subject and exam. For JEE, compare Allen, Resonance, Aakash, and local options such as Liberty Career; published estimates differ across listings, so confirm the exact current fee and what it includes.[4][7] For school tuition, a nearby tutor or small class may be better value than a large institute if it offers regular tests and individual doubt-solving.\n\nBefore paying, attend a demo class and ask about batch size, faculty continuity, test frequency, doubt support, materials, refund terms, and any extra charges. Share the **course/exam, class or level, and budget**, and I can narrow this down to specific Ahmedabad options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Allen",
+          "Aakash"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Ahmedabad/Tutorials/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gurukulgalaxy.com",
+          "url": "https://gurukulgalaxy.com/blog/best-11-coaching-institutes-in-ahmedabad-for-ca-chartered-accountancy-exam-by-icai-fees-results-reviews-admission-guide/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/ahmedabad-institutes",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedekho.com",
+          "url": "https://www.collegedekho.com/articles/best-iit-jee-coaching-institutes-in-ahmedabad-with-fee-structure/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Ahmedabad/Coaching-Centers/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "whataftercollege.com",
+          "url": "https://whataftercollege.com/top-5-ias-coaching-institutes-in-ahmedabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/jee-advanced-institutes-in-ahmedabad",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/jee-main-institutes-in-ahmedabad",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/ahmedabad-institutes",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "linkedin.com",
+          "url": "https://www.linkedin.com/pulse/ias-coaching-ahmedabad-shiksha-coach-cwemc",
+          "channelType": "social",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00179
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Ahmedabad should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "Which exam or course are you looking for—**JEE/NEET, UPSC, GPSC, CA, CAT, IELTS**, or something else? Also, do you prefer a particular area of Ahmedabad or a budget range? The right institute depends heavily on the subject and the specific branch.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [],
+      "costUsd": 0.000532
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Ahmedabad should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because the \"best\" coaching institute depends entirely on the exam or field you are preparing for, no single institute covers everything. \n\nThe most established and widely trusted coaching institutes in Ahmedabad, broken down by category, include:\n\n---\n\n### 1. Engineering & Medical Entrances (JEE Main/Advanced, NEET)\n* **Allen Career Institute:** Currently has the largest presence and consistent track record in Ahmedabad (centers in SG Highway, Navrangpura, Chandkheda, Maninagar). They are generally considered the safest bet for rigorous testing and competitive peer groups.\n* **Aakash Institute:** Highly reliable, particularly for NEET preparation, with established faculty and study material.\n* **Physics Wallah (PW Vidyapeeth):** A more budget-friendly alternative with strong digital integration, though faculty quality can vary by branch.\n\n### 2. Commerce & Chartered Accountancy (CA / CS / CMA)\n* **Navkar Institute:** The gold standard in Ahmedabad for CA and CS preparation. They have dominated Gujarat’s commerce coaching landscape for decades.\n* **J.K. Shah Classes:** A strong national brand with specialized faculties, particularly effective for CA Intermediate and Final levels.\n\n### 3. MBA Entrances (CAT, CMAT, XAT)\n* **Endeavor Careers:** Originated in Ahmedabad and has a deep understanding of local students, with strong mentoring for CAT and CMAT.\n* **IMS / T.I.M.E.:** Both have established centers in Ahmedabad (Navrangpura/University area) with proven national test series and experienced faculties.\n* **Career Launcher (CL):** Known for personalized mentorship and strong percentile test series.\n\n### 4. Civil Services (UPSC / GPSC)\n* **SPIPA (Sardar Patel Institute of Public Administration):** A state-run institution and the most prestigious platform in Gujarat for civil services preparation (admissions are via a competitive entrance test).\n* **DICS (Delhi Institute for Civil Services):** Well-regarded in Ahmedabad for both UPSC and GPSC modules.\n* **Chahal Academy / Liberty Academy:** Popular for GPSC-focused guidance and Gujarati-medium aspirants.\n\n### 5. Study Abroad & Test Prep (IELTS, GRE, GMAT, SAT)\n* **Jamboree:** Highly recommended for GRE, GMAT, and SAT preparation.\n* **Kanan International / Rao Consultants:** Popular and established for IELTS preparation combined with visa/admissions consulting.\n\n---\n\n### How to Verify Before Paying Fees\nBefore committing to any institute in Ahmedabad:\n1. **Visit the specific branch:** The quality of an institute often depends on the center head and the local teaching faculty, not just the brand name.\n2. **Talk to current students:** Stand outside the center around class dismissal time and ask current batch students about faculty turnover and whether doubts are solved regularly.\n3. **Check the refund policy:** Ensure you read their fee refund rules in writing in case the teaching style does not suit you.\n4. **Attend 2–3 demo classes:** Test the teaching pace and communication language (English/Hindi/Gujarati) to ensure it fits your learning style.\n\n---\n\n**Which exam, class, or degree are you targeting?** Sharing that will help narrow down the best specific options and branches for you.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "ALLEN Career Institute",
+          "Aakash Institute",
+          "Physics Wallah",
+          "PW Vidyapeeth",
+          "Navkar Institute",
+          "J.K. Shah Classes",
+          "Endeavor Careers",
+          "T.I.M.E",
+          "Career Launcher",
+          "SPIPA",
+          "DICS",
+          "Chahal Academy",
+          "Delhi Institute for Civil Services",
+          "Jamboree",
+          "Rao Consultants",
+          "Kanan International"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.005594
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Ahmedabad should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one trustworthy “best” institute for every student—it depends on the **exam or subject**. For JEE/NEET, Ahmedabad options listed include **Career Point** in South Bopal and **Aakash**; for UPSC, **Chahal Academy** and **Delhi Institute for Civil Services** are among the options named in local rankings.[5][9][10]\n\nBefore paying, attend a demo class, speak privately with current students, check the actual faculty for your batch, and ask for written fee/refund terms and verifiable results. Ratings and “top institute” lists are only starting points, not proof of teaching quality.\n\nTell me **what you’re preparing for** (for example, JEE, NEET, UPSC/GPSC, CAT, or board exams) and your preferred area of Ahmedabad, and I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Career Point",
+          "Aakash",
+          "Chahal Academy",
+          "Delhi Institute for Civil Services"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "tuition.in",
+          "url": "https://www.tuition.in/coaching-centers/ahmedabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "instiwise.com",
+          "url": "https://instiwise.com/ahmedabad/coaching",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/ahmedabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "careerlauncherahmedabad.com",
+          "url": "https://www.careerlauncherahmedabad.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bodhdisha.com",
+          "url": "https://bodhdisha.com/coaching-in-ahmedabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Ahmedabad/Tutorials/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Ahmedabad/Coaching-Centres/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "threebestrated.in",
+          "url": "https://threebestrated.in/coaching-classes-in-ahmedabad-gj",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ahmedabad.careerpoint.ac.in",
+          "url": "https://ahmedabad.careerpoint.ac.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "academycheck.com",
+          "url": "https://academycheck.com/blog/top-5-upsc-coaching-institutes-in-ahmedabad-2026",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00202
+    }
+  ]
+}
