@@ -90,10 +90,11 @@ async function main() {
     assert.deepEqual(p.modes, ["live"]);
   }
 
-  // Cap: follow-ups first (26 Nov 2026), then oldest due; remainder rolls over
+  // Cap: follow-ups first (26 Nov 2026), then oldest due; remainder rolls over. First-email slots off here
+  // (30 Nov 2026 rule, tested in test-first-slots.ts).
   {
     const p = ports({
-      env: { OUTREACH_DAILY_SEND_CAP: "2" },
+      env: { OUTREACH_DAILY_SEND_CAP: "2", OUTREACH_FIRST_EMAIL_SLOTS: "0" },
       countToday: async () => 1,
       items: [due(3, 1, "2026-03-09T03:00:00Z"), due(1, 1, "2026-03-06T03:00:00Z"), due(2, 3, "2026-03-07T03:00:00Z")],
     });

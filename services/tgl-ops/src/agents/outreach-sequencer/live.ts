@@ -39,7 +39,7 @@ import { SEQUENCE, TOTAL_TOUCHES, istDateKey, resolveChannel } from "./sequence.
 import { createSupabaseStore, getOutreachState, type OutreachProspect, type ProspectStore } from "./store.js";
 import { loadTemplates, makeTemplateRenderer, resolveTemplatesDir, type TemplateSet } from "./templates.js";
 import type { AuditSummary, OutreachState, RenderedMessage } from "./types.js";
-import { dailyCap, emailHealth, guardedCap, isLive, isSendWindow, runTick, type DueTouch, type TickPorts, type TickSummary, type TouchNumber } from "./worker.js";
+import { dailyCap, emailHealth, enrolRoom, firstEmailSlots, guardedCap, isLive, isSendWindow, runTick, type DueTouch, type TickPorts, type TickSummary, type TouchNumber } from "./worker.js";
 
 export const DEFAULT_TICK_CRON = "30 9-16 * * *";
 export const DEFAULT_SENDER_NAME = "The Growth Lab";
@@ -321,9 +321,9 @@ export interface OutreachRuntime {
  * At most `perDay` new prospects a day, counted by enrolled_at in IST, so new starts never crowd out follow-ups.
  * Touch 1 is due at once; the status moves to handed_to_outreach.
  */
-export async function enrolNewProspects(store: ProspectStore, at: Date, perDay: number): Promise<OutreachProspect[]> {
+export async function enrolNewProspects(store: ProspectStore, at: Date, perDay: number, roomIsFinal = false): Promise<OutreachProspect[]> {
   const today = istDateKey(at);
-  const already = (await store.loadSequenced()).filter((p) => {
+  const already = roomIsFinal ? 0 : (await store.loadSequenced()).filter((p) => {
     const s = getOutreachState(p);
     return s?.enrolled_at && istDateKey(new Date(s.enrolled_at)) === today;
   }).length;
@@ -530,6 +530,16 @@ export function createOutreachRuntime(opts: RuntimeOptions = {}): OutreachRuntim
       }
       return count;
     },
+    async countFirstToday(at) {
+      const today = istDateKey(at);
+      let count = 0;
+      for (const r of await store.loadSequenced()) {
+        for (const t of getOutreachState(r)?.touches || []) {
+          if (!t.dry_run && t.n === 1 && istDateKey(new Date(t.sent_at)) === today) count++;
+        }
+      }
+      return count;
+    },
     execute: makeExecute(executorPorts),
     alert,
     ...(pool
@@ -633,7 +643,15 @@ export function createOutreachRuntime(opts: RuntimeOptions = {}): OutreachRuntim
     // changes a prospect's status.
     if (live && isSendWindow(at)) {
       try {
-        const enrolled = await enrolNewProspects(store, at, tickPorts.capFor ? await tickPorts.capFor(at) : dailyCap(env, at));
+        // Add only enough businesses to keep the first-email queue at its daily slots (30 Nov 2026), so nobody
+        // waits a week behind follow-ups; the queue is the businesses enrolled whose first email has not gone.
+        const waitingFirst = (await store.loadSequenced()).filter((p) => {
+          const s = getOutreachState(p);
+          return s?.state === "active" && s.next_touch === 1;
+        }).length;
+        const cap = tickPorts.capFor ? await tickPorts.capFor(at) : dailyCap(env, at);
+        const slots = firstEmailSlots(env);
+        const enrolled = await enrolNewProspects(store, at, slots > 0 ? enrolRoom(slots, waitingFirst, cap) : cap, slots > 0);
         for (const p of enrolled) {
           const { safely } = await import("../pipeline/live.js");
           await safely("in outreach", (pl) => pl.outreachStarted({ company: cleanBusinessName(p.company), name: p.decision_maker?.name, email: p.decision_maker?.email, city: p.city }, p.id));
