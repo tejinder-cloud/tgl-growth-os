@@ -109,7 +109,8 @@ async function main() {
     assert.equal(res.headers.get("cache-control"), "no-store");
     assert.ok((await res.text()).includes("WhatsApp outreach build"));
     const part = await (await fetch(`${base}/pipeline/build?part=main`, { headers: cookie })).text();
-    assert.ok(part.startsWith('<ul class="stats">') && !part.includes("<html"));
+    // Since 30 Nov the refreshed part opens with the all-areas overview, then the outreach stats.
+    assert.ok(part.startsWith('<section class="panel areas-wrap">') && part.includes('<ul class="stats">') && !part.includes("<html"));
     setLiveLoaderForTests(async () => { throw new Error("db down"); });
     const down = await fetch(`${base}/pipeline/build`, { headers: cookie });
     assert.equal(down.status, 200, "the plan still shows when live data fails");

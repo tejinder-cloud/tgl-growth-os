@@ -1,9 +1,11 @@
 // services/tgl-ops/src/agents/pipeline/build-view.ts
 // /pipeline/build: the build tracker (24 Nov 2026), after the My LabOS "Agent team build" page. The plan, tasks,
 // risks and decisions come from build-plan.ts; agents, spend and today's sends come from the live view's data.
+// Since 30 Nov 2026 it is the universal build page: TrueVisible and TrueLead (products.ts) sit beside the outreach plan.
 import { BUILD_PLAN, type BuildPlan, type PlanTask } from "./build-plan.js";
 import { agentName, istDate, type LiveView } from "./live-view.js";
 import { esc, renderShell } from "./shell.js";
+import { OTHER_AREAS, areaProgress, type Milestone, type ProductArea } from "./products.js";
 
 const DAY = 86_400_000;
 
@@ -94,6 +96,37 @@ function datesPanel(plan: BuildPlan, s: BuildSummary): string {
     .join("")}</ul></section>`;
 }
 
+const AREA_PILL: Record<string, string> = { Live: "good", Building: "", "Built, no customers yet": "warn", Parked: "" };
+
+/** One card per area at the top of the page (30 Nov 2026): how far each has come and what moves it next. */
+function areasOverview(s: BuildSummary, plan: BuildPlan): string {
+  const outreach = `<li class="area"><div class="ahead"><b>Outreach machine</b><span class="pill">Building</span></div><span class="sub">Finds businesses, audits them and writes to them by email; WhatsApp next.</span><i class="bar"><i style="width:${s.percent}%"></i></i><span class="sub"><b>${s.daysDone} of ${s.totalDays}</b> work blocks done. Go-live ${esc(shortDay(plan.goLive))}.</span><a href="#outreach">See the plan</a></li>`;
+  const others = OTHER_AREAS.map((a) => {
+    const p = areaProgress(a);
+    // A parked area with only decisions made shows no progress bar: nothing of it is built.
+    const built = a.milestones.some((m) => m.status === "done" && m.owner !== "You");
+    const progress = built || a.status !== "Parked" ? `<b>${p.done} of ${p.total}</b> milestones done.` : `<b>Nothing built yet.</b> ${p.done} decisions made.`;
+    return `<li class="area"><div class="ahead"><b>${esc(a.name)}</b><span class="pill ${AREA_PILL[a.status] || ""}">${esc(a.status)}</span></div><span class="sub">${esc(a.what)}</span><i class="bar"><i style="width:${built || a.status !== "Parked" ? p.percent : 0}%"></i></i><span class="sub">${progress} Next: ${esc(a.next)}</span><a href="#${esc(a.key)}">See the detail</a></li>`;
+  }).join("");
+  return `<section class="panel areas-wrap"><h2>All areas</h2><p class="lead">Target: ${plan.target.clients} paying clients by ${esc(shortDay(plan.target.by))}. Every area below serves that number.</p><ul class="areas">${outreach}${others}</ul></section>`;
+}
+
+function milestoneRow(m: Milestone, today: string): string {
+  const label = m.status === "done" ? "Done" : m.status === "doing" ? "In progress" : m.status === "blocked" ? "Waiting" : "To do";
+  const when = m.date ? shortDay(m.date) : "";
+  return `<li class="task ${m.status}"><span class="box" aria-hidden="true"></span><div><b>${esc(m.title)}</b><span class="sub">${ownerTag(m.owner)}${when ? ` ${esc(when)}` : ""}${m.note ? `. ${esc(m.note)}` : ""}</span></div><span class="st">${label}</span></li>`;
+}
+
+/** The detail for one area, below the outreach plan. */
+function areaDetail(a: ProductArea, today: string): string {
+  const p = areaProgress(a);
+  const open = a.milestones.filter((m) => m.status !== "done");
+  const done = a.milestones.filter((m) => m.status === "done");
+  return `<h2 class="band" id="${esc(a.key)}">${esc(a.name)} <small>${esc(a.status)}</small></h2>
+<div class="row two"><section class="panel"><h2>Where it stands <span class="count">${p.done} of ${p.total}</span></h2><p class="lead">${esc(a.what)}</p>${a.facts?.length ? `<ul class="facts">${a.facts.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}<p class="sub">Checked against the code and the database on ${esc(shortDay(a.checked))}.</p></section>
+<section class="panel"><h2>What is left <span class="count">${open.length}</span></h2><ul class="tasks">${open.map((m) => milestoneRow(m, today)).join("")}</ul><details><summary>${done.length} done</summary><ul class="tasks">${done.map((m) => milestoneRow(m, today)).join("")}</ul></details></section></div>`;
+}
+
 /** The part of the page that refreshes. Plan only: today's activity and money are on the Overview. */
 export function renderBuildMain(v: LiveView | null, now: Date, plan: BuildPlan = BUILD_PLAN): string {
   const s = summarize(plan, now);
@@ -133,13 +166,16 @@ export function renderBuildMain(v: LiveView | null, now: Date, plan: BuildPlan =
     .map((d) => `<li><span class="when">${esc(shortDay(d.date))}</span><div><b>${esc(d.what)}</b>${d.why ? `<span class="sub">${esc(d.why)}</span>` : ""}</div></li>`)
     .join("")}</ul></section>`;
 
-  return `${stats}
+  return `${areasOverview(s, plan)}
+<h2 class="band" id="outreach">Outreach machine <small>${esc(plan.title)}</small></h2>
+${stats}
 <div class="row"><section class="panel"><h2>Plan <span class="pill ${s.onTrack ? "good" : "bad"}">${s.onTrack ? "On track" : `${s.overdue.length} late`}</span></h2><p class="lead">${esc(plan.goal)}</p>${timeline(plan, s)}</section></div>
 <div class="row two">${waiting}${datesPanel(plan, s)}</div>
 <div class="row">${roster}</div>
 <div class="row">${tasks}</div>
 <div class="row">${risks}</div>
 <div class="row">${decisions}</div>
+${OTHER_AREAS.map((a) => areaDetail(a, s.today)).join("\n")}
 <p class="foot">Updated ${esc(new Intl.DateTimeFormat("en-IN", { timeZone: "Asia/Kolkata", hour: "numeric", minute: "2-digit" }).format(now))} IST. Claude keeps the plan current with each change.</p>`;
 }
 
@@ -149,6 +185,13 @@ export const BUILD_CSS = `.stats{display:grid;grid-template-columns:repeat(4,min
 .stats b{display:block;font-size:1.6rem;letter-spacing:-.02em;line-height:1.2}.stats small{font-size:.9rem;font-weight:500;color:var(--mute)}.stats span{display:block;font-size:.82rem;color:var(--mute);margin-top:2px}
 .stats .bar{display:block;height:6px;background:var(--paper-2);border-radius:99px;margin-top:8px;overflow:hidden}.stats .bar i{display:block;height:100%;background:var(--teal)}
 .h2b{margin-top:18px}
+.band{font-size:1.25rem;margin:28px 0 12px;padding-top:6px;border-top:2px solid var(--ink)}.band small{font-size:.85rem;font-weight:500;color:var(--mute);margin-left:6px}
+.areas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.area{display:flex;flex-direction:column;gap:6px;background:var(--paper);border:1.5px solid var(--grey);border-radius:12px;padding:12px 14px}
+.area .ahead{display:flex;justify-content:space-between;align-items:center;gap:8px}.area .ahead b{font-size:1.05rem}
+.area .bar{display:block;height:6px;background:var(--paper-2);border-radius:99px;overflow:hidden}.area .bar i{display:block;height:100%;background:var(--teal)}
+.area a{font-size:.82rem;font-weight:600;color:var(--ink);margin-top:auto}.pill.warn{background:#F7EBCB;color:#7A5A12}
+.facts{margin:8px 0;padding-left:18px}.facts li{margin:3px 0}
 .tl{display:flex;flex-wrap:wrap;gap:14px 22px;margin-top:6px}.ph h3{font-size:.8rem;color:var(--ink-2);margin-bottom:6px}.ph h3 small{font-weight:500;color:var(--mute);margin-left:4px}
 .ph ol{display:flex;gap:5px;list-style:none;margin:0;padding:0}
 .ph li{width:44px;height:50px;border-radius:9px;border:1.5px solid var(--grey);background:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
@@ -169,7 +212,7 @@ export const BUILD_CSS = `.stats{display:grid;grid-template-columns:repeat(4,min
 .kind{font-size:.72rem;font-weight:600;color:var(--mute)}.kind.issue{color:var(--terra-text)}
 .imp{font-size:.72rem;font-weight:600;border-radius:999px;padding:1px 8px}.imp.high{background:#F6DDD3;color:var(--terra-text)}.imp.medium{background:#F7EBCB;color:#7A5A12}.imp.low{background:var(--paper-2);color:var(--mute)}
 .dec{list-style:none;margin:0;padding:0}.dec li{display:grid;grid-template-columns:96px 1fr;gap:10px;padding:8px 0;border-bottom:1px solid var(--paper-2)}.dec li:last-child{border-bottom:0}.dec .when{font-size:.82rem;color:var(--mute)}.dec b{font-weight:500}
-@media (max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.areas{grid-template-columns:1fr}}
 @media (max-width:600px){.ph li{width:38px;height:46px}}`;
 
 export function renderBuildPage(v: LiveView | null, email: string, now: Date, plan: BuildPlan = BUILD_PLAN): string {
@@ -177,7 +220,7 @@ export function renderBuildPage(v: LiveView | null, email: string, now: Date, pl
     title: "Build",
     tab: "build",
     email,
-    heading: `${esc(plan.title)}, <span class="acc">live by ${esc(shortDay(plan.goLive))}.</span>`,
+    heading: `Everything we are building, <span class="acc">in one place.</span>`,
     main: renderBuildMain(v, now, plan),
     css: BUILD_CSS,
     partUrl: "/pipeline/build?part=main",
