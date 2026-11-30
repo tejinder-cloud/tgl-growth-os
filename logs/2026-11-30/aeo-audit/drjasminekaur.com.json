@@ -1,0 +1,1289 @@
+{
+  "brand": {
+    "name": "Dr. Jasmine Kaur Dahyia",
+    "primaryDomain": "drjasminekaur.com",
+    "domains": [
+      "drjasminekaur.com"
+    ],
+    "variants": [
+      "Dr. Jasmine Kaur Dahyia",
+      "drjasminekaur"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-11-30T05:34:48.444Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "Baweja IVF Centre": 2,
+      "Nova IVF Fertility": 6,
+      "Dr. Jasmine Kaur": 5,
+      "Indira IVF Jalandhar": 1,
+      "Virk Fertility Services": 3,
+      "Star Fertility": 6,
+      "Cloudnine Fertility & Maternity": 1,
+      "Janam Fertility Centre": 5,
+      "Genesis Fertility Centre": 3,
+      "Aarti Hospital": 2,
+      "MOM IVF Centre": 1,
+      "Mannat Super Speciality Fertility & IVF Centre": 2,
+      "Sarab Healthcare & Fertility Centre": 1,
+      "Genesis Fertility & Surgical Center": 1,
+      "Dr. Mandeep Kaur’s Star Fertility": 1,
+      "Hope Fertility Solutions": 1,
+      "Birla Fertility": 1
+    },
+    "citationDomains": {
+      "registry.artsurrogacy.gov.in": 3,
+      "lifelinkr.com": 1,
+      "novaivffertility.com": 6,
+      "indiraivf.com": 9,
+      "virkivf.com": 2,
+      "drmandeepkaur.com": 8,
+      "cloudninefertility.com": 3,
+      "sarabhealthcare.com": 5,
+      "selectivf.com": 4,
+      "janamfertilitycentre.com": 5,
+      "aartiivf.com": 2,
+      "fertilityworld.in": 3,
+      "parivaarivf.com": 3,
+      "amarjeetfertilitycentre.com": 2,
+      "fertilitynetwork.in": 5,
+      "ivfcheck.org": 1,
+      "drjasminekaur.com": 4,
+      "justdial.com": 8,
+      "cloudninecare.com": 1,
+      "threebestrated.in": 3,
+      "youtube.com": 2,
+      "practo.com": 1,
+      "worldfertilityservices.com": 2,
+      "birlafertility.com": 2,
+      "vardaanwomenhospital.com": 1,
+      "ivfsaathi.in": 1,
+      "parentvibes.in": 1,
+      "whatclinic.com": 1
+    },
+    "totalCostUsd": 0.3474,
+    "totalCostInr": 32.2
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "Nova IVF Fertility",
+    "winningCompetitorCount": 6,
+    "topCitationGap": "indiraivf.com",
+    "formattedText": "Dr. Jasmine Kaur Dahyia was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name Dr. Jasmine Kaur Dahyia in any of the 5 questions. Nova IVF Fertility was named most often instead, in 6 of 15 answers. The questions where Dr. Jasmine Kaur Dahyia did worst: \"Best IVF centre in Jalandhar\" (0 of 3 assistants named Dr. Jasmine Kaur Dahyia); \"Top IVF centre near me in Jalandhar\" (0 of 3 assistants named Dr. Jasmine Kaur Dahyia)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best IVF centre in Jalandhar",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t a reliable, independent ranking that identifies one “best” IVF centre in Jalandhar. Janam Fertility Centre, Indira..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top IVF centre near me in Jalandhar",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "A good place to start is Genesis Fertility & Surgical Center in Model Town: it is listed among Jalandhar’s top-rated fertility..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which IVF centre in Jalandhar has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There’s no reliable public data that proves one Jalandhar clinic has the best IVF results —clinics’ success-rate claims aren’t..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a IVF centre cost in Jalandhar and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "Budget about ₹1.2–₹2 lakh for a standard IVF cycle in Jalandhar , but a realistic quote can rise to roughly ₹1.7–₹4.2 lakh once..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which IVF centre in Jalandhar should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t enough reliable evidence to name one IVF centre as definitively “best.” Genesis Fertility & Surgical Centre, Nova I..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best IVF centre in Jalandhar",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t a reliable public basis to name one IVF centre in Jalandhar as *the* best. **Baweja IVF Centre** is a reasonable place to start: Punjab’s ART registry lists it as a **Level 2 ART clinic**, at Model House Road, with registration valid through **January 23, 2030**. ([registry.artsurrogacy.gov.in](https://registry.artsurrogacy.gov.in/webprodfiles/clinic_registration_certificate/8806/target_file_reg_artclinic_certificate2026-06-14_155240_16598.pdf?utm_source=openai))\n\nYou could compare it with **Apex IVF Centre**; a Jalandhar clinic listing identifies it as a registered Level 2 clinic, though I’d confirm its current registration directly with the centre or the registry before booking. ([lifelinkr.com](https://www.lifelinkr.com/ivf-clinics/punjab/jalandhar/?utm_source=openai))\n\nAt a consultation, ask for **live-birth rates for patients your age and situation**, and whether those figures are per cycle started or per embryo transfer. Also request an itemized estimate and ask who will handle your care and the embryology lab. Registration is a useful check, but it doesn’t prove one clinic has better outcomes.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Baweja IVF Centre"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "registry.artsurrogacy.gov.in",
+          "url": "https://registry.artsurrogacy.gov.in/webprodfiles/clinic_registration_certificate/8806/target_file_reg_artclinic_certificate2026-06-14_155240_16598.pdf?utm_source=openai",
+          "channelType": "reference",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "lifelinkr.com",
+          "url": "https://www.lifelinkr.com/ivf-clinics/punjab/jalandhar/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021711
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best IVF centre in Jalandhar",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "When choosing the best IVF centre in Jalandhar, several clinics and fertility chains stand out for their advanced embryology labs, high success rates, and experienced reproductive endocrinologists. \n\nThe top-rated IVF centres and specialists in Jalandhar include:\n\n---\n\n### 1. **Nova IVF Fertility**\n* **Key Specialist:** Dr. Jasmine Kaur Dahiya\n* **Highlights:** Nova IVF is one of India’s premier fertility chains with standardized protocols and modern embryology labs. Dr. Jasmine Kaur is widely recognized in Punjab for handling complex infertility cases, repeated IVF failures, and advanced endoscopic reproductive surgery.\n* **Best For:** Advanced male and female infertility management, standardized clinical protocols, and high patient satisfaction.\n\n### 2. **Indira IVF Jalandhar**\n* **Highlights:** Indira IVF is India’s largest network of fertility clinics. They are known for accessible pricing, high-volume experience, and advanced technologies such as closed-working chamber incubators, laser-assisted hatching, and electronic witnessing systems.\n* **Best For:** Cost transparency, access to flexible payment/EMI plans, and structured treatment pathways.\n\n### 3. **Virk Fertility Services (Virk IVF)**\n* **Location:** GTB Nagar, Jalandhar\n* **Highlights:** One of the oldest and most established local centres for fertility and maternity care in the Doaba region. They offer comprehensive services ranging from basic diagnostic workups to ICSI, blastocyst transfers, and surgical sperm retrieval (TESA/PESA).\n* **Best For:** Families seeking end-to-end care from conception to delivery under one roof.\n\n### 4. **Star Fertility**\n* **Key Specialist:** Dr. Mandeep Kaur\n* **Highlights:** Headed by Dr. Mandeep Kaur, who is among the few formally fellowship/super-specialty trained reproductive medicine experts in the region. Known for personalized, case-specific protocols rather than a \"one-size-fits-all\" approach.\n* **Best For:** Complicated cases (diminished ovarian reserve, recurrent implantation failure, severe male factor).\n\n### 5. **Cloudnine Fertility & Maternity**\n* **Location:** Jawahar Nagar, Jalandhar\n* **Highlights:** Cloudnine is a premium national mother-and-child healthcare brand. Their fertility wing provides state-of-the-art diagnostic facilities, modular labs, and integrated prenatal care.\n* **Best For:** Patients looking for premium hospital infrastructure, holistic support, and continuous care into pregnancy.\n\n### 6. **Sarab Healthcare / Fertility Centre**\n* **Key Specialist:** Dr. Sarabjeet Singh\n* **Highlights:** Known for offering comprehensive assisted reproductive technology (ART) treatments, counseling, and fertility banking services.\n* **Best For:** Personalized counseling and standard ART/IVF procedures.\n\n---\n\n### Key Questions to Ask Before Finalizing a Clinic:\n1. **Lab Quality:** Does the clinic have an in-house cleanroom-standard embryology lab and a full-time senior embryologist?\n2. **Success Rates for Your Age/Condition:** Always ask what the success rate is specifically for your age group and diagnosis (e.g., low AMH, endometriosis, male factor), rather than general clinic averages.\n3. **Cost Inclusions:** Clarify if the quoted IVF cost includes stimulation injections, embryo freezing, blastocyst culture, ICSI, and subsequent frozen embryo transfers (FET).",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Nova IVF Fertility",
+          "Dr. Jasmine Kaur",
+          "Indira IVF Jalandhar",
+          "Virk Fertility Services",
+          "Star Fertility",
+          "Cloudnine Fertility & Maternity"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "novaivffertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiraivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "virkivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drmandeepkaur.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "cloudninefertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "sarabhealthcare.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.033258
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best IVF centre in Jalandhar",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t a reliable, independent ranking that identifies one “best” IVF centre in Jalandhar. **Janam Fertility Centre, Indira IVF, Nova IVF, Aarti IVF, Star Fertility, and Parivaar IVF** are options to compare; their advertised success claims are clinic-reported, so don’t treat them as directly comparable guarantees.[2][3][4][5][6][8]\n\nBefore choosing, book consultations with two or three centres and ask for:\n- **Your age- and diagnosis-specific live-birth rate** per embryo transfer or treatment start—not just “success rate.”\n- The full expected cost, including medicines, tests, freezing, and possible additional cycles.\n- Who will handle your care, what the IVF lab offers, and how risks or complications are managed.\n- A written treatment plan and a chance to review it without pressure.\n\nFor nearby starting points, Janam lists an address near Nakodar Chowk, Indira IVF is at B.M. Tower near Football Chowk, Nova IVF is at JD Tower on Cool Road, and Star Fertility is in Lajpat Nagar.[2][3][5][10]",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Janam Fertility Centre",
+          "Star Fertility"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "selectivf.com",
+          "url": "https://selectivf.com/best-ivf-centre-in-jalandhar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "janamfertilitycentre.com",
+          "url": "https://www.janamfertilitycentre.com/ivf-centre-jalandhar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiraivf.com",
+          "url": "https://www.indiraivf.com/punjab/best-ivf-center-in-jalandhar",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drmandeepkaur.com",
+          "url": "https://drmandeepkaur.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "novaivffertility.com",
+          "url": "https://www.novaivffertility.com/ivf-centre/jalandhar/fertility-clinic-jalandhar",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aartiivf.com",
+          "url": "https://www.aartiivf.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fertilityworld.in",
+          "url": "https://fertilityworld.in/blog/best-ivf-centre-in-jalandhar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "parivaarivf.com",
+          "url": "https://parivaarivf.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "amarjeetfertilitycentre.com",
+          "url": "https://amarjeetfertilitycentre.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drmandeepkaur.com",
+          "url": "https://drmandeepkaur.com/about-us/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00159
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top IVF centre near me in Jalandhar",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "A good shortlist to compare in Jalandhar:\n\n- **Genesis Fertility Centre** — Model Town; listed for IVF, IUI and ICSI. A directory shows a high volume of patient reviews, though reviews don’t establish treatment success. ([fertilitynetwork.in](https://www.fertilitynetwork.in/jalandhar/ivf-centers?utm_source=openai))\n- **Aarti Hospital** — Link Road, Lajpat Nagar; offers IVF and ICSI. ([fertilitynetwork.in](https://www.fertilitynetwork.in/jalandhar/ivf-centers?utm_source=openai))\n- **MOM IVF Centre** — inside New Ruby Hospital, Link Road, Lajpat Nagar. ([fertilitynetwork.in](https://www.fertilitynetwork.in/jalandhar/fertility-centres?utm_source=openai))\n- **Janam Fertility Centre** — near Nakodar Chowk, Shastri Nagar/Lajpat Nagar; listed for IVF, IUI and ICSI. ([fertilitynetwork.in](https://www.fertilitynetwork.in/jalandhar/ivf-centers?utm_source=openai))\n\nI can’t reliably name one as *the* best based on online ratings alone. Before choosing, confirm the clinic’s current ART registration and ask for **age-specific live-birth rates**, what the quoted cycle price includes, and who will handle your treatment. Clinic-reported success figures and review ratings aren’t directly comparable. ([ivfcheck.org](https://ivfcheck.org/state/punjab/jalandhar?utm_source=openai))\n\nIf you share your area of Jalandhar, I can narrow this to the closest options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Genesis Fertility Centre",
+          "Aarti Hospital",
+          "MOM IVF Centre",
+          "Janam Fertility Centre"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "fertilitynetwork.in",
+          "url": "https://www.fertilitynetwork.in/jalandhar/ivf-centers?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fertilitynetwork.in",
+          "url": "https://www.fertilitynetwork.in/jalandhar/fertility-centres?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ivfcheck.org",
+          "url": "https://ivfcheck.org/state/punjab/jalandhar?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021547
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top IVF centre near me in Jalandhar",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Here are the top-rated and most reputable IVF and fertility centres in Jalandhar, known for their advanced reproductive technology, experienced fertility specialists, and high clinical success rates:\n\n---\n\n### 1. **Indira IVF**\n* **Overview:** One of India’s largest fertility chains, known for standardized protocols, modern embryology labs (including closed working chambers), and transparent, structured pricing.\n* **Key Services:** IVF, ICSI, IUI, Blastocyst culture, Cryopreservation, Laparoscopy/Hysteroscopy.\n* **Location:** Near BMC Chowk / GT Road area, Jalandhar.\n* **Best for:** Couples looking for affordable multi-cycle options and modern chain infrastructure.\n\n---\n\n### 2. **Nova IVF Fertility**\n* **Lead Specialist:** Dr. Jasmine Kaur Dahiya (Reproductive Medicine & Infertility Specialist with over 25+ years of experience).\n* **Overview:** Nova IVF has an international reputation for high-standard clinical embryology, genetic testing (PGT-A/M), and personalized protocol design.\n* **Key Services:** IVF/ICSI, donor programmes, fertility preservation, recurrent miscarriage management, and advanced male infertility care.\n* **Location:** Model Town / Link Road area, Jalandhar.\n* **Best for:** Complex infertility cases, repeated IVF failures, and personalized doctor-led supervision.\n\n---\n\n### 3. **Cloudnine Fertility**\n* **Overview:** Known for comprehensive maternity, neonatal, and fertility services under one roof, with a clean and patient-friendly environment.\n* **Key Services:** Comprehensive fertility workups, advanced ART (IVF/ICSI), ovulation induction, and dedicated psychological counseling.\n* **Location:** Jawahar Nagar, Jalandhar.\n* **Best for:** Families seeking premium healthcare hospitality and integrated mother-and-child care.\n\n---\n\n### 4. **Star Fertility**\n* **Lead Specialist:** Dr. Mandeep Kaur (Board-certified Super-specialist in Reproductive Medicine).\n* **Overview:** A dedicated superspecialty fertility clinic that focuses specifically on tailored stimulation protocols and high-complexity ART procedures.\n* **Key Services:** IVF, ICSI, IMSI, surgical sperm retrieval (TESA/PESA), donor cycles, fertility preservation.\n* **Location:** Near Gujral Nagar / BMC Chowk, Jalandhar.\n* **Best for:** Direct access to fellowship-trained reproductive super-specialists.\n\n---\n\n### 5. **Mannat Super Speciality Fertility & IVF Centre**\n* **Overview:** A well-established regional centre in Jalandhar known for compassionate care, short wait times, and high patient satisfaction ratings.\n* **Key Services:** Comprehensive male and female infertility management, diagnostic hysteroscopy, IUI, and IVF.\n* **Location:** Near BMC Chowk / Jalandhar City.\n* **Best for:** Accessible, transparent, and approachable local care.\n\n---\n\n### 6. **Sarab Healthcare & Fertility Centre**\n* **Lead Specialist:** Dr. Sarabjeet Singh\n* **Overview:** A long-standing centre in Punjab specializing in advanced reproductive technologies and male/female fertility disorders.\n* **Key Services:** IVF, ICSI, reproductive endocrinology, and ART banking.\n* **Location:** Model Town / Central Jalandhar.\n\n---\n\n### Tips for Choosing the Right Centre:\n1. **Lab Technology:** Ask if the centre has in-house advanced embryology facilities (e.g., laser-assisted hatching, blastocyst culture, and time-lapse incubators).\n2. **Specialist Involvement:** Ensure your initial consult and key procedures (egg retrieval, embryo transfer) are handled directly by the senior specialist rather than rotated duty doctors.\n3. **Transparent Billing:** Ask for an all-inclusive cost breakdown upfront (including hormonal injections, freezing charges, and medication) to avoid unexpected add-ons during the cycle.\n4. **Second Opinion:** Before starting a cycle, schedule initial consultations at 2 different clinics to compare doctor communication and recommended treatment pathways.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Nova IVF Fertility",
+          "Dr. Jasmine Kaur",
+          "Star Fertility",
+          "Mannat Super Speciality Fertility & IVF Centre",
+          "Sarab Healthcare & Fertility Centre"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "indiraivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "cloudninefertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drjasminekaur.com",
+          "url": null,
+          "channelType": "owned",
+          "brandMentioned": true,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "novaivffertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drmandeepkaur.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "parivaarivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "sarabhealthcare.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "cloudninecare.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.033569
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top IVF centre near me in Jalandhar",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "A good place to start is **Genesis Fertility & Surgical Center** in Model Town: it is listed among Jalandhar’s top-rated fertility clinics and offers IVF/ICSI and related care. **Nova IVF** and **Dr. Mandeep Kaur’s Star Fertility** are also well-reviewed local options.[1]\n\n- **Genesis Fertility & Surgical Center** — 607 L, Mall Road, Model Town, Jalandhar; listed rating 5.0.[1]\n- **Nova IVF Fertility, Jalandhar** — JD Tower, 1A Cool Road, New Jawahar Nagar; listed rating 4.9.[1]\n- **Star Fertility (Dr. Mandeep Kaur)** — 265, near Guru Nanak Mission Chowk, Lajpat Nagar; clinic contact: +91 98886 58889.[1][2]\n- **Indira IVF** — B.M. Tower, TV Centre Road, near Football Chowk, Vijay Nagar; phone: 9772310616.[3]\n\nThese ratings come from directories and aren’t a guarantee of treatment outcomes. Before choosing, ask the clinic for age-specific live-birth rates, what the quoted IVF cost includes, and who will manage your care. If you share your neighborhood or a nearby landmark, I can narrow down which is closest.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Genesis Fertility & Surgical Center",
+          "Dr. Mandeep Kaur’s Star Fertility",
+          "Nova IVF Fertility",
+          "Star Fertility"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "selectivf.com",
+          "url": "https://selectivf.com/best-ivf-centre-in-jalandhar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "threebestrated.in",
+          "url": "https://threebestrated.in/fertility-clinics-in-jalandhar-pb",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "sarabhealthcare.com",
+          "url": "https://sarabhealthcare.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "amarjeetfertilitycentre.com",
+          "url": "https://amarjeetfertilitycentre.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "janamfertilitycentre.com",
+          "url": "https://www.janamfertilitycentre.com/ivf-centre-jalandhar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "parivaarivf.com",
+          "url": "https://parivaarivf.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiraivf.com",
+          "url": "https://www.indiraivf.com/punjab/best-ivf-center-in-jalandhar",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aartiivf.com",
+          "url": "https://www.aartiivf.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drmandeepkaur.com",
+          "url": "https://drmandeepkaur.com/about-us/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Jalandhar/Test-Tube-Baby-Centres/nct-11196519",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00183
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which IVF centre in Jalandhar has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "**For review volume and rating, Genesis Fertility Centre looks like the strongest starting point**: a Jalandhar clinic directory lists it at **4.9/5 from about 1,565 reviews**, and Justdial also lists it at 4.9, with a larger review count. ([fertilitynetwork.in](https://www.fertilitynetwork.in/jalandhar/ivf-centers?utm_source=openai))\n\nOther well-reviewed options include **Aarti Hospital** (4.9, about 855 reviews) and **Janam Fertility Centre** (4.9, about 265). **MOM IVF** is listed at 5.0, but from a smaller pool of 64 reviews—so that perfect score is harder to compare. ([fertilitynetwork.in](https://www.fertilitynetwork.in/jalandhar?utm_source=openai))\n\n**For IVF results, I can’t reliably name a winner:** I couldn’t verify comparable, independently audited, clinic-specific *live-birth* rates. The success-rate figures on clinic directories may use different definitions and patient groups, so don’t compare them at face value.\n\nBefore choosing, ask each centre for its **live-birth rate per cycle started** for patients in your age group, using your own eggs if applicable; whether the figure is per transfer or includes cancelled cycles; and the clinic’s current ART registration. Also ask for the full expected cost, including medicines and frozen transfers. **My practical shortlist would start with Genesis and Aarti, then compare the doctors, lab, transparent outcome data, and costs at a consultation.**",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Genesis Fertility Centre",
+          "Aarti Hospital",
+          "Janam Fertility Centre"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "fertilitynetwork.in",
+          "url": "https://www.fertilitynetwork.in/jalandhar/ivf-centers?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fertilitynetwork.in",
+          "url": "https://www.fertilitynetwork.in/jalandhar?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021693
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which IVF centre in Jalandhar has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Several IVF centres in Jalandhar consistently receive positive patient reviews, report high clinical success rates, and offer advanced embryology laboratories:\n\n---\n\n### 1. **Nova IVF Fertility (Cool Road / Jawahar Nagar)**\n* **Lead Specialist:** Dr. Jasmine Kaur Dahiya (27+ years of clinical experience).\n* **Why it stands out:** \n  * Nova IVF follows standardized, international-level laboratory protocols and advanced embryology procedures (ICSI, blastocyst culture, laser-assisted hatching, PGT testing).\n  * Dr. Jasmine Kaur is widely regarded as one of the most experienced fertility specialists in the Doaba region.\n  * **Patient Feedback:** Reviews frequently mention transparent counsel, individualized treatment plans (rather than a \"one-size-fits-all\" approach), and compassionate staff.\n\n---\n\n### 2. **Virk Fertility Services / Virk Hospital (GTB Nagar)**\n* **Lead Specialist:** Dr. S.P.S. Virk and Dr. Gauravdeep Virk.\n* **Why it stands out:** \n  * One of the oldest and most established dedicated fertility centres in Punjab, with over 30 years in the field.\n  * It has handled a massive volume of cases across Punjab and among the NRI diaspora.\n  * Highly experienced in managing complex, long-standing infertility cases and male infertility.\n  * **Patient Feedback:** Hundreds of documented patient testimonials and high ratings on local platforms for successfully resolving multi-year infertility struggles.\n\n---\n\n### 3. **Indira IVF (Near Football Chowk, Vijay Nagar)**\n* **Why it stands out:** \n  * Part of India’s largest fertility chain, backed by high-tech equipment including closed incubator workstations, micro-fluidics, and electronic witnessing systems to minimize lab errors.\n  * Often more standardized and affordable, with clear package pricing and financing options.\n  * **Patient Feedback:** Popular for structured treatment schedules, cleanliness, modern facility standards, and reliable pregnancy rates for first- or second-cycle patients.\n\n---\n\n### 4. **Star Fertility (Cool Road / Model Town Area)**\n* **Lead Specialist:** Dr. Mandeep Kaur.\n* **Why it stands out:** \n  * Gained significant popularity in recent years for customized, high-touch doctor-patient attention.\n  * Focused heavily on advanced Assisted Reproductive Technology (ART) and individualized stimulation protocols.\n  * **Patient Feedback:** Strong Google and Practo ratings praising Dr. Mandeep's detailed explanations, responsiveness, and positive outcomes in cases with previous IVF failures.\n\n---\n\n### 5. **Genesis Fertility & Surgical Centre (Model Town)**\n* **Lead Specialist:** Dr. Lakhvinder Singh / Dr. Balraj Kaur.\n* **Why it stands out:** \n  * A well-regarded local surgical and fertility centre known for treating underlying anatomical issues (like severe endometriosis, fibroids, or blocked fallopian tubes) alongside fertility treatments.\n  * **Patient Feedback:** Known for ethical practice, realistic expectations, and caring nursing staff.\n\n---\n\n### How to Decide Between Them:\n1. **Initial Consultation:** Visit 1–2 centres first. A reliable centre will run baseline hormonal and semen analyses and explain your **age-specific realistic success rate** rather than promising \"100% success.\"\n2. **Lab Infrastructure:** Ask if the centre has a full-time, in-house embryologist and advanced facilities (like blastocyst culture and vitrification).\n3. **Transparent Billing:** Inquire about all hidden costs upfront (stimulation injections, freezing charges per year, ICSI add-ons, or embryo transfer fees).",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Nova IVF Fertility",
+          "Dr. Jasmine Kaur",
+          "Virk Fertility Services",
+          "Star Fertility"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "indiraivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "novaivffertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fertilitynetwork.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drjasminekaur.com",
+          "url": null,
+          "channelType": "owned",
+          "brandMentioned": true,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drjasminekaur.com",
+          "url": null,
+          "channelType": "owned",
+          "brandMentioned": true,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drmandeepkaur.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.063595
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which IVF centre in Jalandhar has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There’s no reliable public data that proves one Jalandhar clinic has the **best IVF results**—clinics’ success-rate claims aren’t directly comparable and can depend on age, diagnosis, and whether rates mean pregnancy or live birth.\n\nFor **review ratings**, **Janam Fertility Centre** stands out in the listings: about **4.9/5 from roughly 290 reviews**. **Mannat Super Speciality Fertility & IVF Centre** has about **4.8/5 from 789 reviews**, and **Hope Fertility Solutions** about **4.8/5 from 140 reviews**.[3][4][9] If choosing from reviews alone, Janam has the highest listed rating; Mannat has a larger review count.\n\nBefore deciding, ask each clinic for its **live-birth rate per embryo transfer**, broken down by your age and treatment type, plus its total fees, likely number of cycles, and who performs the procedures. Treat advertised success percentages cautiously unless the clinic explains exactly how they’re calculated.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Janam Fertility Centre",
+          "Mannat Super Speciality Fertility & IVF Centre",
+          "Hope Fertility Solutions"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "janamfertilitycentre.com",
+          "url": "https://www.janamfertilitycentre.com/ivf-centre-jalandhar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Jalandhar/Hope-Fertility-Solutions-Near-Tv-Studio-Maan-Scanning-Center-Jalandhar-City/0181PX181-X181-191201130126-E2L3_BZDET",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Jalandhar/Infertility-Centres/nct-10931605",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Jalandhar/Mannat-Super-Speciality-Fertility-Ivf-Centre-Opposite-Sbi-Bank-Lajpat-Nagar/0181PX181-X181-130615113019-C1S1_BZDET",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drmandeepkaur.com",
+          "url": "https://drmandeepkaur.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "sarabhealthcare.com",
+          "url": "https://sarabhealthcare.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fertilityworld.in",
+          "url": "https://fertilityworld.in/blog/best-ivf-centre-in-jalandhar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Jalandhar/Virk-Fertility-Services-Near-Ravidass-Chowk-Satnam-Nagar-Market/0181PX181-X181-120808205103-J4Y5_BZDET",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Jalandhar/ICSI-Treatment-Centres/nct-11308585",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drmandeepkaur.com",
+          "url": "https://drmandeepkaur.com/about-us/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00212
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a IVF centre cost in Jalandhar and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "Assuming you mean **the cost of IVF treatment at a centre** (not the cost of opening one): in Jalandhar, budget roughly **₹1.5–3 lakh for one cycle**, though the final quote can be lower or higher. Online estimates put the base cycle around **₹90,000–₹1.85 lakh**; medicines and add-ons may raise the total. These are estimates, not confirmed clinic prices. ([fertilitynetwork.in](https://www.fertilitynetwork.in/jalandhar/ivf-centers?utm_source=openai))\n\nAsk for a written, itemised quote covering **medicines, egg retrieval and anaesthesia, lab and embryo-transfer fees, ICSI if needed, embryo freezing/storage, and any later frozen-embryo transfer**. One Jalandhar cost guide estimates a base cycle plus stimulation medicines at about **₹1.2–3.05 lakh**, with extras potentially billed separately. ([fertilitynetwork.in](https://www.fertilitynetwork.in/jalandhar?utm_source=openai))\n\n**Which is worth considering?** I can’t reliably name a single “best” centre from online listings. One concrete starting point is **Baweja IVF Centre**: India’s official ART registry shows it as a **Level 2 ART clinic in Jalandhar**, registered through **January 23, 2030**. That confirms its listed registration category—not its success rate or quality—so compare it with at least one other centre before deciding. ([registry.artsurrogacy.gov.in](https://registry.artsurrogacy.gov.in/webprodfiles/clinic_registration_certificate/8806/target_file_reg_artclinic_certificate2026-06-14_155240_16598.pdf?utm_source=openai))\n\nAt each consultation, ask for:\n- The clinic’s ART registration certificate and the treating doctor’s qualifications.\n- A **total-cycle estimate**, including likely medicines and possible add-ons.\n- Success rates for patients of your age and diagnosis, and whether the figure means pregnancy or live birth.\n- How often you’ll need to visit and what happens if a cycle is cancelled.\n\nI’d choose based on **clear pricing, a doctor who explains alternatives, and relevant age-specific outcomes**, not a “guaranteed baby” claim. If you meant the **cost of setting up an IVF centre**, say so—that’s a different question.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Baweja IVF Centre"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "fertilitynetwork.in",
+          "url": "https://www.fertilitynetwork.in/jalandhar/ivf-centers?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fertilitynetwork.in",
+          "url": "https://www.fertilitynetwork.in/jalandhar?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "registry.artsurrogacy.gov.in",
+          "url": "https://registry.artsurrogacy.gov.in/webprodfiles/clinic_registration_certificate/8806/target_file_reg_artclinic_certificate2026-06-14_155240_16598.pdf?utm_source=openai",
+          "channelType": "reference",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021952
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a IVF centre cost in Jalandhar and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "### 1. Cost of IVF in Jalandhar\n\nOn average, a standard IVF cycle in Jalandhar costs between **₹1,50,000 and ₹2,50,000** per cycle. However, depending on whether medications, advanced procedures, or frozen transfers are required, the total expense can range from **₹1,20,000 to ₹3,50,000+**.\n\n#### Cost Breakdown:\n\n| Procedure / Stage | Estimated Cost (INR) | Notes |\n| :--- | :--- | :--- |\n| **Initial Consultations & Tests** | ₹10,000 – ₹25,000 | Hormonal profiles, semen analysis, ultrasound (USG), infectious disease screening. |\n| **Basic IVF Cycle (Clinical Charges)** | ₹90,000 – ₹1,40,000 | Egg retrieval (OPU), embryology lab handling, and fresh embryo transfer. |\n| **Stimulation Injections & Medications** | ₹50,000 – ₹90,000 | Varies heavily based on the woman's age, body weight, and ovarian reserve (AMH level). |\n| **ICSI (Intracytoplasmic Sperm Injection)** | + ₹20,000 – ₹40,000 | Typically recommended for male factor infertility or low fertilization rates. |\n| **Frozen Embryo Transfer (FET)** | ₹40,000 – ₹70,000 | Often needed if fresh transfer is deferred to avoid ovarian hyperstimulation (OHSS). |\n| **Embryo Freezing & Storage (1 Year)** | ₹20,000 – ₹45,000 | Annual cryopreservation fee for unused surplus embryos. |\n| **PGT-A (Genetic Screening)** | ~ ₹18,000 – ₹25,000 per embryo | Optional add-on for recurrent pregnancy loss or advanced maternal age. |\n\n---\n\n### 2. Which IVF Centres in Jalandhar are \"Worth It\"?\n\nA clinic is considered \"worth it\" if it offers **in-house experienced embryologists, a clean and standardized lab, transparent pricing without hidden injection fees, and low pushiness for unnecessary add-ons**. \n\nThe most reputable and highly regarded centres in Jalandhar include:\n\n#### 1. Virk Fertility Services (Guru Teg Bahadur Nagar / Model Town)\n* **Reputation:** One of the earliest and most respected fertility clinics in Punjab, founded by Dr. S.P.S. Virk (an experienced clinical embryologist/geneticist) and Dr. Gauravdeep Virk.\n* **Why it’s worth it:** Strong focus on genetics, embryology lab standards, and handling difficult/repeatedly failed IVF cases. It is locally trusted across the Doaba belt.\n\n#### 2. Nova IVF Fertility / Clinic of Dr. Jasmine Kaur (Cool Road, New Jawahar Nagar)\n* **Reputation:** Led by Dr. Jasmine Kaur Dahiya (27+ years of clinical experience).\n* **Why it’s worth it:** Combines the clinical expertise of a senior local specialist with the protocols and equipment of the Nova IVF brand. Known for high clinical pregnancy rates, individualized protocols, and modern lab equipment.\n\n#### 3. Genesis Fertility Centre (Model Town)\n* **Reputation:** Headed by Dr. Sonia Kamboj (30+ years in reproductive medicine).\n* **Why it’s worth it:** Very high patient satisfaction regarding bedside manner and personalized care. They avoid the \"conveyor-belt\" batching approach common in some large commercial chains.\n\n#### 4. Vardaan Medical Center (Mota Singh Nagar)\n* **Reputation:** Over two decades of history in North India, catering widely to domestic and NRI patients.\n* **Why it’s worth it:** Complete women’s healthcare infrastructure under one roof. They offer structured multi-attempt packages and have considerable volume experience with complex donor/surrogacy and advanced cases.\n\n#### 5. Indira IVF (Near Football Chowk, Vijay Nagar)\n* **Reputation:** Part of India’s largest corporate fertility hospital network.\n* **Why it’s worth it:** **Best for affordability and structured financial plans.** They offer zero-cost EMI schemes, standardized transparent packages, and high procedure volume. However, patient interaction can feel more commercialized compared to standalone doctor-led clinics.\n\n#### 6. Birla Fertility & IVF / Cloudnine Fertility (Jawahar Nagar)\n* **Reputation:** Premium national healthcare chains offering advanced fertility care.\n* **Why it’s worth it:** Best for couples seeking ultra-clean, modern corporate infrastructure, international-grade embryology labs, and comprehensive transparency. Costs sit slightly on the higher end of the spectrum.\n\n---\n\n### 3. How to Decide What's \"Worth It\" for Your Case\n\nBefore paying any registration or advance deposit:\n1. **Clarify the Injections Cost:** Many clinics quote a low base package of ₹90,000–₹1,10,000, leaving out the gonadotropin injections, which can add ₹50,000–₹80,000 to your bill. Ask for an **\"all-inclusive estimate with stimulation injections.\"**\n2. **Consult 2 Doctors First:** Book an initial consultation at a doctor-led clinic (e.g., **Virk Fertility** or **Dr. Jasmine Kaur**) and one high-volume/corporate center (e.g., **Indira IVF** or **Birla Fertility**). Compare their approach to your medical history and see which doctor gives you realistic expectations rather than making guaranteed promises.\n3. **Ask About In-House Embryologists:** Always confirm that the egg retrieval, fertilization, and transfer are handled by dedicated in-house specialists, not visiting part-timers who treat patients in fixed batches.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Virk Fertility Services",
+          "Nova IVF Fertility",
+          "Dr. Jasmine Kaur",
+          "Genesis Fertility Centre",
+          "Birla Fertility"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "worldfertilityservices.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "birlafertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "birlafertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "novaivffertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "virkivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "virkivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drjasminekaur.com",
+          "url": null,
+          "channelType": "owned",
+          "brandMentioned": true,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "novaivffertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fertilitynetwork.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "vardaanwomenhospital.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiraivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "cloudninefertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "cloudninefertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.064369
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a IVF centre cost in Jalandhar and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "**Budget about ₹1.2–₹2 lakh for a standard IVF cycle in Jalandhar**, but a realistic quote can rise to roughly **₹1.7–₹4.2 lakh** once medicines, tests, freezing, ICSI, or other add-ons are included. Published estimates differ considerably, so treat advertised “starting from” prices as a starting point—not the full bill.[3][4][7][8]\n\nFor a centre to shortlist, **Indira IVF** publishes a starting price of ₹1 lakh per cycle and says the final cost depends on your reports and treatment needs; **Nova IVF** is another local option. A directory lists both, but its ratings and listed base price alone aren’t enough to show which will give you the best care or outcome.[3][8] I wouldn’t name a definitive “best” based on clinic marketing or headline success rates.\n\nBefore choosing, get **itemised written quotes from at least two centres** and ask:\n- Does the quote include medicines, monitoring, egg retrieval, lab work and embryo transfer?\n- What would ICSI, embryo freezing/storage, or a frozen transfer cost extra?\n- What is the clinic’s **live-birth rate for patients in my age group**, per egg retrieval—not just a general “success rate”?\n- Who will handle treatment, and is the centre registered under India’s ART law?\n\nIf your total budget is tight, compare the **all-in cost and what’s excluded**, not just the lowest advertised package. Age and diagnosis affect both treatment recommendations and likely success, so a fertility specialist can give a meaningful estimate after reviewing your reports.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "worldfertilityservices.com",
+          "url": "https://worldfertilityservices.com/blog/best-ivf-clinics-in-jalandhar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "selectivf.com",
+          "url": "https://selectivf.com/best-ivf-centre-in-jalandhar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ivfsaathi.in",
+          "url": "https://www.ivfsaathi.in/clinics/city/jalandhar",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "birlafertility.com",
+          "url": "https://birlafertility.com/cost/ivf-cost-in-jalandhar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fertilityworld.in",
+          "url": "https://fertilityworld.in/blog/best-ivf-centre-in-jalandhar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "birlafertility.com",
+          "url": "https://birlafertility.com/treatment/ivf-in-jalandhar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "parentvibes.in",
+          "url": "https://parentvibes.in/ivf-costs/jalandhar",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiraivf.com",
+          "url": "https://www.indiraivf.com/punjab/best-ivf-center-in-jalandhar",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Jalandhar/IVF-Centres-for-Infertility/nct-10278216-att-gyn1496",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "janamfertilitycentre.com",
+          "url": "https://www.janamfertilitycentre.com/ivf-centre-jalandhar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00185
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which IVF centre in Jalandhar should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "I wouldn’t pick an IVF centre from online ratings or “success-rate” claims alone. **As a starting point for comparison—not an endorsement—you could consult Indira IVF (Vijay Nagar), NHS Hospital (near Kapurthala Chowk), and Sarabjeet ART Clinic (Defence Colony).** They appear in India’s National ART & Surrogacy Registry list for Jalandhar. Registry listing is a baseline check, **not proof that one clinic has better outcomes**. ([registry.artsurrogacy.gov.in](https://registry.artsurrogacy.gov.in/clinic/list?type=register-clinic&utm_source=openai))\n\nBefore choosing, ask each centre to:\n\n- Show its **current government ART registration certificate** for that exact location, and confirm it’s authorised for the treatment being proposed.\n- Give you **age-specific live-birth figures per IVF cycle started**—not just pregnancy rates—and explain what’s included in the numbers.\n- Provide a written, itemised estimate covering medicines, ICSI if proposed, freezing/storage, and later transfers.\n- Let you meet the fertility doctor who will oversee your care, and explain why IVF is recommended over other options.\n\nBe cautious of guaranteed-baby promises or pressure to pay for a package immediately. If you share your age range, how long you’ve been trying, and whether you’ve had testing or IVF before, I can help you prepare questions for consultations.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "registry.artsurrogacy.gov.in",
+          "url": "https://registry.artsurrogacy.gov.in/clinic/list?type=register-clinic&utm_source=openai",
+          "channelType": "reference",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021969
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which IVF centre in Jalandhar should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Choosing a trustworthy IVF centre involves looking at clinical success rates, lab standards, transparent pricing, and the credentials of the fertility specialist and embryology team. \n\nIn Jalandhar, several centres have established reputations, falling broadly into two categories: **nationally standardized fertility networks** and **well-regarded local specialist clinics**.\n\n---\n\n### 1. Leading National Chains (High Lab Standards & Standardized Protocols)\n\n* **Nova IVF Fertility (Cool Road / New Jawahar Nagar)**\n  * **Why consider them:** Nova is known for stringent quality control, cleanroom embryology labs, and advanced reproductive techniques (such as ICSI, PGT, and blastocyst culture). \n  * **Key Doctor:** Led by experienced specialists such as Dr. Jasmine Kaur Dahiya.\n  * **Best for:** Couples looking for corporate hospital-grade lab protocols and established national quality standards.\n\n* **Indira IVF (Vijay Nagar)**\n  * **Why consider them:** Indira IVF is India’s largest fertility chain, recognized for high patient volume, structured treatment packages, and accessible pricing.\n  * **Best for:** Couples seeking structured, budget-conscious packages and transparent installment/financing options.\n\n---\n\n### 2. Reputable Local Specialist Centres (Personalized Care)\n\n* **Genesis Fertility & Surgical Centre (Model Town / New Jawahar Nagar)**\n  * **Why consider them:** Known for offering personalized attention rather than high-turnaround corporate care. \n  * **Key Doctor:** Dr. Sonia Kamboj.\n  * **Best for:** Patients who prefer a dedicated single doctor managing their case start-to-finish without being passed between multiple staff.\n\n* **Star Fertility (Dr. Mandeep Kaur)**\n  * **Why consider them:** Dr. Mandeep Kaur is known for her specialized qualifications in reproductive medicine.\n  * **Best for:** Complex female or male factor cases requiring dedicated reproductive endocrinology evaluation.\n\n* **Virk Hospital / Fertility Centre**\n  * **Why consider them:** One of Jalandhar’s older, well-established healthcare centres handling obstetrics, gynaecology, and assisted reproduction.\n  * **Best for:** Patients who prefer an established multispeciality hospital setting that can handle delivery and postpartum care under one roof.\n\n---\n\n### How to Decide Which One to Trust\n\nBefore committing to an IVF cycle at any clinic, use this checklist during your initial consultation:\n\n1. **Ask About the Embryologist:** \n   * A successful IVF cycle depends heavily on the lab. Ask if the clinic has a **full-time, in-house embryologist** or if they use a visiting consultant (in-house is generally safer and more consistent).\n2. **Watch Out for \"100% Guarantees\":**\n   * Medical science cannot guarantee IVF outcomes. Any clinic that promises a \"100% guaranteed baby\" or hides statistical risks is violating medical ethics under India's ART (Assisted Reproductive Technology) regulations.\n3. **Check Financial Transparency:**\n   * Inquire about the **complete cost breakdown**:\n     * Does the quote include injections/medications (which often cost ₹40,000–₹80,000 extra)?\n     * What are the charges for embryo freezing and annual storage?\n     * What is the fee if a second embryo transfer is required?\n4. **Compliance with the ART Act:**\n   * Ensure the clinic is registered under the National ART and Surrogacy Board.\n\n**Recommended Next Step:** Book initial consultations with **two different centres** (for example, one national centre like **Nova IVF** and one local specialist like **Genesis** or **Star Fertility**). Compare how thoroughly the doctor reviews your medical history, whether they explain *why* a particular protocol is chosen, and how comfortable you feel with their communication.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Nova IVF Fertility",
+          "Dr. Jasmine Kaur",
+          "Star Fertility"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "novaivffertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drjasminekaur.com",
+          "url": null,
+          "channelType": "owned",
+          "brandMentioned": true,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiraivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "threebestrated.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drmandeepkaur.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "whatclinic.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.034244
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which IVF centre in Jalandhar should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t enough reliable evidence to name one IVF centre as definitively “best.” **Genesis Fertility & Surgical Centre, Nova IVF, and Janam Fertility Centre** are reasonable places to compare: local listings include them among Jalandhar’s recommended clinics, but ratings and promotional “success-rate” claims alone don’t establish clinical quality.[2][7]\n\nBefore choosing, book consultations at two or three centres and ask each for:\n- The treating doctor’s fertility-specialty qualifications and who will oversee your care.\n- **Your age- and diagnosis-specific live-birth rates per started cycle**—not just pregnancy rates—and how they calculate them.\n- A written, itemized estimate covering medication, procedures, freezing/storage, and any repeat cycles.\n- What happens if complications arise, and which procedures or add-ons are optional.\n\nAsk to see the centre’s current registration and verify the doctor and facility through official records. Be cautious of anyone guaranteeing a baby, pressuring you to start immediately, or refusing to explain outcomes and costs. A second opinion is especially useful before committing to IVF.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Janam Fertility Centre"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "selectivf.com",
+          "url": "https://selectivf.com/best-ivf-centre-in-jalandhar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "threebestrated.in",
+          "url": "https://threebestrated.in/fertility-clinics-in-jalandhar-pb",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiraivf.com",
+          "url": "https://www.indiraivf.com/punjab/best-ivf-center-in-jalandhar",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drmandeepkaur.com",
+          "url": "https://drmandeepkaur.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Jalandhar/Infertility-Centres/nct-10931605",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Jalandhar/Infertility-Clinics/nct-10265454",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Jalandhar/Test-Tube-Baby-Centres/nct-11196519",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Jalandhar/ICSI-Treatment-Centres/nct-11308585",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "sarabhealthcare.com",
+          "url": "https://sarabhealthcare.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "janamfertilitycentre.com",
+          "url": "https://www.janamfertilitycentre.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.0021
+    }
+  ]
+}
