@@ -56,3 +56,32 @@
 - **Next:** Next pair in rotation: Kolkata · real_estate.
 
 
+### Run — 09:35 IST (Kolkata · real_estate)
+- **Scheduled Pair:** Kolkata × real_estate
+- **Rubric:** v2 (qualified at 65 or above, benched from 50)
+- **Qualified Accounts:** 14 / 20
+- **Benched This Run (saved with status bench):** 13 (13 verified in the prospects table)
+- **Benched Re-score (v2, before discovery):** 0 eligible · 0 promoted · 0 still benched · 0 rejected · 0 not probed
+- **Dim 4 Probes (gemini):** 28 completed · 0 failed · 0 skipped at daily cap · 0 skipped, engine unavailable · probe spend $0.3690 USD
+- **Validator Funnel:**
+  - Raw Candidates (Places API): 55 (from 4 searches; 44 needed no separate details call)
+  - Live DNS Passed: 40 (Failed: 15)
+  - Playbook C Disqualified (Enterprise Chains): 0
+  - Place Details Enriched: 11 (Failed: 0)
+  - Email Verified via Hunter: 0
+  - Published Business Email (own website): 23
+  - Places Phone Verified (Owner-Run <50 staff only): 10
+  - Contact Unverified / Dropped: 7
+  - Fit Score >= 65: 14 (Sub-cutoff: 19, of which benched: 13, Not probed: 0)
+  - Write Gate Validated: 14 (Rejected: 0)
+- **Places API Daily Quota:** 28 / 95 calls
+- **Estimated Run Cost:** $0.0417 USD
+- **Review Card:** Not posted (Slack dispatch unavailable or skipped)
+
+#### Standup Contribution (18:00 IST):
+- **Did:** Sourced and qualified 14 accounts for Door AEO in Kolkata (real_estate) with avg fit score 69.4 (Shortfall of 6 accounts: 55 candidates discovered via Places, 40 DNS alive, 0 disqualified by Playbook C, 11 Place Details enriched, 0 email verified via Hunter, 10 owner phones, 14 scored >= 65, 13 benched); Places API quota: 28/95 calls; Dim 4 probes: 28 ($0.3690).
+- **Blocked:** None.
+- **Need from the Architect:** Architect review on the daily approval card in #revenue.
+- **Next:** Next pair in rotation: Coimbatore · hospitals.
+
+
