@@ -27,3 +27,32 @@
 - **Next:** Next pair in rotation: Bathinda · cosmetic_dental.
 
 
+### Run — 09:31 IST (Bathinda · cosmetic_dental)
+- **Scheduled Pair:** Bathinda × cosmetic_dental
+- **Rubric:** v2 (qualified at 65 or above, benched from 50)
+- **Qualified Accounts:** 2 / 20
+- **Benched This Run (saved with status bench):** 1 (1 verified in the prospects table)
+- **Benched Re-score (v2, before discovery):** 0 eligible · 0 promoted · 0 still benched · 0 rejected · 0 not probed
+- **Dim 4 Probes (gemini):** 3 completed · 0 failed · 0 skipped at daily cap · 0 skipped, engine unavailable · probe spend $0.0990 USD
+- **Validator Funnel:**
+  - Raw Candidates (Places API): 20 (from 1 searches; 5 needed no separate details call)
+  - Live DNS Passed: 5 (Failed: 15)
+  - Playbook C Disqualified (Enterprise Chains): 0
+  - Place Details Enriched: 15 (Failed: 0)
+  - Email Verified via Hunter: 0
+  - Published Business Email (own website): 2
+  - Places Phone Verified (Owner-Run <50 staff only): 2
+  - Contact Unverified / Dropped: 1
+  - Fit Score >= 65: 2 (Sub-cutoff: 2, of which benched: 1, Not probed: 0)
+  - Write Gate Validated: 2 (Rejected: 0)
+- **Places API Daily Quota:** 22 / 95 calls
+- **Estimated Run Cost:** $0.0129 USD
+- **Review Card:** Not posted (Slack dispatch unavailable or skipped)
+
+#### Standup Contribution (18:00 IST):
+- **Did:** Sourced and qualified 2 accounts for Door AEO in Bathinda (cosmetic_dental) with avg fit score 77.5 (Shortfall of 18 accounts: 20 candidates discovered via Places, 5 DNS alive, 0 disqualified by Playbook C, 15 Place Details enriched, 0 email verified via Hunter, 2 owner phones, 2 scored >= 65, 1 benched); Places API quota: 22/95 calls; Dim 4 probes: 3 ($0.0990).
+- **Blocked:** None.
+- **Need from the Architect:** Architect review on the daily approval card in #revenue.
+- **Next:** Next pair in rotation: Delhi NCR · ivf_fertility.
+
+
