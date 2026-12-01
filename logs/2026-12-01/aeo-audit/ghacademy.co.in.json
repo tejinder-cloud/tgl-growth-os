@@ -1,0 +1,956 @@
+{
+  "brand": {
+    "name": "GH Academy",
+    "primaryDomain": "ghacademy.co.in",
+    "domains": [
+      "ghacademy.co.in"
+    ],
+    "variants": [
+      "GH Academy",
+      "ghacademy"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-12-01T05:35:30.302Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "Vajiram & Ravi": 7,
+      "VisionIAS": 3,
+      "Next IAS": 5,
+      "ForumIAS": 3,
+      "Drishti IAS": 8,
+      "Vidyamandir Classes": 5,
+      "Allen Career Institute": 5,
+      "FIITJEE": 4,
+      "Aakash Institute": 5,
+      "Physics Wallah": 4,
+      "PW Vidyapeeth": 4,
+      "T.I.M.E": 7,
+      "IMS Learning Resources": 1,
+      "Career Launcher": 8,
+      "LegalEdge": 5,
+      "Clat Possible": 4,
+      "KD Campus": 5,
+      "Career Power": 3,
+      "Paramount Coaching": 3,
+      "Aldine CA": 1,
+      "JK Shah Classes": 1,
+      "Vision IAS": 4,
+      "Mahendra’s Institute": 1,
+      "Rau’s IAS Study Circle": 1
+    },
+    "citationDomains": {
+      "letsdiskuss.com": 5,
+      "vivechnaias.com": 1,
+      "topcoachingindelhi.com": 1,
+      "collegedunia.com": 4,
+      "justdial.com": 5,
+      "tutorguideinindia.com": 2,
+      "merithub.com": 2,
+      "centers.aakash.ac.in": 1,
+      "aakash.ac.in": 1,
+      "clatcoachingdelhi.com": 1,
+      "career720.com": 1,
+      "batchpro.in": 1,
+      "shrirajias.com": 1,
+      "shiksha.com": 1,
+      "mbauniverse.com": 1,
+      "digigofly.com": 2,
+      "coachingrank.in": 2,
+      "kremlinclasses.com": 1,
+      "coachingclassesnearme.com": 2,
+      "collegedwar.com": 1,
+      "careerplatform.in": 1,
+      "gokalki.com": 1
+    },
+    "totalCostUsd": 0.0829,
+    "totalCostInr": 7.69
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "Drishti IAS",
+    "winningCompetitorCount": 8,
+    "topCitationGap": "letsdiskuss.com",
+    "formattedText": "GH Academy was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name GH Academy in any of the 5 questions. Drishti IAS was named most often instead, in 8 of 15 answers. The questions where GH Academy did worst: \"Best coaching institute in Delhi NCR\" (0 of 3 assistants named GH Academy); \"Top coaching institute near me in Delhi NCR\" (0 of 3 assistants named GH Academy)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Delhi NCR",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one “best” coaching institute across Delhi NCR—the right choice depends on your exam. A useful starting shortlist i..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Delhi NCR",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "“Best” depends on which exam or subject you need coaching for—and your neighborhood. A quick starting shortlist: - NEET/JEE: Aa..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Delhi NCR has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one “best” coaching institute across Delhi NCR—the answer depends on the exam . For JEE/NEET , Aakash and Allen are..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Delhi NCR and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "Coaching fees in Delhi NCR vary widely by exam and course. As a rough guide, expect ₹25,000–₹65,000 for many competitive-exam c..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Delhi NCR should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one coaching institute in Delhi NCR that’s best for everyone—it depends on which exam you’re preparing for . A broa..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Delhi NCR",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "“Best” depends on what you’re preparing for. Which course or exam do you mean—**UPSC, JEE/NEET, CAT, SSC/banking, IELTS, or something else**? If you share your preferred area in Delhi NCR and budget, I can compare suitable institutes.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [],
+      "costUsd": 0.000518
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Delhi NCR",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because Delhi NCR is one of India’s largest education hubs, the \"best\" coaching institute depends heavily on the **specific competitive exam or academic field** you are targeting. \n\nHere is a breakdown of the top, most reputable coaching institutes in Delhi NCR categorized by exam:\n\n---\n\n### 1. UPSC / Civil Services (IAS/IPS)\n*Primary Hubs: Old Rajinder Nagar (ORN), Karol Bagh, Mukherjee Nagar*\n* **Vajiram & Ravi (ORN):** The most storied institute for General Studies and several optional subjects.\n* **VisionIAS (Karol Bagh / ORN):** Renowned nationwide for its test series, current affairs, and comprehensive foundation courses.\n* **Next IAS (ORN):** Rapidly growing with top faculty for GS and engineering-background aspirants.\n* **ForumIAS (Karol Bagh / ORN):** Highly regarded for answer writing, mentorship, and Prelims/Mains test series.\n* **Drishti IAS (Mukherjee Nagar / Karol Bagh):** The premier choice for Hindi-medium aspirants, also offering top-tier English batches.\n\n---\n\n### 2. Engineering Entrance (IIT-JEE Main & Advanced)\n*Primary Hubs: Kalu Sarai (Near Hauz Khas), South Extension, Janakpuri, Noida, Gurugram*\n* **Vidyamandir Classes (VMC):** Founded in Delhi, VMC has a stellar track record and deep roots in NCR for JEE prep.\n* **Allen Career Institute:** Massive presence across Delhi NCR (South Ex, Janakpuri, Noida, Gurugram) with top-rank consistency.\n* **FIITJEE (Kalu Sarai):** Historically one of the dominant JEE coaching brands in South Delhi.\n* **Sri Chaitanya / Narayana:** Strong, disciplined test-oriented programs across NCR branches.\n\n---\n\n### 3. Medical Entrance (NEET-UG)\n*Primary Hubs: South Extension, Janakpuri, Preet Vihar, Kalu Sarai, Noida*\n* **Aakash Institute:** Born and headquartered in Delhi; remains the gold standard for medical entrance prep across multiple NCR centers.\n* **Allen Career Institute:** Strong faculty pool and high success rates for top medical colleges.\n* **Physics Wallah (PW Vidyapeeth):** A popular, budget-friendly offline/hybrid option with rapid growth in Delhi NCR.\n\n---\n\n### 4. Management / MBA (CAT, XAT, SNAP)\n*Primary Hubs: Connaught Place (CP), South Extension, Kalu Sarai, Sector 18 Noida*\n* **T.I.M.E. (Triumphant Institute of Management Education):** Consistent results, extensive AIMCAT mock series, and top faculty in CP and South Ex.\n* **IMS Learning Resources:** Excellent personal mentoring, GD/PI preparation, and mock tests.\n* **Career Launcher (CL):** Founded in Delhi; widely respected for Quant and VARC prep.\n\n---\n\n### 5. Law Entrance (CLAT, AILET)\n*Primary Hubs: Connaught Place, South Extension, Pitampura*\n* **LegalEdge (Toprankers):** Known for rigorous test series and high top-100 rank conversion.\n* **Career Launcher (LST - Law School Tutorials):** One of the oldest and most established CLAT prep brands.\n* **Clat Possible:** Great faculty and personalized attention for AILET (NLU Delhi) and CLAT.\n\n---\n\n### 6. SSC CGL, Banking (IBPS/SBI), & Railways\n*Primary Hubs: Mukherjee Nagar, Laxmi Nagar, GTB Nagar*\n* **KD Campus (Neetu Singh):** Dominant for English and SSC CGL preparation in North Delhi.\n* **Career Power (Adda247):** Specialized focus on Banking PO/Clerk and SSC exams.\n* **Paramount Coaching:** Another long-standing player in Mukherjee Nagar for general government job recruitment.\n\n---\n\n### 7. Chartered Accountancy (CA Foundation / Inter / Final)\n*Primary Hubs: Laxmi Nagar, Pitampura*\n* **Aldine CA (CA Parveen Sharma):** Renowned across India for CA Accounts and Advanced Accounts.\n* **JK Shah Classes:** Comprehensive programs for all levels of the CA curriculum.\n\n---\n\n### How to Choose the Right One:\n1. **Target Stream:** Always choose an institute that specializes in your exact exam rather than a generic provider.\n2. **Batch Size:** Top institutes often have 100–300+ students per batch; if you need personal attention, ask about mentorship systems or smaller satellite batches.\n3. **Location & Commute:** Staying near the coaching hubs (or choosing a center near the Delhi Metro Pink/Yellow lines) saves valuable study hours.\n\n***\n\n**Which exam or subject are you planning to prepare for?** Let me know so I can share specific branch recommendations, faculty details, and fee structures.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Vajiram & Ravi",
+          "VisionIAS",
+          "Next IAS",
+          "ForumIAS",
+          "Drishti IAS",
+          "Vidyamandir Classes",
+          "Allen Career Institute",
+          "FIITJEE",
+          "Aakash Institute",
+          "Physics Wallah",
+          "PW Vidyapeeth",
+          "T.I.M.E",
+          "IMS Learning Resources",
+          "Career Launcher",
+          "LegalEdge",
+          "Clat Possible",
+          "KD Campus",
+          "Career Power",
+          "Paramount Coaching",
+          "Aldine CA",
+          "JK Shah Classes"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.006605
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Delhi NCR",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one “best” coaching institute across Delhi NCR—the right choice depends on your exam. A useful starting shortlist is:\n\n- **JEE/NEET:** Allen or Aakash; compare the specific branch, faculty, batch size, and recent results before enrolling.[1][10]\n- **UPSC:** Drishti IAS or Vajirao & Reddy are among the Delhi institutes listed for civil-services preparation.[4][8]\n- **SSC/banking:** Compare local options such as Career Power and Paramount, checking the course for your exact exam and the branch’s current reviews.[5]\n\nBefore paying, attend a demo class, confirm who will teach your batch, ask for the full fee/refund terms, and speak with current students. Tell me **which exam** you’re preparing for and your preferred area or budget, and I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Drishti IAS",
+          "Career Power"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "letsdiskuss.com",
+          "url": "https://www.letsdiskuss.com/post/delhis-top-coaching-centers-full-fees-hubs-and-exams-list",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "vivechnaias.com",
+          "url": "https://vivechnaias.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "topcoachingindelhi.com",
+          "url": "https://topcoachingindelhi.com/top-10-coaching-in-delhi-ncr/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/delhi-ncr-institutes",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi/Competitive-Exam-Tutorials/nct-10966995",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tutorguideinindia.com",
+          "url": "https://tutorguideinindia.com/top-10-upsc-coaching-in-delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi/Tutorials-For-UGC-Net-Exam/nct-11239009",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/delhi-ncr-institutes/page-2",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "merithub.com",
+          "url": "https://merithub.com/coaching/coaching-centers-in-delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/jee-main-institutes-in-delhi-ncr/page-5",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00228
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Delhi NCR",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "Which **exam or course** are you looking for—UPSC, JEE, NEET, CAT, SSC, or something else—and which part of NCR are you in (for example, Noida, Gurugram, Ghaziabad, Faridabad, or a Delhi neighborhood)?\n\n“Near me” doesn’t give me your exact location, and the best shortlist depends on the course. For example, Aakash lists Delhi centers for NEET/JEE, while IMS Delhi offers CAT and other test prep. ([centers.aakash.ac.in](https://centers.aakash.ac.in/location/delhi?utm_source=openai))",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "centers.aakash.ac.in",
+          "url": "https://centers.aakash.ac.in/location/delhi?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.01116
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Delhi NCR",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because Delhi NCR is India’s biggest educational hub, the \"top\" institute depends heavily on the **exam or stream** you are preparing for. \n\nHere is a breakdown of the highest-rated coaching institutes across Delhi NCR, categorized by exam along with their prime hub locations:\n\n---\n\n### 1. UPSC / Civil Services Coaching\n*Best Known Hubs: Old Rajinder Nagar (ORN), Karol Bagh, and Mukherjee Nagar (GTB Nagar)*\n* **Vision IAS** (Old Rajinder Nagar, Karol Bagh, Mukherjee Nagar) – Renowned for its test series, current affairs, and comprehensive GS programs.\n* **Vajiram & Ravi** (Old Rajinder Nagar) – The legacy choice for UPSC preparation with an established faculty network.\n* **Next IAS** (Old Rajinder Nagar) – Highly popular in recent years, especially among engineering/technical graduates entering UPSC.\n* **Drishti IAS** (Mukherjee Nagar, Karol Bagh, Noida) – Market leader for Hindi medium, with a rapidly growing English-medium program.\n* **ForumIAS** (Karol Bagh, Patna/online options) – Widely chosen for mains answer writing and mentorship.\n\n---\n\n### 2. Engineering (IIT-JEE Main & Advanced)\n*Best Known Hubs: Kalu Sarai (Hauz Khas), Punjabi Bagh, South Extension, Noida (Sec 62), Gurugram*\n* **Allen Career Institute** (Kalu Sarai, Janakpuri, Noida, Gurugram, Punjabi Bagh) – One of the most organized classroom models with consistent top ranks.\n* **Vidyamandir Classes (VMC)** (Pitampura, Punjabi Bagh, Anand Vihar, Noida, Gurugram) – Delhi NCR’s home-grown powerhouse, particularly strong in conceptual teaching and computer-based testing.\n* **FIITJEE** (Kalu Sarai, Punjabi Bagh, South Delhi, Noida) – Known for rigorous advanced-level problem solving.\n* **Physics Wallah (PW Vidyapeeth)** (Janakpuri, Kalu Sarai, Laxmi Nagar, Noida) – Best budget-friendly offline hybrid coaching center.\n\n---\n\n### 3. Medical (NEET-UG)\n*Best Known Hubs: South Extension, Janakpuri, Kalu Sarai, Preet Vihar, Noida*\n* **Aakash Institute / Aakash BYJU'S** (South Extension, Janakpuri, Noida, Gurugram, Dwarka, Laxmi Nagar) – Undisputed leader in Delhi NCR for biology and NEET-focused curriculum.\n* **Allen Career Institute** (Kalu Sarai, Punjabi Bagh, Janakpuri, Noida) – Fierce competitor to Aakash with strong faculty and study material.\n* **PW Vidyapeeth** (Multiple centers across Delhi, Noida, and Faridabad) – High-volume, affordable option with strong digital-offline integration.\n\n---\n\n### 4. MBA / CAT Entrance\n*Best Known Hubs: Connaught Place (CP), South Extension, Kalu Sarai, Noida (Sector 18), Gurugram*\n* **T.I.M.E. (Triumphant Institute of Management Education)** (CP, South Ext, Noida, Gurugram) – Famous for its AIMCAT mock series and structured syllabus.\n* **IMS Learning** (CP, Kailash Colony, Noida, Gurugram) – Highly regarded for GD/PI preparation, mentorship, and personalized doubt resolution.\n* **Career Launcher (CL)** (CP, Kailash Colony, Preet Vihar, Noida, Gurugram) – Strong quant and verbal faculty with extensive test series.\n\n---\n\n### 5. SSC, Banking, & State Govt Exams\n*Best Known Hubs: Mukherjee Nagar, Laxmi Nagar, Munirka*\n* **KD Campus / Neetu Singh English** (Mukherjee Nagar, GTB Nagar) – Market leader for SSC CGL, CHSL, and general competition English.\n* **Paramount Coaching** (Mukherjee Nagar, Laxmi Nagar) – Comprehensive classroom programs for SSC and allied exams.\n* **Mahendra’s Institute** (Laxmi Nagar, Rohini, Gurugram) – Very popular for Bank PO and Clerk preparation.\n\n---\n\n### 6. Law Entrance (CLAT / AILET)\n*Best Known Hubs: South Extension, Connaught Place, Noida*\n* **LegalEdge (Toprankers)** (South Extension, Mukherjee Nagar, Noida) – High conversion rate for top NLUs.\n* **Career Launcher (LST - Law School Tutorials)** (Multiple centers across Delhi NCR).\n* **Clat Possible** (Connaught Place, South Delhi).\n\n---\n\n### Quick Next Steps to Find the Closest Branch:\n1. **Specify Your Exam:** If you reply with the **specific exam** (e.g., JEE, UPSC, NEET, CAT) and your **general neighborhood** (e.g., South Delhi, East Delhi, Rohini, Noida, Gurugram, or Ghaziabad), I can pinpoint the best center and nearest branch for you.\n2. **Demo Lectures:** Most of these institutes offer 2–3 free trial classes. Always attend demo classes to check the specific faculty batch before paying admission fees.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Vision IAS",
+          "Vajiram & Ravi",
+          "Next IAS",
+          "Drishti IAS",
+          "ForumIAS",
+          "Allen Career Institute",
+          "Vidyamandir Classes",
+          "FIITJEE",
+          "Physics Wallah",
+          "PW Vidyapeeth",
+          "Aakash Institute",
+          "T.I.M.E",
+          "Career Launcher",
+          "KD Campus",
+          "Paramount Coaching",
+          "Mahendra’s Institute",
+          "LegalEdge",
+          "Clat Possible"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.006952
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Delhi NCR",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "“Best” depends on **which exam or subject** you need coaching for—and your neighborhood. A quick starting shortlist:\n\n- **NEET/JEE:** Aakash has multiple Delhi NCR centers, including Patel Nagar; compare the specific branch, faculty, and batch before enrolling.[8]\n- **UPSC:** Drishti IAS is listed in Mukherjee Nagar; Vajirao & Reddy is listed near Delhi University.[1][6]\n- **SSC/banking and other competitive exams:** Options listed include Career Power in Rohini and institutes in Laxmi Nagar and Vaishali, Ghaziabad.[4]\n- **CAT/MBA entrance:** T.I.M.E. has a Connaught Place location listed.[1]\n\nShare your **exam/subject and area or nearest metro** (for example, Noida Sector 62, Dwarka, or Gurgaon), and I can narrow this to nearby options. Check current fees, batch availability, and recent reviews directly with each branch before paying.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Drishti IAS",
+          "Career Power",
+          "T.I.M.E"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/delhi-ncr-institutes",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/delhi-ncr-institutes/page-25",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi/Institutes/nct-10268288",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi/Competitive-Exam-Tutorials/nct-10966995",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "letsdiskuss.com",
+          "url": "https://www.letsdiskuss.com/post/delhis-top-coaching-centers-full-fees-hubs-and-exams-list",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/new-delhi-institutes/page-2",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "merithub.com",
+          "url": "https://merithub.com/coaching/coaching-centers-in-delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aakash.ac.in",
+          "url": "https://www.aakash.ac.in/delhi-ncr",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi/Tutorials/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/delhi-ncr-institutes/page-6",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00224
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Delhi NCR has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "Which exam or course are you preparing for—**UPSC, JEE/NEET, CAT, banking/SSC, CLAT, or something else**? “Best reviews and results” varies a lot by program, and I can compare Delhi NCR institutes once I know the target.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [],
+      "costUsd": 0.000535
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Delhi NCR has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because Delhi NCR is a premier national hub for test preparation, the \"best\" coaching institute depends heavily on the specific exam you are targeting. \n\nThe top-rated coaching institutes in Delhi NCR, categorized by exam stream based on student reviews, faculty reputation, and consistent selection results, are outlined below:\n\n---\n\n### 1. UPSC Civil Services (IAS / IPS)\n* **Hubs:** Old Rajinder Nagar (ORN), Karol Bagh, Mukherjee Nagar.\n* **Top Institutes:**\n  * **Vision IAS (Karol Bagh / ORN):** Widely regarded as the industry standard for general studies, current affairs (*PT 365 / Mains 365*), and their All-India test series (*Abhyaas*). Excellent student feedback for structured pedagogy.\n  * **Next IAS (Old Rajinder Nagar):** Has seen a massive surge in top-rank results in recent years due to bringing together veteran faculty from across top institutes.\n  * **Vajiram & Ravi (Old Rajinder Nagar):** One of the oldest and most established institutes with an unmatched legacy and large alumni network in the civil services.\n  * **Drishti IAS (Mukherjee Nagar / Karol Bagh):** The undisputed leader for Hindi-medium candidates, and increasingly popular with strong reviews for English-medium foundation courses.\n\n---\n\n### 2. IIT-JEE (Engineering)\n* **Hubs:** Kalu Sarai (South Delhi), Punjabi Bagh, Janakpuri, Noida.\n* **Top Institutes:**\n  * **Vidyamandir Classes (VMC) (Pitampura, Anand Vihar, Noida):** Founded in Delhi, VMC enjoys some of the highest student ratings in Delhi NCR for its core faculty, doubt-clearing ecosystem, and consistent top-100 JEE Advanced ranks.\n  * **Allen Career Institute (Kalu Sarai, Janakpuri, Noida):** Brings the Kota coaching methodology to Delhi NCR. They have consistently produced top single-digit All-India Ranks (AIRs) with disciplined testing schedules.\n  * **FIITJEE (South Delhi / Kalu Sarai):** Historically the dominant player for JEE Advanced in Delhi NCR, though it has faced faculty transitions in recent seasons; remains a strong contender for its rigorous test series (AITS).\n\n---\n\n### 3. NEET-UG (Medical)\n* **Hubs:** Janakpuri, South Extension, Kalu Sarai, Preet Vihar.\n* **Top Institutes:**\n  * **Aakash Institute (Janakpuri / South Extension):** The market leader for medical preparation in Delhi NCR for decades. Known for exhaustive NCERT-centric study material, regular testing (AIATS), and the highest volume of medical selections.\n  * **Allen Career Institute:** Strong alternative to Aakash in Delhi NCR, backed by robust national results and competitive peer groups.\n  * **Physics Wallah (PW Vidyapeeth):** Highly rated by students for cost-effectiveness, strong foundation teaching, and interactive classroom technology.\n\n---\n\n### 4. CAT / MBA Entrance\n* **Hubs:** Connaught Place, South Extension, Hauz Khas.\n* **Top Institutes:**\n  * **IMS Learning:** Frequently cited by students as having the most personalized mentorship, excellent GD/PI prep modules, and the *SimCAT* test series.\n  * **T.I.M.E. (Triumphant Institute of Management Education):** Famous for its comprehensive syllabus coverage and the *AIMCAT* test series, widely considered closest to the actual CAT exam difficulty.\n  * **Career Launcher (CL):** Very strong in Delhi NCR, particularly known for its verbal ability mentoring and personalized analytics.\n\n---\n\n### 5. CLAT & Law Entrances\n* **Top Institutes:**\n  * **LegalEdge (Career Launcher / Toprankers):** Currently holds top reviews nationwide for CLAT preparation, specifically for high-frequency mock tests and current legal knowledge modules.\n  * **Clat Possible (Connaught Place / South Extension):** Consistently produces high NLU selections with strong focus on reading comprehension and critical reasoning.\n\n---\n\n### Tips Before Enrolling:\n1. **Take a Demo Class:** Most institutes allow 1–2 trial classes. Faculty styles vary significantly between different branches of the same brand.\n2. **Inquire About Batch Size:** A branch with 40–60 students per batch will provide significantly better doubt clearance than mega-batches of 150–200 students.\n3. **Location/Commute:** Commuting in Delhi NCR can be exhausting; pick a reputed center within 30–45 minutes of travel time so self-study hours aren't compromised.\n\n***\n\n*If you are preparing for a specific exam or looking within a particular locality (e.g., South Delhi, Mukherjee Nagar, Noida, or Gurgaon), share your target to get a more tailored recommendation.*",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Vision IAS",
+          "Next IAS",
+          "Vajiram & Ravi",
+          "Drishti IAS",
+          "Vidyamandir Classes",
+          "Allen Career Institute",
+          "FIITJEE",
+          "Aakash Institute",
+          "Physics Wallah",
+          "PW Vidyapeeth",
+          "T.I.M.E",
+          "Career Launcher",
+          "LegalEdge",
+          "Clat Possible"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.007341
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Delhi NCR has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one “best” coaching institute across Delhi NCR—the answer depends on the **exam**. For **JEE/NEET**, Aakash and Allen are prominent options; for **CLAT**, Law Prep Tutorial reports strong recent results. But the available ratings come from different platforms and aren’t directly comparable, and some results are institute-reported, so treat rankings cautiously.[1][4][6][8]\n\nTell me which exam you’re preparing for—such as **JEE, NEET, UPSC, CLAT, SSC, or CAT**—and your preferred area, and I can narrow it down. Before enrolling, compare the specific branch’s recent, verifiable results, current faculty, batch size, fees, and detailed student reviews.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "clatcoachingdelhi.com",
+          "url": "https://clatcoachingdelhi.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "career720.com",
+          "url": "https://www.career720.com/institute/aakash-institute",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi/Competitive-Exam-Tutorials/nct-10966995",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "clatcoachingdelhi.com",
+          "url": "https://clatcoachingdelhi.com/clat-coaching-delhi-ncr/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi/Tutorials/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/jee-advanced-institutes-in-delhi-ncr",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tutorguideinindia.com",
+          "url": "https://tutorguideinindia.com/top-10-upsc-coaching-in-delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "letsdiskuss.com",
+          "url": "https://www.letsdiskuss.com/post/delhis-top-coaching-centers-full-fees-hubs-and-exams-list",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi/Tutorials-For-UGC-Net-Exam/nct-11239009",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi/Tutorials-For-NIOS-Class-XII/nct-10961964",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00282
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Delhi NCR and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "It depends mainly on **which exam** you’re preparing for. As a rough **2026 Delhi-NCR course-fee guide**—not including rent, travel or study materials:\n\n| Exam/course | Approximate fee |\n|---|---:|\n| **JEE or NEET** | Around **₹80,000–₹2 lakh per year**; some 1–3 year programmes cost about **₹2–₹3.5 lakh total**. Published Delhi-NCR fees vary by course length and centre. ([batchpro.in](https://batchpro.in/blog/coaching-centre-fees-delhi-2026?utm_source=openai)) |\n| **UPSC** | One Delhi provider lists a 12-month GS foundation course at **₹75,000 online or ₹1 lakh offline**, before applicable GST; treat that as an example, not a market-wide price. ([shrirajias.com](https://shrirajias.com/upsc-coaching-fees-in-delhi/?utm_source=openai)) |\n| **CAT** | Roughly **₹15,000–₹75,000**, depending on online vs. classroom coaching and what’s included. One 2026 comparison lists TIME classroom courses at **₹60,000–₹75,000 plus GST**. ([shiksha.com](https://www.shiksha.com/mba/articles/best-cat-coaching-institutes-in-delhi-ncr-2026-blogId-234451?utm_source=openai)) |\n\n**Which is worth it?** There isn’t one best institute for everyone. For CAT, **TIME, IMS and Career Launcher** are reasonable places to compare; the teacher and batch at your specific centre matter more than the brand name. ([mbauniverse.com](https://www.mbauniverse.com/cat/coaching?utm_source=openai)) For JEE/NEET or UPSC, I’d want to know your class or target attempt before recommending a centre.\n\nBefore paying, take a demo class and ask for the **exact batch teacher, batch size, total fee including GST, test-series access and refund terms** in writing. **Tell me the exam, your class/year, and whether you want offline or online coaching**, and I can narrow this to a practical shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Career Launcher"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "batchpro.in",
+          "url": "https://batchpro.in/blog/coaching-centre-fees-delhi-2026?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "shrirajias.com",
+          "url": "https://shrirajias.com/upsc-coaching-fees-in-delhi/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "shiksha.com",
+          "url": "https://www.shiksha.com/mba/articles/best-cat-coaching-institutes-in-delhi-ncr-2026-blogId-234451?utm_source=openai",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "mbauniverse.com",
+          "url": "https://www.mbauniverse.com/cat/coaching?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021845
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Delhi NCR and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "The cost of a coaching institute in Delhi NCR varies significantly depending on the **competitive exam** you are preparing for. In addition to tuition, if you are moving to Delhi from another city, **living expenses (PG, rent, food) often equal or exceed tuition fees.**\n\n---\n\n### 1. UPSC Civil Services (IAS/IPS)\n*Centres: Old Rajinder Nagar (ORN), Karol Bagh, Mukherjee Nagar*\n\n#### **Cost Breakdown:**\n* **GS Foundation (Prelims + Mains - 1 year):** ₹1,60,000 – ₹2,30,000\n* **Optional Subject:** ₹50,000 – ₹65,000\n* **CSAT & Test Series:** ₹20,000 – ₹35,000\n* **Total Academic Cost:** **₹2.3 Lakh – ₹3.2 Lakh**\n* **Living Expenses in ORN/Karol Bagh:** ₹14,000 – ₹22,000/month (Rent + Food + Library). Add ₹1.8 – ₹2.5 Lakh/year.\n\n#### **Which ones are \"Worth It\"?**\n* **VisionIAS:** Known for having the most reliable **Test Series (Prelims & Mains)**, updated study material, and disciplined curriculum. Great for students who want structured pacing.\n* **Vajiram & Ravi:** The traditional giant. High-calibre faculty for core subjects (Polity, Economy, Geography). Batch sizes can be very large (300–400+ students), so it suits self-driven learners who don’t require 1-on-1 hand-holding.\n* **Next IAS:** Modern infrastructure, top-tier faculty (many poached from older institutes), strong in science & tech, economy, and interview prep.\n* **ForumIAS:** Exceptional for **Mains Guidance (MGP)** and answer-writing mentorship. Many students do foundation elsewhere and join Forum for test series.\n* **Drishti IAS:** The undisputed leader for Hindi-medium aspirants (Mukherjee Nagar), with an expanding English-medium wing.\n\n---\n\n### 2. IIT-JEE & NEET\n*Centres: Kalu Sarai (South Delhi), Janakpuri, Preet Vihar, Noida, Gurugram*\n\n#### **Cost Breakdown:**\n* **1-Year Dropper / Target Batch:** ₹1,20,000 – ₹1,80,000\n* **2-Year Foundation (Classes 11 & 12):** ₹2,50,000 – ₹4,50,000\n* **Living Expenses (if staying in Delhi PGs):** ₹12,000 – ₹18,000/month.\n\n#### **Which ones are \"Worth It\"?**\n* **For IIT-JEE:**\n  * **Vidyamandir Classes (VMC):** One of the most stable and respected institutes in Delhi NCR. Excellent study material, consistent pedagogy, and less chaotic than pan-India corporate chains.\n  * **Allen Career Institute (Delhi NCR centres):** Brought the Kota teaching model and aggressive testing culture to Delhi. Excellent if you thrive under intense competition and frequent rank tracking.\n  * *Note on FIITJEE:* Historically dominant in Kalu Sarai, but ensure you verify current faculty stability at your local branch before enrolling.\n* **For NEET:**\n  * **Aakash Institute (Janakpuri / South Ex):** The market benchmark for medical prep in Delhi NCR. Biology and Chemistry material are aligned closely with NCERT, and the AIATS test series is standard practice.\n  * **Allen Career Institute:** Strong alternative with rigorous doubt-clearing setups and test frequency.\n\n---\n\n### 3. CAT / MBA Entrances\n*Centres: Connaught Place, Hauz Khas, Noida, Gurugram*\n\n#### **Cost Breakdown:**\n* **Classroom / Hybrid Course:** ₹65,000 – ₹1,10,000\n* **Duration:** 8 to 12 months.\n\n#### **Which ones are \"Worth It\"?**\n* **TIME (T.I.M.E.):** Renowned for the **AIMCAT** mock test series (widely considered the closest simulation of the actual CAT).\n* **IMS:** Known for stronger personal mentorship, GDPI (interview) prep, and student portal resources.\n* **Career Launcher (CL):** Very strong faculty in the Delhi NCR hub, balanced mocks, and solid VARC strategies.\n\n---\n\n### 4. CLAT / Law Entrances\n*Centres: CP, South Delhi, Noida*\n\n#### **Cost Breakdown:**\n* **1-Year Program:** ₹80,000 – ₹1,30,000\n* **2-Year Program:** ₹1,40,000 – ₹1,90,000\n\n#### **Which ones are \"Worth It\"?**\n* **LegalEdge:** Currently the top-rated ecosystem for CLAT test series, reading comprehension drills, and current affairs capsules.\n* **Career Launcher (LST):** Legacy brand in Delhi with experienced faculty and wide peer benchmarking.\n\n---\n\n### Summary: Is Moving to Delhi NCR Coaching \"Worth It\"?\n\n| Factor | What to Expect |\n| :--- | :--- |\n| **Peer Environment** | **High Value:** You are surrounded by thousands of serious aspirants, which eliminates complacency. |\n| **Classroom Attention** | **Low to Moderate:** Batch sizes in major Delhi institutes range from 150 to 450 students. Faculty will not track your personal progress unless you proactively seek them out. |\n| **True Total Budget** | Expect to spend **₹3.5 to ₹5.5 Lakhs per year** (Tuition + Living) for offline prep in Delhi. |\n\n**Bottom Line Recommendation:**\n* If you **need structure, peer pressure, and library culture**, Delhi NCR offline coaching is worth the investment.\n* If you are self-disciplined, the combination of **online foundation batches + an offline Delhi test series** (e.g., Vision/Forum for UPSC, or Allen/TIME for JEE/CAT) often yields the same or better results at less than half the financial and physical cost.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "VisionIAS",
+          "Vajiram & Ravi",
+          "Next IAS",
+          "ForumIAS",
+          "Drishti IAS",
+          "Vidyamandir Classes",
+          "Allen Career Institute",
+          "FIITJEE",
+          "Aakash Institute",
+          "T.I.M.E",
+          "Career Launcher",
+          "LegalEdge"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.009485
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Delhi NCR and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "Coaching fees in Delhi NCR vary widely by exam and course. As a rough guide, expect **₹25,000–₹65,000 for many competitive-exam courses**, **about ₹1–2.5 lakh per year for JEE/NEET classroom coaching**, and **roughly ₹1.3–2.4 lakh for many UPSC foundation programs**. Two-year JEE/NEET programs can cost several lakh; fees depend on the branch, batch, and what’s included, so confirm the full amount directly with the centre.[1][2][3]\n\n**Which one is worth it depends on your exam:**\n\n- **JEE/NEET:** Compare Allen, Aakash, VMC, or Narayana, but choose the specific branch and teachers—not just the brand. Current fee listings vary considerably between providers, so ask for the written fee schedule and check a recent class before paying.[3][8]\n- **UPSC:** Drishti IAS is a possible fit if you want Hindi-medium support; Vajiram & Ravi and Vision IAS are other options to compare. Published fee ranges vary by course and source, so verify the exact batch and inclusions.[2][3]\n- **CAT:** T.I.M.E. and Career Launcher are commonly listed options; compare the mock-test access, doubt support, and teaching format against the price.[2][9]\n- **SSC:** KD Campus or a focused local institute may be more budget-friendly; check the actual faculty and recent student feedback before enrolling.[2][3]\n\nFor value, prioritize **the teacher you’ll actually have, manageable batch size, regular tests, accessible doubt-solving, and a commute you can sustain**. Attend a demo, speak to current students, and ask whether books, test series, taxes, and missed-class support are included. Share the exam, class/year, budget, and preferred area in NCR for a more specific shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Drishti IAS",
+          "Vision IAS",
+          "Vajiram & Ravi",
+          "T.I.M.E",
+          "Career Launcher",
+          "KD Campus"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "digigofly.com",
+          "url": "https://digigofly.com/top-10-coaching-institutes-in-india/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "coachingrank.in",
+          "url": "https://coachingrank.in/institute",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "letsdiskuss.com",
+          "url": "https://www.letsdiskuss.com/post/delhis-top-coaching-centers-full-fees-hubs-and-exams-list",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi/Tutorials/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "kremlinclasses.com",
+          "url": "https://kremlinclasses.com/jee-coaching-price-in-india-online-from-%E2%82%B92000-subject/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "coachingclassesnearme.com",
+          "url": "https://www.coachingclassesnearme.com/post/jee-coaching-fees-kota-delhi-online",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi/Tutorials-For-UGC-Net-Exam/nct-11239009",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/jee-main-institutes-in-delhi-ncr",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/delhi-ncr-institutes",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/delhi-ncr-institutes/page-28",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00229
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Delhi NCR should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "It depends on what you’re preparing for—**UPSC, JEE, NEET, CAT, SSC, or something else**. Which exam or course, and what part of Delhi NCR are you in? I can then suggest options and how to check whether they’re trustworthy.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [],
+      "costUsd": 0.000559
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Delhi NCR should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because Delhi NCR is a major education hub, the most trustworthy institute depends entirely on the **specific exam or course** you are targeting. \n\nHere is a breakdown of the most established and reputable coaching institutes in Delhi NCR by exam category, followed by key safety and quality checks you should verify before enrolling.\n\n---\n\n### 1. UPSC / Civil Services\n*Primary Hubs: Old Rajinder Nagar (English medium), Mukherjee Nagar (Hindi/Bilingual medium)*\n* **VisionIAS:** Known for reliable test series, structured general studies modules, and current affairs (PT365/Mains365).\n* **Vajiram & Ravi:** One of the oldest and most legacy-driven institutes for General Studies and select optional subjects.\n* **Next IAS:** Highly regarded for experienced faculty in GS and engineering/science optionals.\n* **Drishti IAS:** The benchmark for Hindi-medium aspirants, with expanding English-medium wings.\n* **Rau’s IAS Study Circle:** Strong legacy for foundational GS courses.\n\n---\n\n### 2. IIT-JEE (Engineering)\n*Primary Hubs: Kalu Sarai (Hauz Khas), Janakpuri, Preet Vihar, Noida, Gurugram*\n* **Allen Career Institute:** High discipline, structured study material, and strong national-level test benchmarking.\n* **Aakash Institute (Engineering wing):** Consistent infrastructure and Pan-India test series.\n* **Physics Wallah (PW Vidyapeeth):** Highly popular for affordability and strong hybrid/offline support, though class sizes can be large.\n* **Vidyamandir Classes (VMC):** Historically very strong in Delhi NCR, particularly known for its founder-led batches and rigorous testing.\n\n---\n\n### 3. NEET (Medical)\n*Primary Hubs: Janakpuri, South Extension, Kalu Sarai, Noida*\n* **Aakash Institute:** Widely considered the traditional market leader in Delhi NCR for medical entrances, with extensive past-year track records.\n* **Allen Career Institute:** Excellent alternative with a proven system brought from Kota.\n* **Physics Wallah Vidyapeeth:** Cost-effective, strong academic foundation for students seeking budget-friendly classroom coaching.\n\n---\n\n### 4. CAT / MBA Entrances\n*Primary Hubs: Connaught Place, South Extension, Kalu Sarai, Noida Sector 15/62*\n* **IMS:** Known for excellent mentorship, personalized GD/PI preparation, and reliable test series (SimCAT).\n* **TIME (Triumphant Institute of Management Education):** Extensive question bank and the widely used AIMCAT series.\n* **Career Launcher (CL):** Strong verbal and quant faculties across Delhi NCR centres with the Smart CAT/Mock test platform.\n\n---\n\n### 5. Law Entrances (CLAT / AILET)\n*Primary Hubs: Connaught Place, Janakpuri, South Extension*\n* **LegalEdge (Toprankers):** Known for up-to-date mock tests tailored to recent CLAT comprehension patterns.\n* **LST (Career Launcher):** Longest-standing brand in Delhi NCR for law entrances.\n* **Clat Possible:** High-touch mentorship and targeted mock analysis.\n\n---\n\n### 6. SSC, Banking, and State Govt Exams\n*Primary Hub: Mukherjee Nagar, Laxmi Nagar*\n* **KD Campus / Paramount Coaching:** Established standards for SSC CGL, CHSL, and state selection exams.\n* **Mahendra’s:** Reliable for banking (IBPS, SBI PO/Clerk).\n\n---\n\n### How to Verify Trust Before Paying Fees\nGiven recent regulatory actions and faculty turnover in Delhi NCR, always do the following before paying an admission fee:\n\n1. **Check Infrastructure & Safety:** Following Delhi government regulations, ensure the center is not operating illegally out of basements and has proper fire NOCs, ventilation, and emergency exits.\n2. **Batch Size vs. Personal Attention:** Ask specifically: *“How many students sit in one classroom?”* (Institutes packing 200–300 students per room often offer negligible doubt-clearing support).\n3. **Faculty Stability:** Ask who the core subject teachers are for your specific batch and whether they are permanent or visiting/freelance faculty.\n4. **Attend Demo Classes:** Sit through 1–2 trial lectures at the exact center where you will study, not a flagship branch elsewhere.\n5. **Refund Policy:** Thoroughly read their refund and batch-transfer policy in writing.\n\n---\n\n**Which exam are you preparing for, and which part of Delhi NCR (e.g., South Delhi, Central Delhi, Noida, or Gurugram) are you looking to stay in?** Share your target, and you can get a more specific recommendation.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "VisionIAS",
+          "Vajiram & Ravi",
+          "Next IAS",
+          "Drishti IAS",
+          "Rau’s IAS Study Circle",
+          "Allen Career Institute",
+          "Aakash Institute",
+          "Physics Wallah",
+          "PW Vidyapeeth",
+          "Vidyamandir Classes",
+          "Career Launcher",
+          "LegalEdge",
+          "Clat Possible",
+          "KD Campus",
+          "Paramount Coaching"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.005951
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Delhi NCR should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one coaching institute in Delhi NCR that’s best for everyone—it depends on **which exam you’re preparing for**. A broad starting shortlist is **Vajiram & Ravi or Vision IAS for UPSC, Aakash or Allen for JEE/NEET, KD Campus for SSC, and T.I.M.E. or Career Launcher for CAT**.[1]\n\nBefore paying, visit the **specific branch** you’d attend, sit in on a demo, and ask to speak with current students. Check who will actually teach your batch, class size, recent results you can verify, total fees, and the refund policy; don’t choose by advertising or online ratings alone.[1][4]\n\nTell me your exam, preferred area in NCR, and budget, and I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Vajiram & Ravi",
+          "Vision IAS",
+          "KD Campus",
+          "T.I.M.E",
+          "Career Launcher"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "letsdiskuss.com",
+          "url": "https://www.letsdiskuss.com/post/delhis-top-coaching-centers-full-fees-hubs-and-exams-list",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "coachingrank.in",
+          "url": "https://coachingrank.in/institute",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi/Competitive-Exam-Tutorials/nct-10966995",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedwar.com",
+          "url": "https://collegedwar.com/news/best-iit-jee-coaching-in-delhi-2026",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "digigofly.com",
+          "url": "https://digigofly.com/top-10-coaching-institutes-in-india/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "careerplatform.in",
+          "url": "https://www.careerplatform.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi/Tutorials-For-UGC-Net-Exam/nct-11239009",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "coachingclassesnearme.com",
+          "url": "https://www.coachingclassesnearme.com/post/best-delhi-neet-coaching",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi/Tutorials/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00236
+    }
+  ]
+}
