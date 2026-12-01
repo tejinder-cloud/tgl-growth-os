@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
-  "posted": false,
-  "standupTs": "1795955400.539899",
+  "posted": true,
+  "standupTs": "1796128201.268209",
   "channel": "C0ASF13879Q",
   "compiledAt": "2026-12-01T12:20:21.028Z",
   "digestText": "Good evening. Brief for Tue 1 Dec.\n*Outreach:* 5 emails sent today, 0 replies. 47 businesses are in a sequence, 2 paused. Daily limit tomorrow: 5.\n*Money:* 0 audit requests, 0 calls booked, 0 proposals, 0 retainers, ₹0 invoiced. Today's spend was ₹368.\n*Needs you:*\n1. @outreach-sequencer has stopped at 147% of its daily cost cap; raise the cap in config/agents.yaml or let it resume tomorrow → its paused work restarts.\nThat is the Daily Standup Digest for 2026-12-01, compiled at 17:50 IST.",
@@ -12,5 +12,7 @@
     "totalCostUsd": 0.0243,
     "costLine": "Standup compilation: 4969 input, 626 output (claude-sonnet-5-5) · Cost: $0.0243 USD"
   },
-  "source": "cron"
+  "source": "cron",
+  "postedAt": "2026-12-01T12:30:01.513Z",
+  "threadPromptTs": "1796128201.410969"
 }
