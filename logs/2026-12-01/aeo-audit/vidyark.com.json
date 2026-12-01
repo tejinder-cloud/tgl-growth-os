@@ -1,0 +1,908 @@
+{
+  "brand": {
+    "name": "Vidyark | JEE NEET MHT CET | Best Coaching In Ghatkopar",
+    "primaryDomain": "vidyark.com",
+    "domains": [
+      "vidyark.com"
+    ],
+    "variants": [
+      "Vidyark | JEE NEET MHT CET | Best Coaching In Ghatkopar",
+      "vidyark"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-12-01T05:40:38.712Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "IITian’s PACE": 1,
+      "Allen Career Institute": 5,
+      "Aakash Institute": 4,
+      "FIITJEE": 2,
+      "IMS Learning Resources": 2,
+      "T.I.M.E": 7,
+      "Career Launcher": 5,
+      "CATKing": 3,
+      "J.K. Shah Classes": 5,
+      "Kalrashukla Classes / Mahesh Tutorials": 1,
+      "The Unique Academy": 4,
+      "A.A. Shah’s IAS Academy": 1,
+      "Lakshya IAS Academy": 1,
+      "Jamboree Education": 4,
+      "Manya – The Princeton Review": 1,
+      "BRDS Mumbai": 1,
+      "PACE IIT & Medical": 5,
+      "Vidyalankar Classes": 2,
+      "Ednovate": 1,
+      "Chahal Academy": 3,
+      "Dhyeya IAS / ALS IAS": 1,
+      "Beyond Prep IIT & Medical": 1,
+      "Access Education Centre": 1,
+      "SimCAT": 3,
+      "Dhyas IAS / Paradigm IAS Academy": 1,
+      "Ednovate / Nahata Professional Academy": 1,
+      "The Unique Academy / Aakar Foundation": 1,
+      "Vision IAS / Chanakya IAS": 1,
+      "Mahesh Tutorials": 1,
+      "Chanakya IAS Academy / Dronacharya IAS": 1,
+      "IMS / Endeavor Careers": 1
+    },
+    "citationDomains": {
+      "gokalki.com": 4,
+      "vlocal.in": 3,
+      "synergyacademy.co.in": 1,
+      "justdial.com": 5,
+      "collegedunia.com": 3,
+      "imsindia.com": 2,
+      "careerlauncher.com": 1,
+      "learntheta.com": 1,
+      "urbanpro.com": 1,
+      "academycheck.com": 2,
+      "sahipadho.com": 1,
+      "coachingeduhub.com": 1,
+      "toppersacademy.app": 1,
+      "edunationacademy.co.in": 1,
+      "myexamtrack.com": 3,
+      "helloeducation.in": 1,
+      "coachingclassesnearme.com": 1,
+      "achieversmantra.com": 2,
+      "centrefordefencecareers.co.in": 1,
+      "whataftercollege.com": 1,
+      "threebestrated.in": 1,
+      "saraswaticlasses.com": 1,
+      "blog.shikshacoach.com": 1
+    },
+    "totalCostUsd": 0.0588,
+    "totalCostInr": 5.45
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "T.I.M.E",
+    "winningCompetitorCount": 7,
+    "topCitationGap": "justdial.com",
+    "formattedText": "Vidyark | JEE NEET MHT CET | Best Coaching In Ghatkopar was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name Vidyark | JEE NEET MHT CET | Best Coaching In Ghatkopar in any of the 5 questions. T.I.M.E was named most often instead, in 7 of 15 answers. The questions where Vidyark | JEE NEET MHT CET | Best Coaching In Ghatkopar did worst: \"Best coaching institute in Mumbai\" (0 of 3 assistants named Vidyark | JEE NEET MHT CET | Best Coaching In Ghatkopar); \"Top coaching institute near me in Mumbai\" (0 of 3 assistants named Vidyark | JEE NEET MHT CET | Best Coaching In Ghatkopar)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Mumbai",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "“Best” depends on what you’re preparing for—there isn’t one institute that’s best for every subject. For JEE/NEET , consider Al..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Mumbai",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "“Best” depends on the subject and exam you’re preparing for—and your Mumbai neighborhood. For a broad shortlist, listings show..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Mumbai has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one clear “best” coaching institute in Mumbai without knowing the exam or subject —the strongest options differ for..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Mumbai and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "Coaching fees in Mumbai vary widely by exam and course. As a rough guide, CAT classroom programmes often cost ₹35,000–₹65,000 ,..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Mumbai should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one coaching institute in Mumbai that’s best for every student—the right choice depends on what you’re preparing fo..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Mumbai",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "What are you preparing for—**JEE, NEET, UPSC/MPSC, CAT, CA, or something else**? The best institute in Mumbai depends on the exam and your preferred area.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [],
+      "costUsd": 0.000497
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Mumbai",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because \"best\" depends heavily on the specific exam or course you are preparing for, here is a breakdown of the top-rated coaching institutes in Mumbai across the most common competitive fields:\n\n---\n\n### 1. Engineering (IIT-JEE) & Medical (NEET)\n* **IITian’s PACE:** One of Mumbai's most established legacy institutes for JEE (Main & Advanced) and NEET, known for producing top AIRs and having tie-ups with junior colleges. *(Key centers: Andheri, Dadar, Borivali, Powai, Thane)*\n* **ALLEN Career Institute:** A major national brand with an aggressive expansion and strong faculty in Mumbai, particularly recognized for top results in NEET and JEE. *(Key centers: Andheri, Nerul, Borivali, Thane)*\n* **Aakash Institute:** Widely considered the market leader specifically for **NEET/Medical** coaching, though they also offer JEE preparation. *(Key centers: Andheri, Dadar, Chembur, Thane)*\n* **FIITJEE:** Strong track record specifically for JEE Advanced for students aiming strictly for top IITs. *(Key centers: Andheri, Kandivali, Navi Mumbai)*\n\n---\n\n### 2. MBA Entrance (CAT, XAT, NMAT, SNAP, MAH-CET)\n* **IMS Learning Resources:** Headquartered in Mumbai, IMS is considered one of the best for CAT and Maharashtra CET, offering comprehensive test series and mentor guidance. *(Key centers: Churchgate, Andheri, Dadar, Borivali, Thane)*\n* **T.I.M.E. (Triumphant Institute of Management Education):** Excellent for rigorous quant training and the AIMCAT test series. *(Key centers: Andheri, Vashi, Dadar)*\n* **Career Launcher (CL):** Known for personalized mentoring, good faculty for VARC/DILR, and balanced mock tests. *(Key centers: Andheri, Borivali, Dadar)*\n* **CATKing:** A popular choice in Mumbai known for targeted strategy sessions, CET-focused workshops, and GD/PI preparation.\n\n---\n\n### 3. Chartered Accountancy (CA), CS, and Commerce\n* **J.K. Shah Classes:** Unrivaled dominance in Mumbai for CA Foundation, Intermediate, and Final, along with CS and CMA. Known for top-tier faculty and extensive study material. *(Key centers: Andheri, Borivali, Dadar, Mulund, Ghatkopar, Charni Road)*\n* **Kalrashukla Classes / Mahesh Tutorials:** Good alternatives for Junior College commerce (FYJC/SYJC) and early-stage CA foundation.\n\n---\n\n### 4. UPSC Civil Services & MPSC\n* **The Unique Academy:** Renowned for both UPSC (English & Marathi mediums) and state MPSC preparation, offering structured answer-writing modules. *(Key centers: Dadar, Thane)*\n* **A.A. Shah’s IAS Academy:** One of Mumbai’s oldest civil services training institutes with comprehensive foundation courses. *(Key centers: Fort, Dadar, Andheri)*\n* **Lakshya IAS Academy:** Known for experienced visiting faculty and mentorship programs for state and central civil services. *(Key centers: Dadar)*\n\n---\n\n### 5. Study Abroad & International Exams (GRE, GMAT, SAT, IELTS)\n* **Jamboree Education:** A top pick in Mumbai for GRE and GMAT coaching, with strong admissions consulting for US, UK, and European universities. *(Key centers: Andheri, Dadar, Vashi)*\n* **Manya – The Princeton Review:** Well-regarded for structured test preparation (SAT, GRE, TOEFL, IELTS).\n\n---\n\n### Practical Tips for Choosing in Mumbai:\n1. **Commute Time:** In Mumbai, spending 2+ hours daily in transit can severely drain your study energy. Always prioritize a top-tier center on your local train line or close to your residence/college.\n2. **Integrated Junior College Option:** If preparing for JEE or NEET, ask whether the institute offers an integrated tie-up with a local junior college (to save school attendance hours).\n3. **Faculty Continuity:** Speak directly to current students at the specific local branch—quality can vary between branches of the same brand.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "IITian’s PACE",
+          "Allen Career Institute",
+          "Aakash Institute",
+          "FIITJEE",
+          "IMS Learning Resources",
+          "T.I.M.E",
+          "Career Launcher",
+          "CATKing",
+          "J.K. Shah Classes",
+          "Kalrashukla Classes / Mahesh Tutorials",
+          "The Unique Academy",
+          "A.A. Shah’s IAS Academy",
+          "Lakshya IAS Academy",
+          "Jamboree Education",
+          "Manya – The Princeton Review"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.005926
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Mumbai",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "“Best” depends on what you’re preparing for—there isn’t one institute that’s best for every subject. For **JEE/NEET**, consider **Allen, Aakash, or Synergy Academy**; for **CAT/CLAT/GRE**, look at **IMS** or **Career Launcher**; for **design entrance exams** such as NID/NIFT, **BRDS Mumbai** is a well-reviewed option.[3][6][7][8][1]\n\nTell me the **exam or subject**, your preferred area in Mumbai, and whether you want classroom or online coaching, and I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Career Launcher",
+          "BRDS Mumbai"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "vlocal.in",
+          "url": "https://vlocal.in/mumbai/coaching",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "synergyacademy.co.in",
+          "url": "https://www.synergyacademy.co.in/course",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Mumbai/Coaching-Centres/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/mumbai-institutes/page-3",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "imsindia.com",
+          "url": "https://www.imsindia.com/center/mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/jee-main-institutes-in-mumbai",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "careerlauncher.com",
+          "url": "https://www.careerlauncher.com/coaching-centers/mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "learntheta.com",
+          "url": "https://www.learntheta.com/cat-exam-coaching-institute-mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "urbanpro.com",
+          "url": "https://www.urbanpro.com/mumbai/coaching-institutes-for-class-12",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00115
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Mumbai",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "Which exam or subject are you looking to prepare for—UPSC, JEE/NEET, CAT, CA, or something else? And what neighborhood in Mumbai are you near?",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [],
+      "costUsd": 0.00053
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Mumbai",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because “coaching institute” covers many different fields, the top institutes in Mumbai are categorized below based on the most common competitive exams and academic streams, along with their primary branch locations:\n\n---\n\n### 1. Engineering & Medical Entrance (JEE Main/Advanced, NEET, MHT-CET)\n* **Pace IIT & Medical:** One of the most established legacy institutes in Mumbai for both JEE and NEET, often integrated with junior colleges.  \n  * *Key Locations:* Andheri, Dadar, Borivali, Thane, Powai, Nerul.\n* **Allen Career Institute:** Widely known for structured study material, test series, and strong national rankings in both JEE and NEET.  \n  * *Key Locations:* Andheri, Borivali, Thane, Vashi, Ghatkopar.\n* **Aakash Institute:** Highly reputed specifically for NEET preparation, with an expanding presence in JEE.  \n  * *Key Locations:* Andheri, Dadar, Borivali, Chembur, Thane, Navi Mumbai.\n* **Vidyalankar Classes:** A staple in Mumbai for engineering coaching, MHT-CET, and diploma-to-degree guidance.  \n  * *Key Locations:* Dadar, Andheri, Borivali, Thane, Dombivli, Ghatkopar.\n* **Kalrashukla Classes:** Known for state board science along with MHT-CET and NEET preparation.  \n  * *Key Locations:* Vile Parle, Borivali, Dadar, Thane.\n\n---\n\n### 2. MBA & Management Entrance (CAT, XAT, NMAT, MAH-CET)\n* **IMS Learning Resources:** Headquartered in Mumbai; widely regarded for CAT, GMAT, and MAH-CET preparation and GD/PI mentoring.  \n  * *Key Locations:* Churchgate, Dadar, Andheri, Borivali, Thane, Vashi.\n* **T.I.M.E. (Triumphant Institute of Management Education):** Extensive national test series (AIMCAT) and comprehensive classroom programs.  \n  * *Key Locations:* Andheri, Dadar, Vashi, Thane, Borivali.\n* **Career Launcher (CL):** Popular for CAT prep, CLAT (Law), and IPMAT.  \n  * *Key Locations:* Andheri, Borivali, Dadar, Thane.\n* **CATKing Educare:** Known for specialized CAT strategies, non-CAT exam prep, and profile evaluation.  \n  * *Key Locations:* Andheri, Powai, Vile Parle.\n\n---\n\n### 3. Commerce & Chartered Accountancy (CA Foundation, Inter, Final / CS / CMA)\n* **J.K. Shah Classes:** The most dominant brand in Mumbai for CA, CS, and CMA coaching.  \n  * *Key Locations:* Andheri, Borivali, Dadar, Ghatkopar, Mulund, Charni Road, Vashi.\n* **Ednovate:** Rapidly growing commerce coaching focused on CA and 11th–12th commerce with smaller batch sizes.  \n  * *Key Locations:* Borivali, Andheri, Ghatkopar, Mulund, Marine Lines.\n\n---\n\n### 4. Civil Services (UPSC / MPSC)\n* **The Unique Academy:** Excellent track record for both UPSC and Maharashtra State Services (MPSC).  \n  * *Key Locations:* Dadar, Thane, Vashi.\n* **Chahal Academy:** Focused on UPSC foundation batches and personalized mentoring.  \n  * *Key Locations:* Dadar, Borivali, Andheri.\n* **Dhyeya IAS / ALS IAS:** Reputed for GS foundation courses and optional subject coaching.  \n  * *Key Locations:* Dadar, Thane.\n\n---\n\n### 5. Study Abroad & Language Tests (GRE, GMAT, SAT, IELTS, TOEFL)\n* **Jamboree Education:** Highly rated for standardized testing (GRE, GMAT, SAT) and admissions counseling.  \n  * *Key Locations:* Andheri, Dadar, Vashi.\n* **Karan Gupta Consulting / The Princeton Review / IMS (International):** For end-to-end profile building, GRE/IELTS coaching, and foreign university admissions.\n\n---\n\n### Major Coaching Hubs in Mumbai\nIf you prefer attending classes in an area with a dense concentration of institutes, libraries, and student resources, look into:\n* **Western Suburbs:** Andheri (West & East) and Borivali (West).\n* **Central Mumbai:** Dadar (near the railway station — central transit hub for all lines).\n* **Central Suburbs & Beyond:** Thane (West) and Ghatkopar.\n* **Navi Mumbai:** Vashi (Sector 17) and Nerul.\n\n---\n\n**To get a more tailored recommendation, consider:**\n1. Which **exam or course** are you targeting (e.g., JEE, NEET, CAT, CA, UPSC, School boards)?\n2. Which **area or train line** (Western, Central, Harbour) is most accessible to you?",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "PACE IIT & Medical",
+          "Allen Career Institute",
+          "Aakash Institute",
+          "Vidyalankar Classes",
+          "IMS Learning Resources",
+          "T.I.M.E",
+          "Career Launcher",
+          "CATKing",
+          "J.K. Shah Classes",
+          "Ednovate",
+          "The Unique Academy",
+          "Chahal Academy",
+          "Dhyeya IAS / ALS IAS",
+          "Jamboree Education"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.006561
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Mumbai",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "“Best” depends on the subject and exam you’re preparing for—and your Mumbai neighborhood. For a broad shortlist, listings show **Pace IIT & Medical** in Andheri East for entrance-exam coaching, **Beyond Prep IIT & Medical** in Kandivali East, and **Access Education Centre** in Parel; compare the specific course, faculty, batch size, fees, and recent student feedback before enrolling.[1][6][10]\n\nShare your **area or nearest station** and what you need coaching for (for example, JEE, NEET, MHT-CET, board exams, UPSC, or CA), and I can narrow it down to nearby options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "PACE IIT & Medical",
+          "Beyond Prep IIT & Medical",
+          "Access Education Centre"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/mumbai-institutes",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Mumbai/Coaching-Centers/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "academycheck.com",
+          "url": "https://academycheck.com/coaching/list/mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Mumbai/Institutes/nct-10268288/page-29",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Mumbai/Coaching-Centres/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Mumbai/Educational-Institutes/nct-10180445",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/mumbai-institutes/page-5",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/mumbai-institutes/page-16",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Mumbai/Coaching/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00237
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Mumbai has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "“Best” depends heavily on the exam—JEE/NEET, UPSC/MPSC, CA, CAT/MBA CET and others need very different coaching. Mumbai listings span dozens of exam categories, so an overall winner would be misleading. ([sahipadho.com](https://www.sahipadho.com/coaching/city/mumbai?utm_source=openai))\n\nWhich exam are you preparing for, and what part of Mumbai would you prefer? I can compare nearby options by **recent results, student reviews, fees and faculty**.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "sahipadho.com",
+          "url": "https://www.sahipadho.com/coaching/city/mumbai?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011177
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Mumbai has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because the term **\"coaching institute\"** covers various competitive exams, the best institute depends on the exam you are targeting. In Mumbai, distinct coaching institutes dominate specific fields with strong track records, high student ratings, and consistent All-India Ranks (AIRs):\n\n---\n\n### 1. Engineering (IIT-JEE / MHT-CET) & Medical (NEET)\n* **Allen Career Institute** *(Andheri, Borivali, Thane, Nerul)*\n  * **Reputation:** Consistently one of the highest-rated across India for structured curriculum, test series, and high selections in JEE Advanced and NEET.\n  * **Best For:** NEET and JEE Advanced aspirants looking for national-level benchmarking and disciplined testing.\n* **Pace IIT & Medical** *(Andheri, Dadar, Borivali, Powai, Thane)*\n  * **Reputation:** Historically the premier homegrown Mumbai coaching institute for IIT-JEE. It has produced many top Maharashtra rankers.\n  * **Best For:** JEE Advanced (especially in their top \"Ace of Pace\" batches).\n* **Vidyalankar** *(Dadar, Thane, Borivali, Andheri)*\n  * **Reputation:** Long-standing Mumbai institution known for excellent student support and accessible faculty.\n  * **Best For:** MHT-CET, JEE Main, and Engineering Diploma/Degree semester coaching.\n* **Aakash Institute** *(Multiple branches)*\n  * **Reputation:** Highly regarded specifically for **NEET-UG** with standardized national study material and rigorous mock testing.\n\n---\n\n### 2. Management & MBA (CAT, XAT, NMAT, SNAP, CET)\n* **IMS India** *(Churchgate, Andheri, Dadar, Thane, Vashi)*\n  * **Reputation:** Headquartered in Mumbai with decades of dominance. Widely praised for its **SimCAT** mock series, personalized mentoring, and post-exam GD/PI preparation.\n  * **Best For:** Overall CAT/XAT prep and top IIM conversions.\n* **T.I.M.E. (Triumphant Institute of Management Education)**\n  * **Reputation:** Known for having one of the toughest and most comprehensive test series (AIMCAT) and strong quant faculty.\n* **CATKing Educare** *(Powai, Churchgate, Andheri)*\n  * **Reputation:** Strong student reviews for CAT strategies, non-CAT exam prep (NMAT/SNAP/CET), and profile-building mentorship.\n\n---\n\n### 3. Commerce & Chartered Accountancy (CA / CS / CMA)\n* **J.K. Shah Classes (JKSC)** *(Dadar, Andheri, Borivali, Ghatkopar, etc.)*\n  * **Reputation:** The undisputed leader in Mumbai for commerce and CA coaching (Foundation, Inter, and Final).\n  * **Best For:** Consistent All-India Ranks (AIRs) in CA exams, top-tier faculty, and exhaustive study modules.\n\n---\n\n### 4. Civil Services (UPSC / MPSC)\n* **The Unique Academy** *(Dadar, Thane)*\n  * **Reputation:** Highly regarded across Maharashtra for Marathi and English-medium preparation for both UPSC and MPSC.\n* **Chahal Academy** *(Borivali, Dadar, Andheri)*\n  * **Reputation:** Regularly receives some of the highest student reviews on Google for small batch sizes, individual faculty access, and structured NCERT foundational courses.\n* **Dhyas IAS / Paradigm IAS Academy**\n  * **Reputation:** Strong local mentors and answer-writing evaluation programs for civil services aspirants based in Mumbai.\n\n---\n\n### 5. Study Abroad & Test Prep (GRE, GMAT, SAT, IELTS)\n* **Jamboree Education** *(Andheri, Dadar, Thane)*\n  * **Reputation:** The most consistently reviewed institute in Mumbai for GMAT and GRE score improvements, featuring simplified quant/verbal strategies and college admissions consulting.\n\n---\n\n### Key Tips Before Enrolling in Mumbai:\n1. **Branch Quality Over Brand Name:** In large chains (like Allen, Pace, or IMS), faculty quality can vary between the flagship centers (usually Andheri or Dadar) and satellite branches. Ask which faculty members teach at your specific branch.\n2. **Attend a Demo Class:** Most institutes offer 1–2 trial lectures. Gauge whether the teaching pace matches your baseline.\n3. **Inquire About Batch Segregation:** For exams like JEE and CAT, institutes often group students by entrance test scores. Top batches frequently get the most experienced teachers.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Allen Career Institute",
+          "PACE IIT & Medical",
+          "Aakash Institute",
+          "SimCAT",
+          "T.I.M.E",
+          "CATKing",
+          "J.K. Shah Classes",
+          "The Unique Academy",
+          "Chahal Academy",
+          "Dhyas IAS / Paradigm IAS Academy",
+          "Jamboree Education"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.007205
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Mumbai has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one clear “best” coaching institute in Mumbai without knowing the **exam or subject**—the strongest options differ for UPSC, JEE/NEET, CAT, and school tuition.\n\nFor a quick starting point:\n- **UPSC:** Chahal Academy is a well-reviewed Mumbai option, rated 4.7 from 298 reviews in a 2026 ranking; check recent, centre-specific selection records before enrolling.[2]\n- **CAT:** IMS Mumbai is listed at 4.8/5, ahead of T.I.M.E. at 4.7/5 in a 2026 comparison.[6]\n- **General coaching:** Oceanic Study Centre is listed at 4.8 from about 3,400 reviews, though it serves a broad range of tuition needs, so that rating doesn’t establish exam-specific results.[9]\n\nFor JEE/NEET or another exam, tell me which one and your preferred Mumbai area, and I can narrow the options. Before paying, ask to see **recent results for that specific branch and batch**, and speak with current students—reviews alone don’t prove outcomes.[9]",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Chahal Academy",
+          "T.I.M.E"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "coachingeduhub.com",
+          "url": "https://coachingeduhub.com/coaching/mumbai/upsc",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "vlocal.in",
+          "url": "https://vlocal.in/mumbai/coaching",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "toppersacademy.app",
+          "url": "https://toppersacademy.app/top-iit-jee-coaching-in-mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "edunationacademy.co.in",
+          "url": "https://www.edunationacademy.co.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "myexamtrack.com",
+          "url": "https://www.myexamtrack.com/blog/top-10-cat-coaching-in-mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Mumbai/Educational-Institutions/nct-10180449",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Mumbai/Career-Counselling-Centres/nct-10080210",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Mumbai/Coaching-Centres/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Mumbai/Tutorials-For-IIT-JEE/nct-10502810",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00258
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Mumbai and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "It depends heavily on what you’re preparing for—**JEE/NEET, UPSC, CAT, CA, or school subjects**—and whether you want classroom or online coaching. Fees in Mumbai can range from a few thousand rupees to several lakhs, so there isn’t one meaningful “best” institute without that context.\n\nWhich **exam or subject** are you looking at, and do you prefer **offline or online**?",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [],
+      "costUsd": 0.000618
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Mumbai and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "The cost and value of a coaching institute in Mumbai depend significantly on the **exam or academic stream** you are targeting. \n\nA breakdown of costs across major categories, the most reputable institutes in Mumbai, and what makes them worth the investment are detailed below:\n\n---\n\n### 1. Engineering & Medical (IIT-JEE & NEET)\n* **Cost Range:**\n  * **2-Year Integrated (11th + 12th):** ₹2,50,000 – ₹4,50,000\n  * **1-Year Dropper / Crash Course:** ₹90,000 – ₹1,80,000\n* **Top Institutes:**\n  * **ALLEN Career Institute (Andheri, Borivali, Thane, Navi Mumbai):** Currently considered among the most consistent for NEET and JEE. Known for strict discipline, structured material, and pan-India benchmarking.\n  * **PACE IIT & Medical (Andheri, Dadar, Borivali):** A long-standing Mumbai favorite with strong tie-ups with junior colleges (integrated programs). Highly competitive peer group in top batches.\n  * **Vidyalankar Classes (Dadar, Thane, Borivali, etc.):** A Mumbai institution. Excellent value, particularly if the primary target is **MHT-CET** alongside JEE Main.\n* **Is it worth it?**\n  * **Worth it if:** You test into their top 2–3 batches or secure a 30%+ scholarship through admission tests (like ASAT/Tallentex).\n  * **Caution:** Bottom batches often get junior faculty and large class sizes (80–120 students).\n\n---\n\n### 2. Management / MBA (CAT, XAT, NMAT, SNAP)\n* **Cost Range:**\n  * **Full Classroom Course:** ₹65,000 – ₹1,10,000\n  * **Online / Hybrid + Test Series:** ₹25,000 – ₹45,000\n* **Top Institutes:**\n  * **IMS (Churchgate, Andheri, Borivali, Thane, Vashi):** Headquartered in Mumbai with strong roots. Renowned for its mentoring ecosystem, SimCAT test series, and GD/PI preparation.\n  * **T.I.M.E. (Andheri, Dadar, Thane):** Exceptional for quant-heavy prep and provides the AIMCAT series, which is a gold standard for mock exams.\n  * **Career Launcher (CL):** Very strong in Verbal (VARC) and analytics.\n* **Is it worth it?**\n  * **Yes, especially IMS or T.I.M.E.** In MBA coaching, the test series and interview mentorship account for 70% of the value. Even if self-studying concepts, buying their mock test series is nearly mandatory.\n\n---\n\n### 3. Chartered Accountancy (CA Foundation / Inter / Final)\n* **Cost Range:**\n  * **CA Foundation:** ₹30,000 – ₹50,000\n  * **CA Intermediate (Both Groups):** ₹75,000 – ₹1,30,000\n  * **CA Final:** ₹1,00,000 – ₹1,80,000\n* **Top Institutes:**\n  * **J.K. Shah Classes (JKSC):** The undisputed market leader in Mumbai for commerce and CA, with centers in almost every major suburb.\n  * **Ednovate / Nahata Professional Academy:** Emerging alternatives offering smaller batch sizes and digital backup.\n* **Is it worth it?**\n  * **J.K. Shah Classes** remains the safest and most structured bet in Mumbai due to faculty specialization, though many intermediate/final students now prefer hybrid/virtual subject-wise pendrive lectures from individual star faculties.\n\n---\n\n### 4. Civil Services (UPSC & MPSC)\n* **Cost Range:**\n  * **1-Year Foundation Course:** ₹1,00,000 – ₹1,80,000\n* **Top Institutes:**\n  * **The Unique Academy / Aakar Foundation (Dadar, Thane):** Ideal for Maharashtra state services (MPSC) and bilingual UPSC prep.\n  * **Vision IAS / Chanakya IAS (Andheri/Dadar):** Best for English-medium UPSC GS foundation courses.\n* **Is it worth it?**\n  * Civil services coaching in Mumbai is decent, but many serious aspirants prefer Delhi (Old Rajinder Nagar) or top online programs (Unacademy/Vision online) to avoid Mumbai's high tuition-to-faculty ratio in UPSC.\n\n---\n\n### 5. School Boards (CBSE / ICSE / SSC / HSC - 9th to 12th)\n* **Cost Range:**\n  * ₹40,000 – ₹1,20,000 per academic year (varies by board and number of subjects).\n* **Top Institutes:**\n  * **Kalrashukla Classes:** Known for 11th–12th State Board + competitive baseline.\n  * **Mahesh Tutorials (MT Educare):** Widespread network for ICSE/CBSE school sections.\n\n---\n\n### What to check before enrolling in Mumbai:\n\n1. **The \"Commute Factor\":** In Mumbai, spending 1.5–2 hours traveling on local trains or the Western Express Highway drains energy needed for self-study. A slightly smaller, reputed local institute 15 minutes away often produces better results than a \"national brand\" 90 minutes away.\n2. **Branch Faculty vs. Brand Name:** Coaching quality in Mumbai varies dramatically by center. For example, an institute's Andheri or Dadar branch may have senior, experienced faculty, while their outer suburban branch might rely on fresh trainees. Ask to speak to current students at that **specific branch**.\n3. **Refund and Demo Policy:** Insist on 2–3 demo lectures during an active batch (not a staged orientation) before paying the full fees.\n4. **Batch Size:** Ensure the institute has a regular doubt-solving desk; institutes with batches exceeding 60–70 students often leave average students behind.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Allen Career Institute",
+          "PACE IIT & Medical",
+          "Vidyalankar Classes",
+          "SimCAT",
+          "T.I.M.E",
+          "Career Launcher",
+          "J.K. Shah Classes",
+          "Ednovate / Nahata Professional Academy",
+          "The Unique Academy / Aakar Foundation",
+          "Vision IAS / Chanakya IAS",
+          "Mahesh Tutorials"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.009379
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Mumbai and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "Coaching fees in Mumbai vary widely by exam and course. As a rough guide, **CAT classroom programmes often cost ₹35,000–₹65,000**, while **UPSC foundation courses commonly cost ₹80,000–₹1,20,000**; long JEE programmes can cost substantially more. Online and shorter courses are usually cheaper, and fees depend on duration and what’s included.[1][2][3]\n\n**Which is worth it depends on the exam:**\n- **CAT:** IMS or T.I.M.E. are reasonable options to compare; listed classroom fees are about ₹42,000–₹65,000 for IMS and ₹38,000–₹58,000 for T.I.M.E.[1]\n- **UPSC:** The Prayas is listed at about ₹80,000 for a one-year classroom course; compare its syllabus, faculty access, and test support with other institutes before enrolling.[2]\n- **JEE:** Published Mumbai fees vary significantly by provider and programme, so compare the exact batch and duration rather than relying on a single “average.”[7]\n\nBefore paying, attend a demo class and ask for the **full fee in writing**, batch size, faculty assigned to your branch, mock-test schedule, doubt support, and refund policy. Tell me which exam or subject you’re preparing for, your budget, and preferred area in Mumbai, and I can narrow down the best-value options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "T.I.M.E"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "myexamtrack.com",
+          "url": "https://www.myexamtrack.com/blog/top-10-cat-coaching-in-mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "helloeducation.in",
+          "url": "https://helloeducation.in/top-10-upsc-coaching-in-mumbai-with-fees-2026-best-ias-institutes/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "coachingclassesnearme.com",
+          "url": "https://www.coachingclassesnearme.com/post/cat-coaching-in-mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Mumbai/Educational-Institutes/nct-10180445",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "achieversmantra.com",
+          "url": "https://achieversmantra.com/the-ultimate-guide-to-the-best-cat-coaching-classes-in-mumbai-for-2026-27/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "centrefordefencecareers.co.in",
+          "url": "https://www.centrefordefencecareers.co.in/what-makes-the-best-cds-coaching-in-mumbai-2027/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/jee-advanced-institutes-in-mumbai",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "whataftercollege.com",
+          "url": "https://whataftercollege.com/top-7-clat-coaching-centres-mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/mumbai-institutes",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/mumbai-institutes/page-4",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.0018
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Mumbai should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "Which exam or subject are you looking to prepare for—**JEE/NEET, UPSC/MPSC, CAT, CA, or something else**? Also, which part of Mumbai is convenient? The right institute depends a lot on the course and commute.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [],
+      "costUsd": 0.000545
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Mumbai should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because coaching institutes in Mumbai specialize heavily by field, \"trustworthiness\" depends entirely on **which exam or stream** you are preparing for. Furthermore, in Mumbai, faculty quality often varies between specific branch locations (e.g., Andheri vs. Dadar vs. Thane vs. Borivali).\n\nBelow is a breakdown of the most established and trusted institutes in Mumbai by category, along with a checklist to verify any institute before paying fees.\n\n---\n\n### 1. Engineering Entrance (JEE Main / Advanced & MHT-CET)\n* **Allen Career Institute:** Currently among the most consistent for JEE Advanced and Main in Mumbai (centers in Andheri, Borivali, Thane, Navi Mumbai, etc.). They have a structured system and low faculty turnover.\n* **PACE IIT & Medical:** Historically the homegrown leader in Mumbai with deep tie-ups with junior colleges (integrated programs). Highly competitive batches, though faculty quality can vary between top batches and regular batches.\n* **Vidyalankar:** Particularly well-regarded for **MHT-CET** and engineering diploma/degree semester coaching across Mumbai.\n* **FIITJEE:** Strong historical track record for top JEE ranks, though you should verify the current faculty stability of the specific center you plan to join.\n\n---\n\n### 2. Medical Entrance (NEET-UG)\n* **Allen Career Institute:** Strong track record, disciplined testing schedule, and high selection ratios in Maharashtra government medical colleges (GSMC, KEM, Grant, etc.).\n* **Aakash Institute:** Extensive Mumbai presence (Andheri, Dadar, Thane, Navi Mumbai). Known for strong NCERT-focused study materials and regular testing modules.\n* **PACE Medical:** Good alternative, especially if you are looking for integrated tie-ups with Mumbai junior colleges.\n\n---\n\n### 3. Management Entrance (CAT, XAT, NMAT, MAH-CET)\n* **IMS India:** Headquartered/historically rooted in Mumbai (Churchgate, Andheri, Borivali, Vashi). Widely trusted for CAT test series (SimCAT), MAH-CET prep, and interview mentoring.\n* **T.I.M.E. (Triumphant Institute of Management Education):** Excellent test series (AIMCAT) and well-structured classroom modules across western and central suburbs.\n* **Career Launcher (CL):** Known for strong quant/verbal mentors and good percentile predictors.\n\n---\n\n### 4. Commerce & Chartered Accountancy (CA Foundation / Inter / Final)\n* **J.K. Shah Classes (JKSC):** The undisputed household name for CA, CS, and CMA coaching across Mumbai. They dominate the market with centers in almost every major suburb.\n\n---\n\n### 5. Civil Services (UPSC & MPSC)\n* *Note: Many serious UPSC aspirants in Mumbai rely partly on Delhi/online platforms, but for local classrooms:*\n* **The Unique Academy:** Very popular for MPSC and bilingual UPSC coaching.\n* **Chanakya IAS Academy / Dronacharya IAS:** Decent local presence for foundation batches.\n* *Alternative:* Many students in Mumbai prefer self-study using online portals (Vajiram, VisionIAS, NextIAS) paired with local reading rooms/libraries (e.g., Asiatic Library or local study halls).\n\n---\n\n### 6. Study Abroad & Tests (GRE, GMAT, SAT, IELTS)\n* **Jamboree Education:** Highly structured for GRE/GMAT and admissions counseling.\n* **IMS / Endeavor Careers:** Good quantitative and verbal prep with flexible schedules for working professionals and college students.\n\n---\n\n### How to Verify Before Paying Fees\nNo matter how famous the brand name is, use this checklist before enrolling in any Mumbai center:\n\n1. **Travel Time (The Mumbai Factor):** If coaching requires more than 45 minutes of one-way travel during peak Mumbai local/metro hours, the physical exhaustion will hurt your self-study time. Pick a strong center closer to home over a \"star\" center far away.\n2. **Talk to Current Students (Not the Sales Counsellors):** Wait outside the branch at class dismissal time. Ask 2–3 current students about **faculty stability** (whether teachers leave mid-session) and **doubt-solving support**.\n3. **Ask for Demo Classes:** A trustworthy institute will allow you to sit in on 1 or 2 actual ongoing lectures—not a staged presentation.\n4. **Refund & Transfer Policy:** Ensure their fee refund rules are documented in writing in case you need to discontinue or transfer branches.\n\n---\n\n**Which exam or stream are you preparing for, and which area of Mumbai (Western, Central, Harbor, or Navi Mumbai) are you located in?** Sharing that will help narrow this down to the best specific centers.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Allen Career Institute",
+          "PACE IIT & Medical",
+          "FIITJEE",
+          "Aakash Institute",
+          "SimCAT",
+          "T.I.M.E",
+          "Career Launcher",
+          "J.K. Shah Classes",
+          "The Unique Academy",
+          "Chanakya IAS Academy / Dronacharya IAS",
+          "Jamboree Education",
+          "IMS / Endeavor Careers"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.006779
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Mumbai should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one coaching institute in Mumbai that’s best for every student—the right choice depends on **what you’re preparing for, your location, and your budget**. For **CAT/MBA entrance prep**, IMS Mumbai is one established option; for **JEE/NEET**, local lists include Vidyalankar, Arihant Academy, and Vijay Tutorials, but rankings alone aren’t proof of results.[9][7]\n\nBefore enrolling, attend a demo class and ask for the **specific branch’s** current teachers, batch size, total fees and refund terms, mock-test schedule, and verifiable results from recent students. Speak privately with a few current students, and avoid paying in full under pressure.\n\nWhat exam or subject are you preparing for, and which part of Mumbai is convenient?",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "threebestrated.in",
+          "url": "https://threebestrated.in/coaching-classes-in-mumbai-mh",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "vlocal.in",
+          "url": "https://vlocal.in/mumbai/coaching",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Mumbai/Coaching-Centres/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "achieversmantra.com",
+          "url": "https://achieversmantra.com/the-ultimate-guide-to-the-best-cat-coaching-classes-in-mumbai-for-2026-27/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "saraswaticlasses.com",
+          "url": "https://saraswaticlasses.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "academycheck.com",
+          "url": "https://academycheck.com/blog/best-5-neet-coaching-in-mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "myexamtrack.com",
+          "url": "https://www.myexamtrack.com/blog/top-10-cat-coaching-in-mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "imsindia.com",
+          "url": "https://www.imsindia.com/center/mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "blog.shikshacoach.com",
+          "url": "https://blog.shikshacoach.com/ca-coaching-in-mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00168
+    }
+  ]
+}
