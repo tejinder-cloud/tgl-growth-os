@@ -1,0 +1,1340 @@
+{
+  "brand": {
+    "name": "Dr Deepa's Dental and Facial Aesthetics Clinic",
+    "primaryDomain": "dr-deepas-dental.grexa.site",
+    "domains": [
+      "dr-deepas-dental.grexa.site"
+    ],
+    "variants": [
+      "Dr Deepa's Dental and Facial Aesthetics Clinic",
+      "dr-deepas-dental"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-12-01T05:37:44.921Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "Tricity Dental Clinic": 2,
+      "Tooth Care Dental Clinic": 3,
+      "Tricity Smiles Dentistry": 4,
+      "Dr. Kochar’s House of Smiles": 5,
+      "Dental Lifeline": 3,
+      "Bristles Dental Studios": 2,
+      "Dr. Datta’s Dental Clinic": 1,
+      "Gupta Dental Hospital": 8,
+      "DentXperts Advanced Dental Centre": 1,
+      "PGIMER OHSC": 1,
+      "NewWay Dental Clinic": 1,
+      "Dental IQ": 2,
+      "Arise Dental": 2,
+      "Mohali — Dental Excellence": 1,
+      "The Dental Arcade": 2,
+      "The Dental Specialists & Implant Centre": 1,
+      "Max Super Speciality Hospital – Dental Department": 2,
+      "Dr. Datta’s Dental Care": 1,
+      "Dr. Sanjay Kalra’s Multispeciality Dental Clinic": 1,
+      "Dentia Speciality Dental Clinic": 1,
+      "Satya Dental Implants Clinic": 3,
+      "Clove Dental": 2,
+      "The Smile Designers": 4,
+      "Dental Bliss": 1,
+      "Vital Dental": 1,
+      "Pristine Dental": 1,
+      "Satya Dental Clinic / Implant Centre": 1,
+      "Paras Health": 1
+    },
+    "citationDomains": {
+      "healthfinder.in": 3,
+      "practo.com": 6,
+      "tricitysmiles.in": 8,
+      "drkochars.com": 4,
+      "chandigarhdentist.com": 2,
+      "dentallifeline.com": 2,
+      "thesmiledesigners.co.in": 8,
+      "satyadentalclinic.com": 2,
+      "bristlesdentalstudios.com": 3,
+      "mohalidental.com": 1,
+      "dentalchandigarh.com": 8,
+      "newwayorthodontic.com": 3,
+      "theiqdental.com": 4,
+      "threebestrated.in": 3,
+      "justdial.com": 6,
+      "icubedental.com": 2,
+      "tricitybestdental.in": 3,
+      "maxhealthcare.in": 2,
+      "sghshospitals.com": 1,
+      "bestdentalchandigarh.com": 1,
+      "dentavacation.com": 2,
+      "pristinechd.com": 2,
+      "drharpreetsdentalbliss.com": 1,
+      "estheticadentalchandigarh.com": 1,
+      "vitaldental.in": 1,
+      "teeth.in": 1,
+      "gmch.gov.in": 1,
+      "whatclinic.com": 3,
+      "molarmagicdental.com": 1,
+      "chandigarhdentalclinic40.com": 1,
+      "quora.com": 1,
+      "youtube.com": 1,
+      "reddit.com": 1,
+      "medicaltourismco.com": 1,
+      "portal.nabh.co": 1,
+      "parashospitals.com": 1,
+      "orangedentalclinics.com": 1,
+      "sanjaykalradentalclinic.com": 1
+    },
+    "totalCostUsd": 0.289,
+    "totalCostInr": 26.79
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "Gupta Dental Hospital",
+    "winningCompetitorCount": 8,
+    "topCitationGap": "tricitysmiles.in",
+    "formattedText": "Dr Deepa's Dental and Facial Aesthetics Clinic was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name Dr Deepa's Dental and Facial Aesthetics Clinic in any of the 5 questions. Gupta Dental Hospital was named most often instead, in 8 of 15 answers. The questions where Dr Deepa's Dental and Facial Aesthetics Clinic did worst: \"Best dental clinic in Chandigarh Tricity\" (0 of 3 assistants named Dr Deepa's Dental and Facial Aesthetics Clinic); \"Top dental clinic near me in Chandigarh Tricity\" (0 of 3 assistants named Dr Deepa's Dental and Facial Aesthetics Clinic)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best dental clinic in Chandigarh Tricity",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There’s no single objective “best,” but Gupta Dental Hospital is a strong all-round option if you want a clinic with a long Tri..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top dental clinic near me in Chandigarh Tricity",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "A strong option in Chandigarh Tricity is Gupta Dental Hospital : it has served the region since 1995 and lists clinics in Chand..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which dental clinic in Chandigarh Tricity has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "Gupta Dental Hospital is the strongest all-round pick from the available review and results information: it reports a 4.9 Googl..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a dental clinic cost in Chandigarh Tricity and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you mean what you’ll pay as a patient , a check-up is roughly ₹200–₹1,000 , cleaning about ₹1,000–₹3,000 , a filling ₹1,000–..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which dental clinic in Chandigarh Tricity should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you want one general-purpose starting point , consider Dr. Kochar’s House of Smiles in Sector 21B, Chandigarh: it’s listed a..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best dental clinic in Chandigarh Tricity",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one objectively “best” clinic for every treatment, but **Dr. Kochar’s** is a reasonable first option to check: a current Chandigarh comparison lists it at **4.9/5 from about 1,767 Google reviews**—a strong review count, though ratings aren’t a measure of clinical outcomes. ([healthfinder.in](https://healthfinder.in/chandigarh/dentist/?utm_source=openai))\n\nOther options to compare:\n- **Tricity Dental Clinic**, Sector 44-C, Chandigarh — listed at **5.0/5 on Practo (211 patient stories)**. ([practo.com](https://www.practo.com/Chandigarh/clinic/tricity-dental-clinic-sector-44/reviews?utm_source=openai))\n- **Tooth Care Dental Clinic**, Sector 10, Panchkula — listed at **5.0/5 on Practo (131 patient stories)** and describes itself as multispecialty. ([practo.com](https://www.practo.com/panchkula/Clinic/tooth-care-sector-10?utm_source=openai))\n- **Tricity Smiles Dentistry**, Sector 28-A, Chandigarh — a family clinic that treats adults and children. ([tricitysmiles.in](https://www.tricitysmiles.in/?utm_source=openai))\n\nFor implants, braces, root canals, or cosmetic work, choose the dentist who specializes in that procedure—and consider getting a second opinion for major treatment. If you tell me your **area and what treatment you need**, I can narrow this down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Tricity Dental Clinic",
+          "Tooth Care Dental Clinic",
+          "Tricity Smiles Dentistry"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/chandigarh/dentist/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": "https://www.practo.com/Chandigarh/clinic/tricity-dental-clinic-sector-44/reviews?utm_source=openai",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": "https://www.practo.com/panchkula/Clinic/tooth-care-sector-10?utm_source=openai",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tricitysmiles.in",
+          "url": "https://www.tricitysmiles.in/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.02162
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best dental clinic in Chandigarh Tricity",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "The Chandigarh Tricity area (Chandigarh, Mohali, and Panchkula) is home to several high-standard dental centres, ranging from premier tertiary institutes to boutique, NABH-accredited private multispeciality practices.\n\n---\n\n### Top Private Dental Clinics Across Tricity\n\n#### **Chandigarh**\n1. **Dr. Kochar’s House of Smiles (Sector 21)**\n   * **Best For:** Smile makeovers, laser dentistry, and NABH-standard hygiene protocols.\n   * **Why It Stands Out:** One of the region's first NABH-accredited dental clinics, equipped with digital imaging and painless treatment procedures.\n2. **Advanced Dental Care Centre (Sector 18-A & Mohali Sector 69)**\n   * **Best For:** Dental implants, cosmetic dentistry, full-mouth rehabilitation.\n   * **Head Specialist:** Led by Dr. Anshu Gupta (PGI alumnus).\n   * **Why It Stands Out:** Pioneer in dental tourism in the region; features in-house CBCT (3D imaging) and intraoral scanners for digital workflow.\n3. **Dental Lifeline (Sector 49)**\n   * **Best For:** Complex root canal treatments (Endodontics) and orthodontic aligners.\n   * **Why It Stands Out:** Renowned for microscope-assisted dentistry and clear, transparent pricing.\n4. **Tricity Smiles Dentistry (Sector 28-A)**\n   * **Best For:** Family dentistry, preventive care, and restorative procedures.\n   * **Why It Stands Out:** Highly rated by Tricity residents for patient comfort, warm demeanor, and conservative dental approaches.\n\n#### **Mohali**\n1. **Satya Dental Clinic & Implant Centre (Sector 70 / Mohali)**\n   * **Best For:** Immediate dental implants, full-mouth replacements.\n   * **Why It Stands Out:** One of the most sought-after centers for advanced implantology with high patient satisfaction ratings.\n2. **Bristles Dental Studios (Sector 70, Mohali)**\n   * **Best For:** Clear aligners (Invisalign), digital smile design, and pediatric dentistry.\n   * **Why It Stands Out:** Modern, patient-friendly environment utilizing 3D digital planning.\n3. **Dr. Datta’s Dental Clinic (Phase 7, Mohali)**\n   * **Best For:** Routine checkups, crown & bridge work, and emergency dental pain.\n\n#### **Panchkula**\n1. **Gupta Dental Hospital (Sector 11 & Sector 7, Panchkula)**\n   * **Best For:** Multispeciality treatments, oral surgeries, and braces.\n   * **Why It Stands Out:** Over 30 years of established presence in Panchkula with a team of multiple MDS specialists.\n2. **DentXperts Advanced Dental Centre (Sector 11, Panchkula)**\n   * **Best For:** Single-sitting RCTs, aesthetic veneers, and implant dentistry.\n   * **Why It Stands Out:** Known for modern operatory setups and gentle handling.\n\n---\n\n### Premier Institutional & Hospital Options\nFor highly complex oral and maxillofacial surgeries, trauma, or budget-friendly comprehensive treatment:\n\n* **Oral Health Sciences Centre (OHSC), PGIMER, Sector 12, Chandigarh:**\n  * The premier government tertiary care dental institute in North India. Ideal for complicated oral surgeries, tumors, and complex dental deformities.\n* **Dr. Harvansh Singh Judge Institute of Dental Sciences & Hospital (Panjab University, Sector 25, Chandigarh):**\n  * A full-fledged dental college hospital offering care across all dental disciplines at subsidised rates.\n\n---\n\n### How to Choose:\n* **For Dental Implants / Full Mouth:** Look for clinics with in-house **CBCT (3D X-ray)** scans and certified implantologists (e.g., *Advanced Dental Care Centre* or *Satya Dental*).\n* **For Braces / Invisalign:** Ensure the clinic is managed by an **orthodontist (MDS)** rather than a general dental practitioner.\n* **For Complex Surgery/Cysts:** Visit **PGIMER OHSC** or oral surgery specialists.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Dr. Kochar’s House of Smiles",
+          "Dental Lifeline",
+          "Tricity Smiles Dentistry",
+          "Bristles Dental Studios",
+          "Dr. Datta’s Dental Clinic",
+          "Gupta Dental Hospital",
+          "DentXperts Advanced Dental Centre",
+          "PGIMER OHSC"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "drkochars.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "chandigarhdentist.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentallifeline.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tricitysmiles.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thesmiledesigners.co.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "satyadentalclinic.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bristlesdentalstudios.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "mohalidental.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentalchandigarh.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.034248
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best dental clinic in Chandigarh Tricity",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There’s no single objective “best,” but **Gupta Dental Hospital** is a strong all-round option if you want a clinic with a long Tricity track record and branches in both Chandigarh and Panchkula; it reports serving the region since 1995.[2]\n\nOther options to compare:\n- **NewWay Dental Clinic** — Chandigarh and Mohali; offers orthodontics, implants, and general care.[1]\n- **Dental IQ** — Sector 40C, Chandigarh; highlights implants and cosmetic dentistry.[3]\n- **Dr. Kochar’s House of Smiles** — Sector 21B; listed among Chandigarh’s top three clinics by ThreeBestRated.[5]\n\nBefore booking, check that the dentist’s specialty matches your treatment, ask for a written estimate and treatment plan, and confirm the clinic’s current reviews and appointment availability.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Gupta Dental Hospital",
+          "NewWay Dental Clinic",
+          "Dental IQ",
+          "Dr. Kochar’s House of Smiles"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "newwayorthodontic.com",
+          "url": "https://newwayorthodontic.com/best-dentist-in-chandigarh/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentalchandigarh.com",
+          "url": "https://dentalchandigarh.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "theiqdental.com",
+          "url": "https://theiqdental.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tricitysmiles.in",
+          "url": "https://www.tricitysmiles.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "threebestrated.in",
+          "url": "https://threebestrated.in/dental-clinics-in-chandigarh-ch",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bristlesdentalstudios.com",
+          "url": "https://www.bristlesdentalstudios.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Chandigarh/Dental-Hospitals-with-Dental-Consultation/nct-11273042-att-den338",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "icubedental.com",
+          "url": "https://icubedental.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Chandigarh/Dentia-Speciality-Dental-Clinic-and-Facial-Surgery-Centre-Near-Ccd-Pizza-Hut-Chandigarh-Sector-59-Phase-5/0172PX172-X172-161211234549-E3D1_BZDET",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tricitybestdental.in",
+          "url": "https://tricitybestdental.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00181
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top dental clinic near me in Chandigarh Tricity",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "I can’t see your exact location, but these are well-reviewed options across the Tricity:\n\n- **Chandigarh — Arise Dental:** Sector 18-C; listed at **5.0/5 from 669 Google reviews**. ([healthfinder.in](https://healthfinder.in/chandigarh/dental-clinics/?utm_source=openai))\n- **Chandigarh — DENTAL LIFELINE Clinic:** Sector 18-A, near Tagore Theatre; **5.0/5 from 602 Google reviews**. ([healthfinder.in](https://healthfinder.in/chandigarh/dental-clinics/?utm_source=openai))\n- **Mohali — Dental Excellence:** Sector 60 / Phase 3B2 listing; **5.0/5 from 468 Practo patient stories**. Confirm the exact address when booking, as the listing gives both location descriptions. ([practo.com](https://www.practo.com/mohali/clinic/dental-excellence-centre-for-advanced-oral-care-sector-60/reviews?utm_source=openai))\n- **Panchkula — Tooth Care Dental Clinic:** #219, near the Sector 11 main showrooms; **5.0/5 on Practo**. ([practo.com](https://www.practo.com/panchkula/clinic/tooth-care-sector-10?utm_source=openai))\n\nThese ratings are a useful starting point, not a guarantee of clinical quality. Tell me your **sector or nearby landmark** and what you need (check-up, root canal, braces, implant, etc.), and I can narrow it down to the closest fit.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Arise Dental",
+          "Dental Lifeline",
+          "Mohali — Dental Excellence",
+          "Tooth Care Dental Clinic"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/chandigarh/dental-clinics/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": "https://www.practo.com/mohali/clinic/dental-excellence-centre-for-advanced-oral-care-sector-60/reviews?utm_source=openai",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": "https://www.practo.com/panchkula/clinic/tooth-care-sector-10?utm_source=openai",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011618
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top dental clinic near me in Chandigarh Tricity",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "The top-rated dental clinics across the **Chandigarh Tricity** area (Chandigarh, Mohali, and Panchkula) are grouped below by city so you can find the best option nearest to you:\n\n---\n\n### **Top Clinics in Chandigarh**\n\n1. **Dr. Kochar’s House of Smiles (Sector 21)**\n   * **Best For:** Dental implants, full-mouth rehabilitation, cosmetic smile design.\n   * **Highlights:** One of the first NABH-accredited private dental centers in Chandigarh. Known for strict sterilization standards, modern 3D imaging, and specialized multi-disciplinary care.\n   * **Location:** Sector 21-C, Chandigarh.\n\n2. **Advanced Dental Care Center (Sector 18)**\n   * **Best For:** Painless single-sitting Root Canal Treatments (RCT), dental implants, veneers.\n   * **Highlights:** Led by Dr. Gaurav Malik and Dr. Anshu Gupta, this clinic is equipped with digital intraoral scanners, CBCT 3D diagnostics, and laser dentistry equipment.\n   * **Location:** Sector 18-A, Chandigarh.\n\n3. **Tricity Smiles Dentistry (Sector 28)**\n   * **Best For:** Family dentistry, preventive care, clear aligners.\n   * **Highlights:** Highly rated for its gentle, transparent approach to general and pediatric dentistry, offering clear treatment pricing and minimal wait times.\n   * **Location:** Sector 28-A, Chandigarh.\n\n4. **The Dental Arcade (Sector 18)**\n   * **Best For:** Conservative dentistry, restorative work, tooth replacements.\n   * **Highlights:** Founded by Dr. Vijita Mehta (30+ years of experience), it is widely trusted by Tricity residents for long-lasting, patient-focused dental care.\n   * **Location:** Sector 18-C, Chandigarh.\n\n---\n\n### **Top Clinics in Mohali (SAS Nagar)**\n\n1. **The Dental Specialists & Implant Centre (Phase 3B-2)**\n   * **Best For:** Complex dental implants, bone grafting, full arch rehabilitation.\n   * **Highlights:** Led by Dr. Preetinder Singh (a globally recognized periodontist and implantologist), this center specializes in advanced surgical and implant procedures.\n   * **Location:** SCO 106, Phase 3B-2, Mohali.\n\n2. **Max Super Speciality Hospital – Dental Department (Phase 6)**\n   * **Best For:** Oral and maxillofacial surgeries, medically compromised patients, dental trauma.\n   * **Highlights:** Ideal for patients with hypertension, diabetes, or those requiring general anesthesia/sedation for dental surgery, backed by full hospital infrastructure.\n   * **Location:** Near Civil Hospital, Phase 6, Mohali.\n\n3. **Dr. Datta’s Dental Care (Sector 70 / Phase 7)**\n   * **Best For:** Painless root canals, dental crowns/bridges, teeth whitening.\n   * **Highlights:** A popular neighborhood clinic known for patient comfort, quick turnaround times, and affordable cosmetic treatments.\n   * **Location:** Sector 70, Mohali.\n\n---\n\n### **Top Clinics in Panchkula**\n\n1. **Dr. Sanjay Kalra’s Multispeciality Dental Clinic (Sector 5)**\n   * **Best For:** Multi-specialty care, Invisalign/clear aligners, pediatric & geriatric dentistry.\n   * **Highlights:** One of Panchkula’s largest and most established dental setups (30+ years), housing in-house dental labs and a team of specialists covering every branch of dentistry.\n   * **Location:** SCO 13, Sector 5, Panchkula.\n\n2. **Gupta Dental Hospital (Sector 11 / Sector 15)**\n   * **Best For:** Crown and bridgework, routine hygiene, braces.\n   * **Highlights:** Long-standing family-run hospital with high patient trust and transparent treatment options.\n   * **Location:** Sector 11, Panchkula.\n\n---\n\n### **Which Clinic Should You Choose?**\n* **For Dental Implants or Major Surgical Work:** *The Dental Specialists (Mohali)* or *Dr. Kochar's House of Smiles (Chandigarh)*.\n* **For Clear Aligners (Invisalign) & Braces:** *Dr. Sanjay Kalra’s (Panchkula)* or *Advanced Dental Care (Chandigarh)*.\n* **For Medically Complex/Elderly Patients:** *Max Hospital Dental Dept (Phase 6 Mohali)*.\n* **For Routine Care & Quick Relief:** Look for a clinic closest to your specific sector in Chandigarh/Mohali to ensure easy follow-up visits.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Dr. Kochar’s House of Smiles",
+          "Tricity Smiles Dentistry",
+          "The Dental Arcade",
+          "The Dental Specialists & Implant Centre",
+          "Max Super Speciality Hospital – Dental Department",
+          "Dr. Datta’s Dental Care",
+          "Dr. Sanjay Kalra’s Multispeciality Dental Clinic",
+          "Gupta Dental Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "drkochars.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "maxhealthcare.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "sghshospitals.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tricitysmiles.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thesmiledesigners.co.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bestdentalchandigarh.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentavacation.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentalchandigarh.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.036096
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top dental clinic near me in Chandigarh Tricity",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "A strong option in Chandigarh Tricity is **Gupta Dental Hospital**: it has served the region since 1995 and lists clinics in Chandigarh and Panchkula. Its Chandigarh branch is at **#26, Sector 18-A**; call **0172-2709165** to confirm hours and appointments.[3]\n\nOther options:\n- **Dental IQ** — SCO-83, First Floor, Sector 40C, Chandigarh; offers general dentistry and Invisalign.[1]\n- **Bristles Dental Studios** — SCO 111, Ground Floor, Sector 47C, Chandigarh; lists emergency dental care.[4]\n- **Dentia Speciality Dental Clinic** — SCF 11, First Floor, Phase 5, Mohali; offers services including root canals, orthodontics, and implants.[8]\n\n“Best” depends on your location and treatment needs. Share your sector/city (Chandigarh, Mohali, Panchkula, Zirakpur, etc.) and what you need, and I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Gupta Dental Hospital",
+          "Dental IQ",
+          "Bristles Dental Studios",
+          "Dentia Speciality Dental Clinic"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "theiqdental.com",
+          "url": "https://theiqdental.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "newwayorthodontic.com",
+          "url": "https://newwayorthodontic.com/best-dentist-in-chandigarh/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentalchandigarh.com",
+          "url": "https://dentalchandigarh.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bristlesdentalstudios.com",
+          "url": "https://www.bristlesdentalstudios.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Chandigarh/Dental-Hospitals/nct-11273042",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Chandigarh/Dentists/nct-10156331",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tricitybestdental.in",
+          "url": "https://tricitybestdental.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Chandigarh/Dentia-Speciality-Dental-Clinic-and-Facial-Surgery-Centre-Near-Ccd-Pizza-Hut-Chandigarh-Sector-59-Phase-5/0172PX172-X172-161211234549-E3D1_BZDET",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "icubedental.com",
+          "url": "https://icubedental.com/dental-clinic-chandigarh/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "pristinechd.com",
+          "url": "https://pristinechd.com/best-dentist-chandigarh.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00198
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which dental clinic in Chandigarh Tricity has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t a reliable public ranking of **treatment outcomes**—online ratings mainly show patient-reported experience, not independently verified success rates. Based on the review snapshots I found, **Arise Dental in Sector 18, Chandigarh** is a strong general-dentistry starting point: **5.0 from 669 Google reviews**. For implants specifically, **Satya Dental Implants Clinic in Sector 45** shows **5.0 from 911 reviews**. ([healthfinder.in](https://healthfinder.in/chandigarh/dental-clinics/?utm_source=openai))\n\nOther well-reviewed options around the Tricity:\n- **Mohali:** MACRO DENTAL SOLUTIONS — **5.0, 576 reviews**; Clove Dental — **4.9, 1,063 reviews**. ([healthfinder.in](https://healthfinder.in/mohali/dental-clinics/?utm_source=openai))\n- **Panchkula:** Tooth Care Dental Clinic — **4.9, 956 reviews**; CREST Dental Clinic — **5.0, 472 reviews**. ([healthfinder.in](https://healthfinder.in/panchkula/dental-clinics/?utm_source=openai))\n\n**Bottom line:** For Chandigarh proper, I’d start by comparing **Arise Dental** for general care and **Satya Dental Implants Clinic** for implants. Before committing to costly work, get a written treatment plan and price estimate—and consider a second opinion. Ratings are useful for narrowing the list, but they can’t establish which clinic gets the best clinical results.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Arise Dental",
+          "Satya Dental Implants Clinic",
+          "Clove Dental",
+          "Tooth Care Dental Clinic"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/chandigarh/dental-clinics/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/mohali/dental-clinics/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/panchkula/dental-clinics/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021679
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which dental clinic in Chandigarh Tricity has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because \"best\" often depends on whether you need a **cosmetic smile makeover, complex dental implants, orthodontics, or routine family care**, several dental clinics across the Tricity (Chandigarh, Mohali, Panchkula) consistently rank at the top for patient satisfaction, high review volume (4.9–5.0 stars), and clinical results:\n\n---\n\n### **1. Top Rated by Specialty & Overall Reputation**\n\n#### **Best for Smile Designing, Aligners & Cosmetic Dentistry**\n* **The Smile Designers (Mohali / Chandigarh)**\n  * **Lead Doctor:** Dr. Shobit Sethi (MDS Orthodontics)\n  * **Reputation:** Widely regarded as the premier destination for cosmetic dentistry, invisible aligners, porcelain veneers, and complete smile makeovers in the Tricity. They cater extensively to NRIs, models, and public figures.\n  * **Highlights:** Advanced digital smile design technology, minimal wait times, and high-aesthetic finishing.\n\n#### **Best for Dental Implants & Complex Oral Surgery**\n* **Satya Dental Clinic / Satya Implants (Chandigarh & Mohali)**\n  * **Lead Doctor:** Dr. Satya\n  * **Reputation:** Consistently holds hundreds of 5-star reviews specifically for pain-free, immediate-loading, and full-mouth dental implants.\n  * **Highlights:** High surgical precision, modern 3D imaging, and transparent treatment planning for long-term restorative outcomes.\n\n#### **Best for NRI & International-Standard Family Care**\n* **Tricity Smiles Dental Clinic (Chandigarh)**\n  * **Reputation:** Known for clinical hygiene, evidence-based practices, and US-trained practitioners.\n  * **Highlights:** Strong reputation for gentle pediatric handling, preventive dentistry, and conservative restorative treatments without overselling procedures.\n\n#### **Best Comprehensive Care in Mohali**\n* **Dental Bliss (Phase 7 / Sector 70, Mohali)**\n  * **Reputation:** Top-rated multispeciality clinic in Mohali with hundreds of positive testimonials for painless Root Canal Treatments (RCT), crown placements, and general family oral health.\n  * **Highlights:** Modern infrastructure, friendly staff, and clear pricing.\n\n#### **Best Comprehensive Care in Panchkula**\n* **Gupta Dental Hospital / Bhandari Dental Clinic (Panchkula)**\n  * **Reputation:** Established practices with decades of presence serving Panchkula and surrounding areas. \n  * **Highlights:** Deep local trust, multiple specialist consultants under one roof, and solid outcomes for everyday dental restorations and dentures.\n\n---\n\n### **2. Institutional / Complex Surgical Cases**\nIf your case involves extensive jaw trauma, severe cysts, or high-risk maxillofacial surgery:\n* **Max Super Speciality Hospital (Dental Department, Mohali):** Best if you have underlying medical conditions (cardiac, uncontrolled diabetes) requiring emergency backup.\n* **PGIMER – Oral Health Sciences Centre (Sector 12, Chandigarh):** A premier government research institution. While waiting times are long, it offers world-class academic expertise for rare or severe maxillofacial conditions.\n\n---\n\n### **Recommendations Before You Book**\n1. **Match the Doctor to Your Need:** Ensure the dentist handling your case is a dedicated specialist—an **Endodontist** for root canals, an **Implantologist/Oral Surgeon** for implants, or an **Orthodontist/Prosthodontist** for alignment and veneers.\n2. **Look for In-House Diagnostics:** Top clinics in Tricity now feature **in-house digital scanners (iTero/Trios)** and **CBCT (3D X-rays)**, which significantly reduce errors and appointment counts.\n3. **Check Real Before/After Portfolios:** For cosmetic or implant work, ask to see unedited clinical photographs of past cases similar to yours during your consultation.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "The Smile Designers",
+          "Dental Bliss",
+          "Gupta Dental Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "thesmiledesigners.co.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tricitysmiles.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drharpreetsdentalbliss.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentalchandigarh.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.034845
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which dental clinic in Chandigarh Tricity has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "**Gupta Dental Hospital is the strongest all-round pick from the available review and results information:** it reports a 4.9 Google rating from 850+ reviews, serves the wider Tricity, and showcases treatment results across services including implants and aligners.[4]\n\nOther strong options depend on what you need:\n- **The Smile Designers:** 449 reviews marked “Excellent,” with patient testimonials mentioning veneer and bridge results.[9]\n- **Vital Dental:** 4.9 from about 450 Google reviews, covering implants, root canals, braces, and cosmetic dentistry.[10]\n- **Pristine Dental:** 4.9 from 460+ reviews, with multiple MDS specialists and published before-and-after cases.[1]\n\nRatings and results above are reported by the clinics or review aggregators, so they aren’t a guarantee of your outcome. Before booking, check recent reviews for your specific procedure, ask which specialist would treat you, and get a written treatment plan and cost estimate.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Gupta Dental Hospital",
+          "The Smile Designers",
+          "Vital Dental",
+          "Pristine Dental"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "pristinechd.com",
+          "url": "https://pristinechd.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "newwayorthodontic.com",
+          "url": "https://newwayorthodontic.com/best-dentist-in-chandigarh/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "theiqdental.com",
+          "url": "https://theiqdental.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentalchandigarh.com",
+          "url": "https://dentalchandigarh.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "threebestrated.in",
+          "url": "https://threebestrated.in/dental-clinics-in-chandigarh-ch",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tricitysmiles.in",
+          "url": "https://www.tricitysmiles.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "estheticadentalchandigarh.com",
+          "url": "https://www.estheticadentalchandigarh.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tricitysmiles.in",
+          "url": "https://www.tricitysmiles.in/reviews/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thesmiledesigners.co.in",
+          "url": "https://thesmiledesigners.co.in/patients-reviews/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "vitaldental.in",
+          "url": "https://vitaldental.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00168
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a dental clinic cost in Chandigarh Tricity and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "Assuming you mean **the cost of dental treatment**, not the cost of opening a clinic: in Chandigarh Tricity, a private visit can range from a few hundred rupees for a check-up to tens of thousands for implants or braces.\n\n**Indicative private-clinic prices:**\n\n| Treatment | Approx. cost |\n|---|---:|\n| Consultation/check-up | ₹150–₹3,000 |\n| Cleaning/scaling | ₹450–₹2,600 |\n| Filling | ₹450–₹4,300 per tooth |\n| Root canal | ₹1,700–₹6,900 per tooth, **crown extra** |\n| Crown | ₹1,300–₹14,000 per tooth |\n| Implant | ₹17,000–₹52,000 per tooth |\n\nThese are broad estimates, not guaranteed quotes; the price depends on the tooth, materials, and what’s included. ([teeth.in](https://teeth.in/dentists/chandigarh/?utm_source=openai))\n\n**Which is worth it?**\n- **Best for keeping costs down:** GMCH-32’s dentistry department publishes very low subsidised fees—for example, ₹25–₹120 for root-canal treatment depending on income category. Confirm the current total and availability directly, since the posted procedure fee may not tell you every cost involved. ([gmch.gov.in](https://gmch.gov.in/dentistry-0?utm_source=openai))\n- **Private clinic to compare:** Advanced Dental Care Centre, Sector 18-A, lists consultation at ₹400–₹900 and cleaning at ₹1,850–₹2,850 on a clinic-review platform. That’s a useful price reference, not a guarantee of quality or the best choice for every treatment. ([whatclinic.com](https://www.whatclinic.com/dentists/india/chandigarh?utm_source=openai))\n- **In Mohali:** Dental Excellence, Sector 60, presents itself as a multispecialty practice; consider it if that location is convenient, but get a written estimate before treatment. ([practo.com](https://www.practo.com/Mohali/clinic/dental-excellence-centre-for-advanced-oral-care-sector-60?utm_source=openai))\n\n**My practical pick:** choose GMCH-32 if affordability is the priority and you’re comfortable with a hospital setting; for private care, compare two clinics and ask for an itemised quote—especially whether an RCT quote includes the crown, and whether an implant quote includes the implant, abutment and crown. “Worth it” depends a lot on whether you need a filling, root canal, braces, or an implant. Tell me the treatment and whether you’re closer to Chandigarh, Mohali, or Panchkula, and I can narrow down the likely cost.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "teeth.in",
+          "url": "https://teeth.in/dentists/chandigarh/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gmch.gov.in",
+          "url": "https://gmch.gov.in/dentistry-0?utm_source=openai",
+          "channelType": "reference",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "whatclinic.com",
+          "url": "https://www.whatclinic.com/dentists/india/chandigarh?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": "https://www.practo.com/Mohali/clinic/dental-excellence-centre-for-advanced-oral-care-sector-60?utm_source=openai",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021996
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a dental clinic cost in Chandigarh Tricity and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "In Chandigarh Tricity (Chandigarh, Mohali, and Panchkula), dental treatment costs vary widely depending on whether you visit a government/university hospital, a standard neighborhood clinic, or a premium cosmetic/implant center. \n\n---\n\n### 1. Typical Dental Treatment Costs in Tricity\n\n| Treatment | Standard / Mid-Tier Clinic | Premium / Specialist Clinic |\n| :--- | :--- | :--- |\n| **Consultation Fee** | ₹200 – ₹400 | ₹500 – ₹1,000 |\n| **Scaling & Polishing (Cleaning)** | ₹800 – ₹1,500 | ₹1,500 – ₹3,000 |\n| **Composite (Tooth-Colored) Filling** | ₹1,000 – ₹2,000 | ₹2,000 – ₹3,500 |\n| **Root Canal Treatment (RCT)** *(per tooth)* | ₹3,000 – ₹5,000 | ₹5,500 – ₹8,000 |\n| **Dental Crown (PFM / Metal-Ceramic)** | ₹2,500 – ₹5,000 | ₹5,000 – ₹7,500 |\n| **Dental Crown (Zirconia / All-Ceramic)** | ₹6,500 – ₹10,000 | ₹11,000 – ₹18,000 |\n| **Simple Tooth Extraction** | ₹800 – ₹1,800 | ₹2,000 – ₹3,500 |\n| **Wisdom Tooth Extraction (Surgical)** | ₹3,500 – ₹6,000 | ₹6,000 – ₹10,000 |\n| **Dental Implant (Single tooth with crown)** | ₹20,000 – ₹30,000 | ₹35,000 – ₹60,000+ (Straumann / Nobel Biocare) |\n| **Teeth Whitening (In-Office)** | ₹5,000 – ₹8,000 | ₹8,000 – ₹15,000 |\n| **Braces / Clear Aligners** | ₹30,000 – ₹60,000 (Metal/Ceramic) | ₹60,000 – ₹1,80,000+ (Invisalign / Clear Brands) |\n\n*(Note: In government/academic institutes like PU Dental College or PGIMER, routine treatments cost a fraction of these rates—often ₹100–₹1,500.)*\n\n---\n\n### 2. Which Clinics Are \"Worth It\"?\n\nThe best clinic depends on whether you prioritize **advanced aesthetics**, **routine affordable care**, or **high-volume institutional pricing**.\n\n#### A. For Implants, Full-Mouth Rehab & Complex Work\n* **Advanced Dental Care Centre (Sector 18, Chandigarh):** \n  * **Why it’s worth it:** Led by Dr. Anshu Gupta (MDS, PGIMER), it is one of the most established centers in Tricity for complex dental implants, computer-guided surgery, and full-mouth restorations. Pricing is higher, but the lab work and clinical results are consistent.\n* **Satya Dental Implants Clinic (Chandigarh):**\n  * **Why it’s worth it:** Known specifically for implantology and painless extractions, with modern imaging infrastructure.\n\n#### B. For Braces, Aligners & Cosmetic Smile Designing\n* **The Smile Designers (Mohali / Chandigarh):** \n  * **Why it’s worth it:** Run by Dr. Shobit Sethi (MDS Orthodontics), this clinic is recognized for aesthetic treatments, porcelain veneers, and clear aligners. Ideal if cosmetic precision is your primary requirement.\n\n#### C. For Reliable, Transparent Family Dentistry (Mid-Range)\n* **Tricity Smiles Dentistry (Sector 28-A, Chandigarh):**\n  * **Why it’s worth it:** Very high patient satisfaction for conservative, gentle dentistry (avoiding overtreatment), transparent billing, and routine dental hygiene.\n* **Tricity Dental Clinic (Sector 44, Chandigarh):**\n  * **Why it’s worth it:** Trusted for standard RCTs, fillings, and prosthetics without inflated pricing.\n* **Clove Dental (Multiple Branches: Sec 35 Chd, Phase 5 Mohali, Sec 11 Pkl):**\n  * **Why it’s worth it:** Standard corporate setup, standardized sterilization protocols, and centralized pricing. Good for straightforward procedures (fillings, checkups, cleanings).\n\n#### D. Best for Low Budget / Complex Medical Cases\n* **Dr. Harvansh Singh Judge Institute of Dental Sciences & Hospital (PU, Sector 25, Chandigarh):**\n  * **Why it’s worth it:** A university teaching hospital with highly qualified senior professors/MDS doctors. Treatments are heavily subsidized (often 70–80% cheaper than private setups), making it the best value for extensive work if you have the time for multi-stage appointments.\n* **PGIMER – Oral Health Sciences Centre (Sector 12, Chandigarh):**\n  * **Why it’s worth it:** Best for complex maxillofacial trauma, cysts, tumors, or severe medically compromised patients, though waiting lines can be long.\n\n---\n\n### Practical Recommendation\n* **For a standard cleaning, filling, or single root canal:** A well-reviewed private neighborhood practice in your sector (like Sector 18, 28, or 44) will typically cost between ₹1,500 and ₹5,000 and is completely adequate.\n* **For implants or aesthetic veneers:** Seek out an MDS specialist directly (Periodontist/Prosthodontist/Orthodontist) rather than a general BDS practitioner. Ask for the implant brand name and the warranty certificate on any crown or bridge you receive.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Satya Dental Implants Clinic",
+          "The Smile Designers",
+          "Tricity Smiles Dentistry",
+          "Tricity Dental Clinic",
+          "Clove Dental"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "thesmiledesigners.co.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tricitybestdental.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "whatclinic.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "molarmagicdental.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "chandigarhdentalclinic40.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "quora.com",
+          "url": null,
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentavacation.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "chandigarhdentist.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "chandigarhdentist.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tricitysmiles.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.04019
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a dental clinic cost in Chandigarh Tricity and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you mean **what you’ll pay as a patient**, a check-up is roughly **₹200–₹1,000**, cleaning about **₹1,000–₹3,000**, a filling **₹1,000–₹5,000**, root canal **₹3,000–₹15,000 per tooth**, braces **₹25,000–₹75,000**, and a single implant commonly **₹25,000–₹75,000**—but the final quote depends on the diagnosis, materials and what’s included.[1][3][6]\n\n**Which is worth it?** There isn’t enough reliable, independent evidence to name one clinic as best for everyone. For routine care, choose a nearby clinic with a registered dentist, clear written pricing and good follow-up; for implants, orthodontics or complex work, prioritize the relevant specialist’s qualifications and get a second opinion. Directories list options such as **The Smile Designers** for cosmetic dentistry and **Satya Dental Implants Clinic** for implants, but treat those as starting points—not endorsements—and confirm current fees and credentials directly.[2][3]\n\nBefore agreeing to treatment, ask for an itemized estimate covering scans, medicines, temporary work, crowns/abutments and follow-up visits. For implants especially, compare the **complete treatment cost**, not just the advertised implant price.[1][3]",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "The Smile Designers",
+          "Satya Dental Implants Clinic"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Chandigarh/Dentists-in-Tricity-Dental-Clinic-Chandigarh-Sector-44C/nct-10156331",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thesmiledesigners.co.in",
+          "url": "https://thesmiledesigners.co.in/best-dental-clinics-chandigarh-list/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Chandigarh/Dentists/nct-10156331",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "reddit.com",
+          "url": "https://www.reddit.com/r/Chandigarh/comments/1wgq7ou/best_dental_treatment_in_tricity/",
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "medicaltourismco.com",
+          "url": "https://www.medicaltourismco.com/cost-of-dental-implants-in-chandigarh-india/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Chandigarh/Dental-Clinics/nct-10156036/page-5",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Chandigarh/Dentists/nct-10156331?wap=2",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "reddit.com",
+          "url": "https://www.reddit.com/r/Chandigarh/comments/1ph8u08/any_dentist_or_dental_clinic_recommendation_for/",
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "whatclinic.com",
+          "url": "https://www.whatclinic.com/dentists/india/chandigarh",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "medicaltourismco.com",
+          "url": "https://www.medicaltourismco.com/dental-crown-cost-in-chandigarh-india/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00256
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which dental clinic in Chandigarh Tricity should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "**My first clinic to consider is Gupta Dental Centre, #26, Sector 18A, Chandigarh.** It has a useful independent credential: NABH lists it as accredited, with a stated validity through **December 4, 2028**, and its scope includes general dentistry, root-canal care, oral surgery, children’s dentistry, gum treatment and prosthodontics. ([portal.nabh.co](https://portal.nabh.co/Documents/AccreditedList/Dental%20Facilities/D-2024-0428_3rd%20Edition.pdf?utm_source=openai#page=1))\n\nThat’s a stronger reason to shortlist it than online ratings alone—but it’s not a guarantee that it’s the right fit for every case. Before agreeing to major treatment, ask for a written diagnosis and itemized estimate, and consider a second opinion for implants, braces or multiple crowns.\n\nIf you tell me **what treatment you need** and whether Chandigarh, Mohali or Panchkula is most convenient, I can narrow the recommendation further.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "portal.nabh.co",
+          "url": "https://portal.nabh.co/Documents/AccreditedList/Dental%20Facilities/D-2024-0428_3rd%20Edition.pdf?utm_source=openai#page=1",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021569
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which dental clinic in Chandigarh Tricity should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Choosing a trustworthy dental clinic in the Chandigarh Tricity area (Chandigarh, Mohali, and Panchkula) largely depends on the kind of care you require—whether you need complex surgical work, cosmetic dentistry, implants, or budget-friendly routine care. \n\nSeveral well-established and trusted options across the Tricity stand out:\n\n---\n\n### 1. Premier Academic & Institutional Care (Best for Complex Cases & Zero Commercial Bias)\nIf you have a complicated surgical issue (e.g., impacted wisdom teeth, jaw cysts, trauma) or want unbiased, evidence-based treatment without commercial upselling:\n* **Oral Health Sciences Centre, PGIMER (Sector 12, Chandigarh):** One of the premier dental institutes in India. For complex oral and maxillofacial surgeries or interdisciplinary cases, PGI is the gold standard, though wait times can be significant.\n* **Dr. Harvansh Singh Judge Institute of Dental Sciences & Hospital (PU, Sector 25, Chandigarh):** A full-fledged university dental hospital. Every specialty (orthodontics, prosthodontics, endodontics) is under one roof, providing ethical care at nominal prices.\n\n---\n\n### 2. Top-Rated Private Clinics in Chandigarh\n* **Dr. Kochar’s House of Smiles (Sector 21):** One of the region's first **NABH-accredited** private dental clinics. Accreditation guarantees strict sterilization protocols, biomedical waste management, and quality control. Highly regarded for family dentistry, implants, and root canals.\n* **Advanced Dental Care Center (Sector 18):** Led by experienced prosthodontists and implant specialists, this clinic is widely trusted for full-mouth rehabilitation, dental implants, and cosmetic makeovers.\n* **The Dental Arcade (Sector 18):** Run by senior practitioners with over 25–30 years of experience, making it a reliable choice for long-term patient care and honest consultations.\n* **Dental Lifeline (Sector 44):** Very well-reviewed for restorative care, painless root canal therapy, and patient comfort.\n\n---\n\n### 3. Trusted Clinics in Mohali\n* **Max Super Speciality Hospital – Dental Department (Phase 6):** Best suited for patients who have systemic health conditions (such as diabetes, cardiac issues, or bleeding disorders) or who need general anesthesia/sedation for dental procedures.\n* **Satya Dental Clinic / Implant Centre (Sector 70/Mohali):** Known for specialized implant dentistry, advanced 3D diagnostics, and restorative treatment.\n\n---\n\n### 4. Trusted Clinics in Panchkula\n* **Gupta Dental Hospital (Sector 11):** A longstanding, multi-chair private setup serving Panchkula and Chandigarh for over two decades. Suitable for routine dentistry, braces, and implants.\n* **Paras Health (Sector 22, Panchkula):** Useful if you prefer a corporate hospital setting with access to emergency oral-maxillofacial care.\n\n---\n\n### How to Evaluate Which One Is Right for You:\nBefore deciding, check these key indicators:\n1. **Specialist (MDS) vs. Generalist (BDS):** While a BDS dentist can handle cleanings and basic cavities, complex work should be handled by an MDS specialist (e.g., an **Endodontist** for root canals, an **Oral & Maxillofacial Surgeon** or **Periodontist** for implants, and an **Orthodontist** for braces/aligners).\n2. **In-house Imaging:** Clinics that have modern digital RVG (digital X-rays) or CBCT (3D jaw scans) reduce guesswork and treatment time.\n3. **Written Treatment Plan & Transparency:** A clinic should provide an itemized written estimate and explain alternative treatment options before beginning any procedure.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Dr. Kochar’s House of Smiles",
+          "The Dental Arcade",
+          "Dental Lifeline",
+          "Max Super Speciality Hospital – Dental Department",
+          "Satya Dental Clinic / Implant Centre",
+          "Gupta Dental Hospital",
+          "Paras Health"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "drkochars.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thesmiledesigners.co.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentallifeline.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "maxhealthcare.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "satyadentalclinic.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentalchandigarh.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "parashospitals.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.035342
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which dental clinic in Chandigarh Tricity should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you want one **general-purpose starting point**, consider **Dr. Kochar’s House of Smiles** in Sector 21B, Chandigarh: it’s listed as NABH-accredited by the clinic, and it has a substantial volume of patient ratings on a local directory.[1][4][9] Those are useful signals, not a guarantee of treatment quality.\n\nOther options to compare include **Gupta Dental Hospital**, with Chandigarh and Panchkula branches and a long operating history, and **Dr. Sanjay Kalra’s clinic** in Panchkula, which focuses on multispecialty care.[2][5]\n\nBefore committing—especially for implants, root canals, or cosmetic work—check that the treating dentist has relevant specialist training, ask for a written treatment plan and itemized estimate, and consider a second opinion for major procedures. If you share your area and the treatment you need, I can narrow down the choice.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Dr. Kochar’s House of Smiles",
+          "Gupta Dental Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "drkochars.com",
+          "url": "https://drkochars.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentalchandigarh.com",
+          "url": "https://dentalchandigarh.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "orangedentalclinics.com",
+          "url": "https://orangedentalclinics.com/successful-dental-stories-in-their-words/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "threebestrated.in",
+          "url": "https://threebestrated.in/dental-clinics-in-chandigarh-ch",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "sanjaykalradentalclinic.com",
+          "url": "https://sanjaykalradentalclinic.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "theiqdental.com",
+          "url": "https://theiqdental.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tricitysmiles.in",
+          "url": "https://www.tricitysmiles.in/reviews/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thesmiledesigners.co.in",
+          "url": "https://thesmiledesigners.co.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Chandigarh/Dental-Hospitals-with-Dental-Consultation/nct-11273042-att-den338",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thesmiledesigners.co.in",
+          "url": "https://thesmiledesigners.co.in/trusted-best-dental-doctors-chandigarh/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00181
+    }
+  ]
+}
