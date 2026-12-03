@@ -3,7 +3,7 @@
 // risks and decisions come from build-plan.ts; agents, spend and today's sends come from the live view's data.
 // Since 30 Nov 2026 it is the universal build page: TrueVisible and TrueLead (products.ts) sit beside the outreach plan.
 import { BUILD_PLAN, type BuildPlan, type PlanTask } from "./build-plan.js";
-import { agentName, istDate, type LiveView } from "./live-view.js";
+import { agentName, istDate, timeOnly, type LiveView } from "./live-view.js";
 import { esc, renderShell } from "./shell.js";
 import { OTHER_AREAS, areaProgress, type Milestone, type ProductArea } from "./products.js";
 
@@ -127,6 +127,26 @@ function areaDetail(a: ProductArea, today: string): string {
 <section class="panel"><h2>What is left <span class="count">${open.length}</span></h2><ul class="tasks">${open.map((m) => milestoneRow(m, today)).join("")}</ul><details><summary>${done.length} done</summary><ul class="tasks">${done.map((m) => milestoneRow(m, today)).join("")}</ul></details></section></div>`;
 }
 
+/**
+ * One honest label per team member (3 Dec 2026). Parts the activity list tracks show done or problem; the Chief of
+ * Staff shows when its last card went out today; Booking waits for someone to book, which is not a schedule.
+ */
+export function rosterPill(a: { key: string; live: boolean }, act: { state: string } | undefined, v: LiveView | null): string {
+  if (!a.live) return `<span class="pill">Not live yet</span>`;
+  const feed = v?.feed || [];
+  if (a.key === "chief-of-staff") {
+    const last = feed.find((e) => e.agent === "chief-of-staff");
+    return last ? `<span class="pill good">Ran ${esc(timeOnly(last.at))}</span>` : `<span class="pill">No run recorded today</span>`;
+  }
+  if (a.key === "booking") {
+    const n = feed.filter((e) => e.agent === "booking" && e.kind === "booked").length;
+    return n ? `<span class="pill good">${n} booked today</span>` : `<span class="pill">Waits for bookings</span>`;
+  }
+  if (act?.state === "done") return `<span class="pill good">Ran today</span>`;
+  if (act?.state === "problem") return `<span class="pill bad">Problem</span>`;
+  return `<span class="pill">Scheduled</span>`;
+}
+
 /** The part of the page that refreshes. Plan only: today's activity and money are on the Overview. */
 export function renderBuildMain(v: LiveView | null, now: Date, plan: BuildPlan = BUILD_PLAN): string {
   const s = summarize(plan, now);
@@ -150,8 +170,7 @@ export function renderBuildMain(v: LiveView | null, now: Date, plan: BuildPlan =
 
   const roster = `<section class="panel"><h2>The team</h2><p class="lead">What each part does and when. Today's runs are on the Overview.</p><ul class="list roster">${plan.agents
     .map((a) => {
-      const act = ACT[a.key] ? ran.get(ACT[a.key]) : undefined;
-      const pill = !a.live ? `<span class="pill">Not live yet</span>` : act?.state === "done" ? `<span class="pill good">Ran today</span>` : act?.state === "problem" ? `<span class="pill bad">Problem</span>` : `<span class="pill">Scheduled</span>`;
+      const pill = rosterPill(a, ACT[a.key] ? ran.get(ACT[a.key]) : undefined, v);
       return `<li><div><b>${esc(a.name || agentName(a.key))}</b><span class="sub">${esc(a.job)}. ${esc(a.when)}.</span></div>${pill}</li>`;
     })
     .join("")}</ul></section>`;

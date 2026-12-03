@@ -6,6 +6,7 @@ import type { RawPlaceCandidate } from "./places.js";
 import { checkMetaAdLibrary } from "./meta-ads.js";
 import { scrapeClinicWebsite } from "./website-scraper.js";
 import { isSubBranchUrl } from "../rubric.js";
+import { noteHunterStatus } from "../hunter-limit.js";
 
 const HUNTER_API_KEY = process.env.HUNTER_API_KEY || "";
 
@@ -309,6 +310,7 @@ async function findVerifiedDecisionMaker(
       const res = await fetch(
         `https://api.hunter.io/v2/domain-search?domain=${domain}&api_key=${HUNTER_API_KEY}&limit=10`
       );
+      noteHunterStatus(res.status);
       const data = (await res.json()) as any;
       console.log(
         `[Hunter API Real Response] HTTP ${res.status}: emails=${data.data?.emails?.length || 0}`
@@ -380,6 +382,7 @@ async function findVerifiedDecisionMaker(
 
       try {
         const vRes = await fetch(verifyUrl);
+        noteHunterStatus(vRes.status);
         const vData = (await vRes.json()) as any;
         const result = vData.data?.result; // "deliverable" | "risky" | "undeliverable"
         const score = vData.data?.score || 0;
@@ -511,6 +514,7 @@ async function resolvePublishedEmail(
   if (!HUNTER_API_KEY) return { email: picked.email, kind: picked.kind, check: "deliverability not checked" };
   try {
     const res = await fetch(`https://api.hunter.io/v2/email-verifier?email=${encodeURIComponent(picked.email)}&api_key=${HUNTER_API_KEY}`);
+    noteHunterStatus(res.status);
     const data = (await res.json()) as any;
     const result = data?.data?.result;
     console.log(`[Hunter Verifier Response] published email: HTTP ${res.status}: result=${result}`);

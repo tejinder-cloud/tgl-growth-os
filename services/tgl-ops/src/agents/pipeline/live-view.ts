@@ -9,6 +9,7 @@ import { cleanBusinessName } from "../outreach-sequencer/names.js";
 import { categoryLabel } from "../outreach-sequencer/sequence.js";
 import type { Deal } from "./stages.js";
 import { planFirstTouch, type WaCandidate } from "../outreach-sequencer/whatsapp-first-touch.js";
+import { isHunterLimitSummary } from "../prospect-researcher/hunter-limit.js";
 export { esc } from "./shell.js";
 
 export interface LiveProspect {
@@ -250,11 +251,14 @@ export function buildLiveView(input: LiveInput): LiveView {
   const activity: Activity[] = [];
   const createdToday = all.filter((p) => p.created_at && istDate(p.created_at) === today);
   const cities = [...new Set(foundToday.map((p) => p.city).filter(Boolean))] as string[];
+  // Hunter's monthly allowance used up (3 Dec 2026): say so, so a quiet day has its reason beside it.
+  const hunterOut = (input.events || []).some((e) => e.agent === "prospect-researcher" && isHunterLimitSummary(e.summary));
+  const hunterNote = hunterOut ? " Hunter's monthly allowance is used up, so only owner-run businesses with a phone can be saved, not ones with a work email." : "";
   activity.push(
     createdToday.length
-      ? { name: "Prospect researcher", at: latest(createdToday.map((p) => p.created_at as string)), what: `Found ${plural(foundToday.length, "business", "businesses")} that fit${cities.length ? ` (${cities.join(", ")})` : ""}.`, state: "done" }
+      ? { name: "Prospect researcher", at: latest(createdToday.map((p) => p.created_at as string)), what: `Found ${plural(foundToday.length, "business", "businesses")} that fit${cities.length ? ` (${cities.join(", ")})` : ""}.${hunterNote}`, state: "done" }
       : minutes > 11 * 60
-        ? { name: "Prospect researcher", at: null, what: "No new businesses saved today (it runs at 09:30).", state: "problem" }
+        ? { name: "Prospect researcher", at: null, what: `No new businesses saved today (it runs at 09:30).${hunterNote}`, state: "problem" }
         : { name: "Prospect researcher", at: null, what: "Runs at 09:30.", state: "waiting" }
   );
   const sendTimes = sentRows.filter((r) => r.today).map((r) => r.sentAt);
