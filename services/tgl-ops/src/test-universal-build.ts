@@ -12,7 +12,7 @@ function main() {
 
   // 2. The page: one card per area at the top, a section for each below, anchors that match.
   const html = renderBuildMain(null, new Date("2026-11-30T11:00:00Z"));
-  for (const name of ["Outreach machine", "TrueVisible", "TrueLead"]) assert.ok(html.includes(`<b>${name}</b>`), `${name} card`);
+  for (const name of ["Outreach machine", "TrueVisible", "TrueLead (Falkan Media)"]) assert.ok(html.includes(`<b>${name}</b>`), `${name} card`);
   for (const id of ["outreach", "truevisible", "truelead"]) {
     assert.ok(html.includes(`href="#${id}"`), `link to ${id}`);
     assert.ok(html.includes(`id="${id}"`), `section ${id}`);
@@ -21,7 +21,7 @@ function main() {
 
   // 3. A parked area with only decisions made shows nothing built, not a percentage.
   assert.equal(TRUELEAD.status, "Parked");
-  assert.ok(html.includes("<b>Nothing built yet.</b> 2 decisions made."));
+  assert.ok(html.includes("<b>Nothing built yet.</b> 3 decisions made."));
   assert.ok(!/TrueLead[\s\S]{0,400}milestones done/.test(html.split('id="outreach"')[0]), "no milestone count on the TrueLead card");
 
   // 4. The page title.
