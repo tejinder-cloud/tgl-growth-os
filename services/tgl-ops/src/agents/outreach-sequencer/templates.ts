@@ -288,7 +288,27 @@ export function buildTemplateVars(ctx: TemplateContext): Record<string, string> 
   }
   if (ctx.bookingLink) vars.booking_link = ctx.bookingLink;
   if (ctx.email) vars.work_email = ctx.email;
+  // Scraped names carry marks no person types in an email (3 Dec 2026: a dental clinic whose listing name had the
+  // registered-trademark sign was held by the no-emoji guard, because the trademark signs count as pictographs).
+  // Clean every value; the templates themselves stay checked.
+  for (const k of Object.keys(vars)) vars[k] = plainText(vars[k]);
   return vars;
+}
+
+/**
+ * Text as a person would type it: no registered, trademark or copyright signs, no emoji, and styled letters
+ * (mathematical bold, fullwidth) turned into plain ones. The signs go before NFKC, which would otherwise turn the
+ * trademark sign into the letters "TM".
+ */
+export function plainText(value: string): string {
+  if (typeof value !== "string" || !value) return value;
+  return value
+    .replace(/[\u00A9\u00AE\u2122]/g, "")
+    .normalize("NFKC")
+    .replace(/\p{Extended_Pictographic}|[\uFE0E\uFE0F\u200D\u20E3]/gu, "")
+    .replace(/\s{2,}/g, " ")
+    .replace(/\s+([,.;:!?)])/g, "$1")
+    .trim();
 }
 
 /** {{#if name}}...{{/if}} keeps its text only when the variable has stored data. Not nested. */
