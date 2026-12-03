@@ -181,7 +181,7 @@ export interface PlainCardOptions {
   currentDay?: number;
   planEntries?: PlanEntry[];
   /** Test hooks: bypass IO for any field. */
-  overrides?: Partial<Pick<PlainCardInput, "activityLogs" | "mergedPrTitles" | "cardsApproved" | "scheduledRoutines" | "spendRupees" | "revenue" | "activeIssues" | "revenueProgress" | "outreach">>;
+  overrides?: Partial<Pick<PlainCardInput, "activityLogs" | "mergedPrTitles" | "cardsApproved" | "scheduledRoutines" | "spendRupees" | "revenue" | "activeIssues" | "revenueProgress" | "outreach">> & { emptyProviders?: { provider: string; fix: string }[] };
 }
 
 /** Rows as far as the outreach count needs them: the outreach state inside signals. */
@@ -330,7 +330,9 @@ export async function buildPlainCardInput(options: PlainCardOptions): Promise<Pl
   const activeIssues =
     ov.activeIssues || (material.inProgressIssues || []).map((i) => ({ number: i.number, title: i.title }));
 
+  const emptyProviders = ov.emptyProviders !== undefined ? ov.emptyProviders : isTest ? [] : await readEmptyProviders();
   const needs = buildNeedsItems({
+    emptyProviders,
     openApprovals: material.openApprovals || [],
     blockedIssues: material.blockedIssues || [],
     openProposals: (material.openProposals || []).map((p: any) => ({ number: p.number, title: p.title, agent: p.agent, url: p.url })),
@@ -363,4 +365,29 @@ export async function buildPlainCardInput(options: PlainCardOptions): Promise<Pl
 /** Gathers and renders the plain-English card as text. */
 export async function buildPlainCardText(options: PlainCardOptions): Promise<string> {
   return renderPlainCard(await buildPlainCardInput(options));
+}
+
+
+/**
+ * Paid accounts found empty in the last 24 hours, from the outreach record (3 Dec 2026). Each held message whose
+ * reason is an empty account names the provider; one item per provider. Empty when nothing could be read.
+ */
+export async function readEmptyProviders(now: Date = new Date()): Promise<{ provider: string; fix: string }[]> {
+  try {
+    const { getSupabase } = await import("../prospect-researcher/db.js");
+    const sb = getSupabase();
+    if (!sb) return [];
+    const since = new Date(now.getTime() - 24 * 3600_000).toISOString();
+    const { data, error } = await sb.from("ops_events").select("summary").eq("kind", "held").gte("at", since).limit(500);
+    if (error) return [];
+    const { creditOut } = await import("../../lib/provider-credit.js");
+    const seen = new Map<string, { provider: string; fix: string }>();
+    for (const r of (data || []) as { summary: string }[]) {
+      const c = creditOut(r.summary);
+      if (c && !seen.has(c.provider)) seen.set(c.provider, c);
+    }
+    return [...seen.values()];
+  } catch {
+    return [];
+  }
 }

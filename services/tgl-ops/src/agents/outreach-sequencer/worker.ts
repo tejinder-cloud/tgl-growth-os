@@ -10,6 +10,7 @@
 //   4. The one-pager touch is never sent bare: a result without a one-pager attachment is treated as held.
 //   5. Three failed one-pager attempts post to #alerts and the sequence stays paused.
 
+import { creditOut, type CreditOut } from "../../lib/provider-credit.js";
 import { plainError } from "../../lib/plain-error.js";
 import { recordEvent } from "../../lib/events.js";
 import { cleanBusinessName } from "./names.js";
@@ -157,7 +158,11 @@ export async function runTick(ports: TickPorts): Promise<TickSummary> {
   const batch = splitBatch(due, remaining, firstEmailSlots(ports.env), ports.countFirstToday ? await ports.countFirstToday(now) : 0);
   const outcomes: TickOutcome[] = [];
 
+  // Once a provider account is found empty, the rest of this run's first emails wait: each would start a paid
+  // audit on the other AI engines and then fail on the empty one (3 Dec 2026).
+  let emptyAccount: CreditOut | null = null;
   for (const item of batch) {
+    if (emptyAccount && item.touch === 1) continue;
     let result: ExecuteResult;
     try {
       result = await ports.execute(item, mode);
@@ -173,6 +178,15 @@ export async function runTick(ports: TickPorts): Promise<TickSummary> {
       );
     }
 
+    const empty = result.status === "held" ? creditOut(result.reason || "") : null;
+    if (empty) {
+      emptyAccount = empty;
+      const key = `${empty.provider}|${istDay(now)}`;
+      if (!creditAlerted.has(key)) {
+        creditAlerted.add(key);
+        await ports.alert(`*${empty.provider} has run out of credits.* First emails are waiting: ${empty.fix}. They go out at the next hourly run after that, nothing to resume.`).catch(() => {});
+      }
+    }
     if (result.status === "held" && (result.attempts ?? 0) >= MAX_HOLD_ATTEMPTS && result.attempts === MAX_HOLD_ATTEMPTS) {
       await ports.alert(holdAlert(item, MAX_HOLD_ATTEMPTS, result.reason));
     }
@@ -273,4 +287,11 @@ export function splitBatch<T extends { touch: number }>(sorted: T[], remaining: 
 /** How many businesses to add to the sequence now: only enough to keep the first-email queue at its daily slots. */
 export function enrolRoom(slots: number, waitingFirst: number, cap: number): number {
   return Math.max(0, Math.min(cap, slots - waitingFirst));
+}
+
+
+/** One alert per empty provider per IST day, per running process. */
+const creditAlerted = new Set<string>();
+function istDay(d: Date): string {
+  return new Date(d.getTime() + IST_OFFSET_MINUTES * 60_000).toISOString().slice(0, 10);
 }

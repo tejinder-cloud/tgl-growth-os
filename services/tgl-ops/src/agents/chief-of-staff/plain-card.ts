@@ -304,6 +304,8 @@ export interface NeedsSource {
   agentCostStatuses?: { agent: string; percentage: number; isOverCap?: boolean; isOver80Percent?: boolean }[];
   /** Plan entries carried forward (not done on their day). */
   carriedForwardPlanEntries?: { day: number; title: string; agent?: string }[];
+  /** Paid provider accounts found empty in the last 24 hours (3 Dec 2026), most urgent first. */
+  emptyProviders?: { provider: string; fix: string }[];
   /** Review cards that have waited more than two hours. */
   olderReviewCards?: { title: string; agent?: string; ageHours?: number; permalink?: string }[];
   /** Plan entries, the current plan day and the day due today, used for the "go" item. */
@@ -334,6 +336,10 @@ export function freshApprovals<T extends { title: string; ageHours?: number }>(l
 
 export function buildNeedsItems(src: NeedsSource): NeedItem[] {
   const items: NeedItem[] = [];
+  // An empty paid account stops outreach outright, so it leads the list.
+  for (const e of src.emptyProviders || []) {
+    items.push({ action: `${e.provider} has run out of credits: ${e.fix}`, outcome: "held first emails go out at the next hourly run, with nothing to resume" });
+  }
   const approvals = freshApprovals(src.openApprovals || []);
   const approvalTitles = new Set(approvals.map((a) => a.title.trim().toLowerCase()));
 
