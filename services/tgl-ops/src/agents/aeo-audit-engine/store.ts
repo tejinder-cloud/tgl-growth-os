@@ -67,12 +67,17 @@ export function supabaseStore(sb: SupabaseClient): TrackerStore {
       const D = must(domains, "domains") as any[], C = must(comps, "competitors") as any[], P = must(prompts, "prompts") as any[], PI = must(pis, "products_icps") as any[];
 
       const now = Date.now();
+      // A new trial has no end date until TGL verifies the setup (the 7 days start then). For the first audit that
+      // trial still counts, or the "numbers within minutes" promise never runs: found in the 3 Dec stranger sign-up
+      // test, where the queue logged "0 brands" every minute. Daily runs still need a started, unexpired trial.
+      const firstAudit = Boolean(opts?.includeUnverified);
       const entitled = (tenantId: string) => {
         const t = T.find((x) => x.id === tenantId);
         const payers = [tenantId, t?.parent_tenant_id].filter(Boolean);
         return S.some((s) => payers.includes(s.tenant_id) && (
           s.plan === "internal" ||
           (s.plan === "trial" && s.status === "trialing" && s.trial_ends_at && Date.parse(s.trial_ends_at) > now) ||
+          (firstAudit && s.plan === "trial" && s.status === "trialing" && !s.trial_ends_at) ||
           (s.plan !== "trial" && ACTIVE_PAID.includes(s.status))
         ));
       };
