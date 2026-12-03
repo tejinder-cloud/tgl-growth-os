@@ -63,6 +63,26 @@ bookRouter.get("/slots", async (req: Request, res: Response) => {
   }
 });
 
+// Who a personal booking link belongs to (3 Dec 2026): name, email and business for the form to start filled in.
+// Only for a correctly signed link; anything else gets an empty answer, never an error that confirms an id.
+bookRouter.get("/who", async (req: Request, res: Response) => {
+  res.set("Cache-Control", "no-store");
+  if (limited(req, "who", 60)) return void res.status(429).json({});
+  const { linkSecret, verifyProspect } = await import("../agents/booking/link.js");
+  const id = verifyProspect(req.query.p, linkSecret());
+  if (!id) return void res.status(200).json({});
+  try {
+    const { createSupabaseStore } = await import("../agents/outreach-sequencer/store.js");
+    const p = (await createSupabaseStore().loadSequenced()).find((r) => r.id === id);
+    if (!p) return void res.status(200).json({});
+    const dm = (p.decision_maker || {}) as { name?: string; email?: string };
+    res.status(200).json({ name: dm.name || "", email: dm.email || "", company: p.company || "" });
+  } catch (err) {
+    console.error("[Book] who failed:", (err as Error).message);
+    res.status(200).json({});
+  }
+});
+
 bookRouter.post("/", async (req: Request, res: Response) => {
   if (limited(req, "book", 6)) {
     res.status(429).json({ ok: false, error: "too_many_requests", message: "Too many attempts. Please wait a few minutes." });

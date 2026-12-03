@@ -162,7 +162,7 @@ const SCRIPT = `
     form.appendChild(go);
     form.appendChild(el('p',{'class':'fine',text:'Google Calendar sends the invite with the Meet link.'}));
     form.onsubmit=function(ev){ev.preventDefault();if(!picked)return;
-      var body={start:picked,name:draft.name,email:draft.email,company:draft.company,note:draft.note,website:form.website.value};
+      var body={start:picked,name:draft.name,email:draft.email,company:draft.company,note:draft.note,website:form.website.value,p:who};
       go.disabled=true;go.textContent='Booking…';
       fetch('/book',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json();}).then(function(j){
         if(j.ok){done(j,body);return;}
@@ -181,6 +181,11 @@ const SCRIPT = `
     app.appendChild(el('p',{'class':'after',text:'The invite is from Google Calendar. To move or cancel the call, use the invite. If it has not arrived in a few minutes, check spam.'}));
     document.getElementById('title').focus();
   }
+  // A personal link (?p=...) fills in the form for the prospect it was sent to (3 Dec 2026).
+  var who=(new URLSearchParams(location.search)).get('p')||'';
+  if(who){fetch('/book/who?p='+encodeURIComponent(who)).then(function(r){return r.json();}).then(function(w){
+    ['name','email','company'].forEach(function(k){if(w&&w[k]&&!draft[k])draft[k]=w[k];});if(typeof render==='function'&&days.length)render();
+  }).catch(function(){});}
   fetch('/book/slots').then(function(r){return r.json();}).then(function(j){
     if(!j.open){app.innerHTML='';app.appendChild(el('p',{'class':'none',text:'Booking is not open right now. Write to sales@thegrowthlab.co.in and we will find a time.'}));return;}
     days=j.days;dayIdx=firstOpen();render();

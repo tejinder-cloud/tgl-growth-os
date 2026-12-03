@@ -5,6 +5,7 @@ import { freeSlots, isOfferedSlot, SLOT_MINUTES, type Busy, type DaySlots } from
 import { SlotTakenError, type BookingStore } from "./store.js";
 import type { CalendarRead, CreatedEvent, NewEvent } from "./google.js";
 import { recordEvent } from "../../lib/events.js";
+import { verifyProspect } from "./link.js";
 
 export interface CalendarPort {
   read(timeMin: string, timeMax: string): Promise<CalendarRead>;
@@ -14,6 +15,8 @@ export interface CalendarPort {
 export interface OutreachLink {
   /** A prospect in an outreach sequence with this email, if any. */
   find(email: string): Promise<{ id: string; company: string; auditLine?: string } | null>;
+  /** The prospect a signed booking link names (3 Dec 2026). */
+  findById?(id: string): Promise<{ id: string; company: string; auditLine?: string } | null>;
   /** Stops further outreach emails: the call is booked. */
   stop(id: string, at: Date): Promise<void>;
 }
@@ -27,6 +30,8 @@ export interface BookingDeps {
   outreach?: OutreachLink;
   notify: (text: string) => Promise<void>;
   hostName: string;
+  /** Secret for personal booking links; without it, links are not read. */
+  linkSecret?: string;
   /** Pipeline signals; never change the booking's answer. */
   onBooked?: (b: { bookingId: string; start: string; name: string; email: string; company: string; prospectId?: string | null }) => Promise<void>;
   onCancelled?: (bookingId: string) => Promise<void>;
@@ -40,6 +45,8 @@ export interface BookingInput {
   note?: string;
   /** Honeypot: real visitors never fill it. */
   website?: string;
+  /** Signed prospect token from a personal booking link (booking/link.ts). */
+  p?: string;
 }
 
 export type BookingOutcome =
@@ -53,7 +60,7 @@ function clean(s: unknown, max: number): string {
   return String(s ?? "").replace(/[\u0000-\u001f\u007f]/g, " ").replace(/\s+/g, " ").trim().slice(0, max);
 }
 
-export function validate(input: BookingInput): { ok: true; v: Required<Omit<BookingInput, "website">> } | { ok: false; message: string } {
+export function validate(input: BookingInput): { ok: true; v: Required<Omit<BookingInput, "website" | "p">> } | { ok: false; message: string } {
   const name = clean(input.name, 80);
   const email = clean(input.email, 160).toLowerCase();
   const company = clean(input.company, 120);
@@ -102,7 +109,10 @@ export function createBookingService(deps: BookingDeps) {
     }
 
     const end = new Date(new Date(v.start).getTime() + SLOT_MINUTES * 60000).toISOString();
-    const prospect = deps.outreach ? await deps.outreach.find(v.email).catch(() => null) : null;
+    // A personal link names the prospect whatever was typed in the form; otherwise match by email, as before.
+    const linkedId = input.p && deps.linkSecret ? verifyProspect(input.p, deps.linkSecret) : null;
+    const byLink = linkedId && deps.outreach?.findById ? await deps.outreach.findById(linkedId).catch(() => null) : null;
+    const prospect = byLink || (deps.outreach ? await deps.outreach.find(v.email).catch(() => null) : null);
 
     let id: string;
     try {
@@ -144,7 +154,8 @@ export function createBookingService(deps: BookingDeps) {
       await deps.notify(`Booking row not updated for ${v.company} (${istLabel(v.start)}): ${(err as Error).message}. The calendar event exists.`).catch(() => {});
     });
 
-    await recordEvent({ agent: "booking", kind: "booked", prospectId: prospect?.id || null, summary: `Call booked with ${v.company} for ${istLabel(v.start)}.` });
+    const who = prospect && prospect.company.trim().toLowerCase() !== v.company.trim().toLowerCase() ? `${v.company} (${prospect.company})` : v.company;
+    await recordEvent({ agent: "booking", kind: "booked", prospectId: prospect?.id || null, summary: `Call booked with ${who} for ${istLabel(v.start)}.` });
     // After-effects never change the answer: the event exists and the guest has Google's invite.
     if (prospect && deps.outreach) await deps.outreach.stop(prospect.id, now).catch(() => {});
     if (deps.onBooked) await deps.onBooked({ bookingId: id, start: v.start, name: v.name, email: v.email, company: v.company, prospectId: prospect?.id || null }).catch(() => {});

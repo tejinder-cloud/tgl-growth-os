@@ -4,6 +4,7 @@
 // slots from the booking calendar (on different days) and the booking link. Nothing goes to the prospect until
 // the Architect presses Send as written or Edit and send. A draft is sent once, as a reply in the same email
 // thread, and never to someone who opted out. The draft states no numbers or claims: only times and the link.
+import { prospectBookingLink } from "../booking/link.js";
 import type { DaySlots } from "../booking/slots.js";
 import type { OutreachEmail } from "./email.js";
 import type { OutreachState, ReplyIntent } from "./types.js";
@@ -155,6 +156,8 @@ export interface SuggestPorts {
   post: (text: string, blocks: any[]) => Promise<{ channel?: string; ts?: string }>;
   senderName: string;
   bookingLink?: string;
+  /** The booking link for one prospect (3 Dec 2026); bookingLink is used when absent. */
+  bookingLinkFor?: (prospectId: string) => string | undefined;
 }
 
 /** Drafts and posts a suggested reply. Returns the draft, or null when this reply gets none. */
@@ -164,7 +167,7 @@ export async function suggestReply(input: SuggestInput, ports: SuggestPorts): Pr
   // They have not had the report yet (it goes with touch 3) and it is stored: the reply carries it.
   const reportSent = (input.state.touches || []).some((t) => t.n === 3 && !t.dry_run && t.sent_at);
   const withReport = !reportSent && Boolean(input.state.onepager_path) && (input.intent === "positive_interest" || input.intent === "meeting_request");
-  const draft = draftReply({ intent: input.intent, withReport, name: input.prospect.decision_maker?.name, company: input.prospect.company, slots, bookingLink: ports.bookingLink, senderName: ports.senderName });
+  const draft = draftReply({ intent: input.intent, withReport, name: input.prospect.decision_maker?.name, company: input.prospect.company, slots, bookingLink: (ports.bookingLinkFor && input.prospect.id ? ports.bookingLinkFor(input.prospect.id) : undefined) || ports.bookingLink, senderName: ports.senderName });
   if (!draft) return null;
   const reply: SuggestedReply = {
     text: draft.text,
@@ -337,6 +340,7 @@ export async function liveSuggestPorts(env: NodeJS.ProcessEnv = process.env): Pr
     now: () => new Date(),
     senderName: (env.OUTREACH_SENDER_NAME || "Tejinder Singh").trim(),
     bookingLink: bookingLinkFor(env, cfg.publicUrl),
+    bookingLinkFor: (id: string) => prospectBookingLink(bookingLinkFor(env, cfg.publicUrl), id, env),
     async slots() {
       const { bookingService } = await import("../booking/live.js");
       const s = await bookingService().slots();
