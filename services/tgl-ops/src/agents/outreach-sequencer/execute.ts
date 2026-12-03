@@ -15,6 +15,7 @@
 //   5. Three consecutive failures on a touch pause the sequence (worker.ts posts the single #alerts line).
 //   6. With ports.auditEveryTouch (the file templates quote the prospect's own audit from touch 1), every touch
 //      builds the audit first; without it only touches 3 and 4 do, as before.
+import { creditOut } from "../../lib/provider-credit.js";
 import { checkMessage } from "./guard.js";
 import { ONE_PAGER_TOUCH, SEQUENCE, TOTAL_TOUCHES, dueAtForTouch, renderTouch, resolveChannel, type MessageContext } from "./sequence.js";
 import type { AuditSummary, OutreachState, RenderedMessage, TouchChannel, TouchRecord } from "./types.js";
@@ -87,8 +88,13 @@ function errMessage(err: unknown): string {
   return (e && e.message) || String(err);
 }
 
-/** Records the failure on the state. Pauses the sequence once the hold limit is reached. */
+/**
+ * Records the failure on the state. Pauses the sequence once the hold limit is reached. An empty provider account
+ * is not this business's fault (3 Dec 2026): it is held without counting, so it goes out once the account is topped
+ * up instead of being paused and needing a manual resume.
+ */
 function withFailure(state: OutreachState, kind: "audit_attempts" | "send_failures", reason: string): { state: OutreachState; attempts: number } {
+  if (creditOut(reason)) return { state, attempts: state[kind] || 0 };
   const attempts = (state[kind] || 0) + 1;
   const next: OutreachState = { ...state, [kind]: attempts };
   if (attempts >= MAX_HOLD_ATTEMPTS) {
