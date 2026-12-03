@@ -1,5 +1,6 @@
 // services/tgl-ops/src/agents/booking/live.ts
 // Real wiring for the booking service: Supabase store, Google Calendar, outreach link, #revenue.
+import { linkSecret } from "./link.js";
 import { postLine } from "../../lib/post.js";
 import { createSupabaseStore, getOutreachState } from "../outreach-sequencer/store.js";
 import { accessToken, createEvent, readCalendar, loadGoogleBookingConfig, configIssues } from "./google.js";
@@ -39,6 +40,13 @@ function outreachLink(): OutreachLink {
       const auditLine = a ? `Their AI check: named in ${a.mentions} of ${a.total_queries} answers.` : undefined;
       return { id: p.id, company: p.company, auditLine };
     },
+    async findById(id) {
+      const p = (await prospects.loadSequenced()).find((r) => r.id === id);
+      if (!p) return null;
+      const a = getOutreachState(p)?.audit;
+      const auditLine = a ? `Their AI check: named in ${a.mentions} of ${a.total_queries} answers.` : undefined;
+      return { id: p.id, company: p.company, auditLine };
+    },
     async stop(id, at) {
       const p = (await prospects.loadSequenced()).find((r) => r.id === id);
       const s = p ? getOutreachState(p) : undefined;
@@ -69,6 +77,7 @@ export function bookingService(): ReturnType<typeof createBookingService> {
         await postLine({ channel: revenueChannel(), text });
       },
       hostName: (process.env.OUTREACH_SENDER_NAME || "Tejinder Singh").trim(),
+      linkSecret: linkSecret(),
       onBooked: async (b) => {
         const { safely } = await import("../pipeline/live.js");
         await safely("call booked", (pl) => pl.callBooked({ company: b.company, name: b.name, email: b.email }, b.bookingId, b.start, b.prospectId));
