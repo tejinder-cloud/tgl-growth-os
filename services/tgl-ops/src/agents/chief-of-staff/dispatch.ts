@@ -2,6 +2,7 @@ import { config, isTestMode } from "../../config.js";
 import { loadAgents } from "../../lib/agents.js";
 import { createIssue, octokit } from "../../lib/github-client.js";
 import { postCard } from "../../lib/post.js";
+import { recordEvent } from "../../lib/events.js";
 import { getTodayDateString } from "../../lib/standup.js";
 import { buildPlainCardText } from "./plain-card-data.js";
 import { formatShortDate } from "./plain-card.js";
@@ -396,6 +397,8 @@ export async function execute0900PlanDispatch(options?: {
     }).catch(() => ({ ok: false, ts: undefined }));
 
     architectCardTs = cardRes?.ts;
+    // The record the build page reads (3 Dec 2026), so it shows when the Chief of Staff last ran.
+    if (cardRes?.ok) await recordEvent({ agent: "chief-of-staff", kind: "card", summary: "Morning plan card posted in #architect." });
   }
 
   // When autoDispatch is explicitly requested, execute dispatchPlanDay for currentDay

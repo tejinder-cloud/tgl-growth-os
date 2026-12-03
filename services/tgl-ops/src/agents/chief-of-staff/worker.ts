@@ -5,6 +5,7 @@ import { loadAgents, isAgentScheduledOnDate, type AgentRecord } from "../../lib/
 import { appendFileInRepo, octokit, putFileInRepo, readFileFromRepo } from "../../lib/github-client.js";
 import { slackClient, getActorDisplayName } from "../../lib/slack-client.js";
 import { postLine } from "../../lib/post.js";
+import { recordEvent } from "../../lib/events.js";
 import { getCurrentTimeIST, getTodayDateString, isWithinCatchupWindowIST, formatTimeIST, formatDateIST } from "../../lib/standup.js";
 import { getArchitectConfig } from "../../lib/org.js";
 import { gatherStandupMaterial } from "./gather.js";
@@ -287,6 +288,8 @@ export async function execute1800Broadcast(
   if (!standupTs) {
     throw new Error(`Failed to broadcast standup to ${channel}: no message timestamp returned from Slack.`);
   }
+  // The record the build page reads (3 Dec 2026), so it shows when the Chief of Staff last ran.
+  await recordEvent({ agent: "chief-of-staff", kind: "card", summary: "Evening brief posted in #standup." });
 
   let threadTs: string | undefined;
   const threadPrompt = "Each agent: Did · Blocked · Need from the Architect · Tomorrow.";

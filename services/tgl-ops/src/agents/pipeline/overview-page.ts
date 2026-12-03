@@ -102,7 +102,7 @@ export function renderOverviewMain(v: LiveView, now: Date, plan: BuildPlan = BUI
       : `<p class="ok">Spend could not be read just now.</p>`
   }</section>`;
 
-  const WHO: Record<string, string> = { "prospect-researcher": "Researcher", "outreach-sequencer": "Outreach", "aeo-audit-engine": "Citation tracker", booking: "Booking", system: "System" };
+  const WHO: Record<string, string> = { "prospect-researcher": "Researcher", "outreach-sequencer": "Outreach", "aeo-audit-engine": "Citation tracker", booking: "Booking", "chief-of-staff": "Chief of staff", system: "System" };
   const FEED_SHOW = 12;
   const feedItem = (e: { at: string; agent: string; kind: string; summary: string }) => `<li class="${e.kind === "error" || e.kind === "held" || e.kind === "bounce" ? "warn" : ""}"><time datetime="${esc(e.at)}">${esc(timeOnly(e.at))}</time><span class="who">${esc(WHO[e.agent] || e.agent)}</span><span>${esc(e.summary)}</span></li>`;
   const feedPanel = `<section class="panel"><h2>Recent activity${v.feed?.length ? ` <span class="count">${v.feed.length} today</span>` : ""}</h2>${

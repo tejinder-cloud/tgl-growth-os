@@ -139,6 +139,8 @@ cron.schedule(
     // One approval card for all of them, posted after the last run (Architect, 24 Nov 2026).
     const { runsPerDay } = await import("./agents/prospect-researcher/targets.js");
     const { postDailyReviewCard } = await import("./agents/prospect-researcher/reports.js");
+    const hunter = await import("./agents/prospect-researcher/hunter-limit.js");
+    hunter.resetHunterTally();
     const runs = runsPerDay();
     const done: { city: string; category: string; rows: any[]; rejectionProposal?: string }[] = [];
     for (let i = 0; i < runs; i++) {
@@ -151,6 +153,25 @@ cron.schedule(
       }
     }
     if (done.length) await postDailyReviewCard(done);
+    // Hunter's monthly allowance used up: a dashboard line every day, a Slack alert once a month (3 Dec 2026).
+    const { recordEvent } = await import("./lib/events.js");
+    const { postLine } = await import("./lib/post.js");
+    const { getAlertsChannel } = await import("./lib/cron-wrapper.js");
+    const { getSupabase } = await import("./agents/prospect-researcher/db.js");
+    const outcome = await hunter.reportHunterLimit(hunter.hunterTally(), new Date(), {
+      async recordedSince(since) {
+        const sb = getSupabase();
+        if (!sb) return true;
+        const { data, error } = await sb.from("ops_events").select("at").eq("agent", "prospect-researcher").eq("kind", "check").like("summary", "Hunter refused every lookup%").gte("at", since).limit(1);
+        if (error) return true;
+        return (data || []).length > 0;
+      },
+      record: (summary) => recordEvent({ agent: "prospect-researcher", kind: "check", summary }),
+      async alert(text) {
+        await postLine({ channel: getAlertsChannel(), text });
+      },
+    });
+    if (outcome !== "none") console.log(`[Prospect Researcher] Hunter allowance used up today (${outcome}).`);
   }),
   { timezone: config.timezone }
 );
