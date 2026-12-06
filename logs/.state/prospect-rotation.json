@@ -1,12 +1,12 @@
 {
   "version": 2,
   "currentCityIndex": 1,
-  "currentCategoryIndex": 5,
-  "completedRunsCount": 51,
-  "lastRunAt": "2026-12-06T04:03:12.792Z",
-  "tierStep": 0,
+  "currentCategoryIndex": 0,
+  "completedRunsCount": 52,
+  "lastRunAt": "2026-12-06T04:13:58.615Z",
+  "tierStep": 1,
   "cityIndexByTier": {
-    "1": 6,
+    "1": 7,
     "2": 4,
     "3": 7
   }
