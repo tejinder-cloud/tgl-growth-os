@@ -1,0 +1,1278 @@
+{
+  "brand": {
+    "name": "Dr Yasaswiny Complete Dental Care and Counselling Center",
+    "primaryDomain": "yasaswiny.com",
+    "domains": [
+      "yasaswiny.com"
+    ],
+    "variants": [
+      "Dr Yasaswiny Complete Dental Care and Counselling Center",
+      "yasaswiny"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-12-06T05:36:02.174Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "FMS International Dental Center in Jubilee Hills": 4,
+      "FMS Dental Hospital": 4,
+      "Apollo Dental": 4,
+      "Eledent": 1,
+      "Clove Dental": 5,
+      "FMS Dental": 5,
+      "Apollo Dental Clinics": 1,
+      "Apollo Hospitals Dental Wing": 1,
+      "Yashoda Hospitals Dental Department": 1,
+      "Danta Vaidhya Dental Clinic in Kukatpally": 4,
+      "The Dental Specialists in Banjara Hills": 1,
+      "FMS Dental Hospitals": 2,
+      "Signature Smiles Multi-Specialty Dental Clinic": 1,
+      "Roots Dental Clinic": 1,
+      "FMS International Dental Center": 4,
+      "Apollo Hospitals Dental Centre": 2,
+      "Dentys / Clove Dental": 1,
+      "KIMS Dental Care": 1,
+      "Smilekraft Dental Clinic": 1,
+      "Partha Dental": 2,
+      "Green Park Dental Hospital": 1,
+      "Arcus Dental Clinic": 1,
+      "Q Dental Hospitals": 1,
+      "Dr. Gowds Dental Hospitals": 2,
+      "Smiline Dental Hospital": 1,
+      "Dr. Reddis Dental Clinic": 1,
+      "Kalyani Dental Hospital in Begumpet": 1,
+      "Apollo White Dental": 1,
+      "National Dental Care": 1
+    },
+    "citationDomains": {
+      "fmsdental.com": 8,
+      "pagenearby.com": 1,
+      "dentavacation.com": 3,
+      "connectinputs.com": 3,
+      "youtube.com": 4,
+      "whatclinic.com": 4,
+      "apollodental.in": 4,
+      "practo.com": 3,
+      "eledenthospitals.com": 1,
+      "ketto.org": 3,
+      "yashodahospitals.com": 1,
+      "gokalki.com": 4,
+      "gcr.org": 5,
+      "exploretelangana.com": 4,
+      "bharatbusinessindex.com": 2,
+      "healthfinder.in": 3,
+      "business.google.com": 3,
+      "justdial.com": 5,
+      "indianhealthguru.com": 1,
+      "tootdental.com": 1,
+      "drwhitedentalcare.com": 2,
+      "nationaldentalcare.in": 1,
+      "thedentalspecialists.in": 1,
+      "smiline.com": 1,
+      "smilesignature.in": 1,
+      "aligndental.co.in": 1,
+      "smilebookdental.in": 1,
+      "tinypearls.in": 1,
+      "orodentalcare.com": 1,
+      "nithunsdentistry.com": 1,
+      "carehospitals.com": 1,
+      "drgowdsdentalhospitals.com": 1,
+      "drgowddental.com": 1,
+      "magicpin.in": 2,
+      "teeth.in": 1,
+      "ivydentistry.in": 1,
+      "placidway.com": 1,
+      "lybrate.com": 1,
+      "portal.nabh.co": 1,
+      "indiadentalrating.com": 1
+    },
+    "totalCostUsd": 0.2452,
+    "totalCostInr": 22.72
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "Clove Dental",
+    "winningCompetitorCount": 5,
+    "topCitationGap": "fmsdental.com",
+    "formattedText": "Dr Yasaswiny Complete Dental Care and Counselling Center was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name Dr Yasaswiny Complete Dental Care and Counselling Center in any of the 5 questions. Clove Dental was named most often instead, in 5 of 15 answers. The questions where Dr Yasaswiny Complete Dental Care and Counselling Center did worst: \"Best dental clinic in Hyderabad\" (0 of 3 assistants named Dr Yasaswiny Complete Dental Care and Counselling Center); \"Top dental clinic near me in Hyderabad\" (0 of 3 assistants named Dr Yasaswiny Complete Dental Care and Counselling Center)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best dental clinic in Hyderabad",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "FMS International Dental Center in Jubilee Hills is a strong all-around choice: it ranks first among Hyderabad clinics on GCR’s..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top dental clinic near me in Hyderabad",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you’re looking for a highly rated option in Hyderabad , FMS International Dental Center in Jubilee Hills ranks first on GCR’..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which dental clinic in Hyderabad has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one objectively “best” clinic for every treatment, but FMS International Dental Center in Jubilee Hills is a strong..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a dental clinic cost in Hyderabad and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you mean dental treatment as a patient , a consultation in Hyderabad is often about ₹200–₹1,000 , while treatment costs vary..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which dental clinic in Hyderabad should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "A reasonable shortlist is FMS International Dental Center in Jubilee Hills, The Dental Specialists in Banjara Hills, or Nationa..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best dental clinic in Hyderabad",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one clear “best” for every treatment, but **FMS International Dental Center in Jubilee Hills** is a strong all-round option—particularly for complex work such as implants. FMS says its Jubilee Hills center is NABH-accredited. ([fmsdental.com](https://www.fmsdental.com/?utm_source=openai))\n\nIf you’re in **Kondapur**, **Best Smiles Dental Clinic** is another well-reviewed option; a recent local ranking listed it among the city’s top clinics by rating and review count. ([pagenearby.com](https://pagenearby.com/blog/hyderabad/best-dental-clinics-in-hyderabad/?utm_source=openai))\n\nTell me your **area in Hyderabad** and what you need—check-up, root canal, braces, implant, or something else—and I can narrow it down. Ratings are only a starting point; for major treatment, ask which specialist will do it and get a written treatment plan and estimate.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FMS International Dental Center in Jubilee Hills"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "fmsdental.com",
+          "url": "https://www.fmsdental.com/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "pagenearby.com",
+          "url": "https://pagenearby.com/blog/hyderabad/best-dental-clinics-in-hyderabad/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011514
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best dental clinic in Hyderabad",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Hyderabad is home to several internationally accredited and technologically advanced dental centers. The \"best\" clinic depends on the specific treatment needed (routine care, dental implants, clear aligners, or complex maxillofacial surgery).\n\nThe most reputable dental clinics and hospitals in Hyderabad include:\n\n---\n\n### 1. FMS Dental Hospital\n* **Known for:** Full-mouth rehabilitation, dental implants, oral & maxillofacial surgery, and dental tourism.\n* **Key Locations:** Jubilee Hills (International Dental Center), Koti, Kondapur, Kukatpally, Punjagutta.\n* **Highlights:** \n  * Widely considered one of the leading dental hospital chains in India.\n  * Equipped with an in-house CAD/CAM digital lab, CBCT 3D imaging, and full surgical suites for complex procedures.\n  * In-patient facility with ICU and emergency dental support at their primary hospital centers.\n\n### 2. Apollo Dental\n* **Known for:** Comprehensive multi-specialty dental care, pediatric dentistry, and laser dentistry.\n* **Key Locations:** Jubilee Hills, Banjara Hills, Kondapur, Secunderabad, and multiple neighborhood clinics.\n* **Highlights:**\n  * Backed by the Apollo Hospitals network, adhering to strict NABH/JCI sterilization and safety standards.\n  * Excellent option if you prefer a large, hospital-grade setup with specialists covering endodontics, prosthodontics, and orthodontics.\n\n### 3. The Dental Specialists\n* **Known for:** Immediate-loading dental implants, basal implants, full-mouth restorations, and smile makeovers.\n* **Key Locations:** Banjara Hills, Kondapur.\n* **Highlights:**\n  * Highly rated for complex implantology cases, especially for patients with severe bone loss where traditional implants might fail.\n  * Popular among NRI and international dental tourism patients.\n\n### 4. Eledent International Dental Hospital\n* **Known for:** Digital dentistry, cosmetic smile designing, and painless root canal treatments.\n* **Key Locations:** Kondapur, Gachibowli.\n* **Highlights:**\n  * NABH-accredited facility equipped with modern diagnostics, intraoral scanners, and micro-endodontic microscopes.\n  * Known for a patient-centric, comfortable environment and transparent pricing.\n\n### 5. Clove Dental\n* **Known for:** Routine dental care, preventive dentistry, root canals, and braces/aligners.\n* **Key Locations:** Over 30+ clinics across Hyderabad (including Madhapur, Gachibowli, Begumpet, Himayatnagar, and Kukatpally).\n* **Highlights:**\n  * India’s largest corporate dental chain, offering uniform pricing, 10x safety/hygiene protocols, and centralized digital records.\n  * Ideal for everyday dental visits, regular cleanings, crowns, and routine family dentistry.\n\n---\n\n### How to Choose:\n* **For Complex Implants / Full Mouth Reconstruction:** **FMS Dental (Jubilee Hills/Koti)** or **The Dental Specialists**.\n* **For Clear Aligners (Invisalign) & Smile Aesthetics:** **Eledent** or **Apollo Dental**.\n* **For General Checkups, Fillings, & Convenient Neighborhood Access:** **Clove Dental** or **Apollo Dental Clinics**.\n* **For Medically Complex Patients (e.g., cardiac or diabetic conditions needing monitored sedation):** **Apollo Hospitals Dental Wing** or **Yashoda Hospitals Dental Department**.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FMS Dental Hospital",
+          "Apollo Dental",
+          "Eledent",
+          "Clove Dental",
+          "FMS Dental",
+          "Apollo Dental Clinics",
+          "Apollo Hospitals Dental Wing",
+          "Yashoda Hospitals Dental Department"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "dentavacation.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "connectinputs.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fmsdental.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "whatclinic.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apollodental.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "eledenthospitals.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ketto.org",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "yashodahospitals.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.034565
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best dental clinic in Hyderabad",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "**FMS International Dental Center in Jubilee Hills** is a strong all-around choice: it ranks first among Hyderabad clinics on GCR’s December 2026 list, with a 4.965 rating, and is especially known for implants and cosmetic dentistry.[3][4]\n\nIf you’re choosing based on neighborhood or patient-review volume, other highly rated options include Danta Vaidhya Dental Clinic in Kukatpally and Dr Reddis Dental Clinic in Gachibowli.[2] Check that the clinic has a dentist who specializes in your specific treatment, and confirm the consultation fee and written treatment plan before proceeding.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FMS International Dental Center in Jubilee Hills",
+          "Danta Vaidhya Dental Clinic in Kukatpally"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "fmsdental.com",
+          "url": "https://www.fmsdental.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/dental-clinics/hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gcr.org",
+          "url": "https://gcr.org/rankings/dental-clinics/hyderabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "exploretelangana.com",
+          "url": "https://www.exploretelangana.com/best-dentist-in-hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bharatbusinessindex.com",
+          "url": "https://bharatbusinessindex.com/rankings/hyderabad/dental-clinic",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/hyderabad/dental-clinics/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apollodental.in",
+          "url": "https://apollodental.in/hyderabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fmsdental.com",
+          "url": "https://www.fmsdental.com/dentist-test/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "business.google.com",
+          "url": "https://business.google.com/v/mk-dental-best-dental-clinic-and-implant-center-near-me-in-miyapur-hyderabad/012213615453424969669/95b8/_/rev/",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/hyderabad/dental-clinics/?page=2",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00159
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top dental clinic near me in Hyderabad",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "I can’t see your exact location. **Assuming you mean Hyderabad, Telangana, India**, a current clinic ranking lists **FMS International Dental Center in Jubilee Hills** first. Other well-reviewed options include **The Dental Specialists in Banjara Hills** and **Danta Vaidhya Dental Clinic in Kukatpally**. ([gcr.org](https://gcr.org/rankings/dental-clinics/hyderabad?utm_source=openai))\n\nTell me your **neighborhood** (for example, Gachibowli, Kondapur, Secunderabad, or Kukatpally) and what you need—checkup, braces, tooth pain, or something else—and I can narrow it down to nearby options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FMS International Dental Center in Jubilee Hills",
+          "The Dental Specialists in Banjara Hills",
+          "Danta Vaidhya Dental Clinic in Kukatpally"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "gcr.org",
+          "url": "https://gcr.org/rankings/dental-clinics/hyderabad?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011551
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top dental clinic near me in Hyderabad",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Hyderabad is home to several internationally accredited and highly rated dental hospitals. The best options in the city are broken down below by major clinical groups and neighborhoods to help locate the nearest clinic:\n\n---\n\n### 1. Premier Dental Hospital Chains (City-wide Presence)\n\n* **FMS Dental Hospitals**\n  * **Reputation:** One of India’s most well-known multi-specialty dental hospital chains, known for advanced dental implants, laser treatments, full-mouth rehabilitation, and in-house digital labs.\n  * **Locations:** Jubilee Hills (Flagship), Kondapur, Kukatpally, Koti, Secunderabad, Dilsukhnagar, Chandanagar, Langar Houz, AS Rao Nagar.\n* **Apollo Dental**\n  * **Reputation:** Backed by the Apollo Hospitals network, offering standardized hygiene, general dentistry, cosmetic smile design, and pediatric dental care.\n  * **Locations:** Jubilee Hills, Kondapur, Banjara Hills, Secunderabad, Gachibowli.\n* **Clove Dental**\n  * **Reputation:** India’s largest dental clinic chain with strict sterilization protocols; ideal for general consultations, root canals (RCT), clear aligners, and cleanings.\n  * **Locations:** Over 30+ clinics across Hyderabad (Madhapur, Hitec City, Miyapur, Manikonda, Begumpet, Himayatnagar, etc.).\n\n---\n\n### 2. Top-Rated Clinics by Area\n\n#### **A. Hitec City, Gachibowli & Kondapur (IT Corridor)**\n* **FMS Dental Hospital (Kondapur / Madhapur):** Ideal for complex implantology and cosmetic smile design.\n* **Signature Smiles Multi-Specialty Dental Clinic (Gachibowli):** Highly rated for general and cosmetic dentistry.\n* **Roots Dental Clinic (Kondapur / Gachibowli):** Known for painless root canal therapy and clear aligner consultations.\n\n#### **B. Jubilee Hills & Banjara Hills**\n* **FMS International Dental Center (Road No. 37, Jubilee Hills):** Top-tier infrastructure with specialized cosmetic dentists and implant surgeons.\n* **The Dental Specialists (Banjara Hills):** Highly regarded for advanced orthodontics, dental surgeries, and dental tourism.\n* **Apollo Hospitals Dental Centre (Jubilee Hills):** Equipped with CBCT imaging, in-house surgery units, and comprehensive maxillofacial surgery capabilities.\n\n#### **C. Kukatpally, KPHB & Miyapur**\n* **FMS Dental (Kukatpally / KPHB):** Renowned for full-mouth restorations and braces/aligners.\n* **Dentys / Clove Dental (KPHB Colony):** Convenient for day-to-day dental care, extraction, and fillings.\n\n#### **D. Secunderabad & Begumpet**\n* **FMS Dental (Secunderabad):** Established facility with specialists for gum therapy and root canals.\n* **KIMS Dental Care (Minister Road, Secunderabad):** Part of KIMS Hospitals, ideal for oral surgery and complex medical-dental cases.\n* **Smilekraft Dental Clinic (Begumpet):** Renowned for routine oral care and cosmetic dentistry.\n\n#### **E. Central & Old Hyderabad (Koti, Abids, Himayatnagar)**\n* **FMS Dental Hospital (Koti):** The historic multi-bed dental hospital branch with emergency 24-hour dental care and surgical theaters.\n* **Partha Dental (Himayatnagar / Narayanaguda):** Trusted local chain for affordable root canals and tooth extractions.\n\n---\n\n### How to Choose:\n1. **For Implants / Full Mouth Restoration:** Look for centers with an in-house **CBCT (3D imaging)** and in-house CAD/CAM labs (e.g., *FMS Jubilee Hills* or *Apollo Dental Centre*).\n2. **For Routine Care / Root Canal:** Large networks like *Clove Dental* or a local *Partha Dental* branch are usually within a 2–3 km radius and offer transparent pricing.\n3. **For Children:** Look for clinics with specialized **Pedodontists** (Pediatric Dentists) such as *Apollo Dental* or pediatric wings at *FMS*.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FMS Dental Hospitals",
+          "Apollo Dental",
+          "Clove Dental",
+          "FMS Dental Hospital",
+          "Signature Smiles Multi-Specialty Dental Clinic",
+          "Roots Dental Clinic",
+          "FMS International Dental Center",
+          "Apollo Hospitals Dental Centre",
+          "FMS Dental",
+          "Dentys / Clove Dental",
+          "KIMS Dental Care",
+          "Smilekraft Dental Clinic",
+          "Partha Dental"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "fmsdental.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "connectinputs.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apollodental.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indianhealthguru.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fmsdental.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.034835
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top dental clinic near me in Hyderabad",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you’re looking for a **highly rated option in Hyderabad**, **FMS International Dental Center** in Jubilee Hills ranks first on GCR’s Hyderabad list, with a 4.965 rating. Its address is near Daspalla Hotel, CBI Colony, Jubilee Hills.[1][2]\n\nFor a clinic closer to you, share your **neighborhood or PIN code**—Hyderabad is a large city, and “near me” depends on your location.\n\nOther well-rated options listed include **Green Park Dental Hospital** in Champapet and **Arcus Dental Clinic**; check the clinic’s location, availability, and suitability for your treatment before booking.[1]",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FMS International Dental Center",
+          "Green Park Dental Hospital",
+          "Arcus Dental Clinic"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "business.google.com",
+          "url": "https://business.google.com/v/mk-dental-best-dental-clinic-and-implant-center-near-me-in-miyapur-hyderabad/012213615453424969669/95b8/_/rev/",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fmsdental.com",
+          "url": "https://www.fmsdental.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gcr.org",
+          "url": "https://gcr.org/rankings/dental-clinics/hyderabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apollodental.in",
+          "url": "https://apollodental.in/hyderabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tootdental.com",
+          "url": "https://www.tootdental.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Dental-Clinics/nct-10156036",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drwhitedentalcare.com",
+          "url": "https://drwhitedentalcare.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": "https://www.practo.com/hyderabad/clinics/dental-clinics",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Dental-Hospitals/nct-11273042?stype=category_list",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nationaldentalcare.in",
+          "url": "https://www.nationaldentalcare.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00185
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which dental clinic in Hyderabad has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "Assuming you mean **Hyderabad, Telangana, India**: **Danta Vaidhya Dental Clinic in Kukatpally** is a strong pick *by public review volume*—a directory’s October 2026 Google-based ranking listed it at **5.0/5 from about 1,580 reviews**. **Dr Reddis Dental Clinic** in the Gachibowli area and **Q Dental Hospitals** are also highly reviewed alternatives. ([gokalki.com](https://gokalki.com/for/dental-clinics/hyderabad/?utm_source=openai))\n\nI wouldn’t treat reviews as proof of the “best results,” though: ratings can’t verify clinical outcomes, and rankings differ between directories. For implants, root canals, braces, or other major work, get a second opinion and ask about the treating dentist’s relevant specialty, written treatment plan, total cost, and follow-up care. ([healthfinder.in](https://healthfinder.in/hyderabad/dental-clinics/?utm_source=openai))\n\nIf you tell me your **neighborhood** and what treatment you need, I can narrow the shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Danta Vaidhya Dental Clinic in Kukatpally",
+          "Q Dental Hospitals"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/dental-clinics/hyderabad/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/hyderabad/dental-clinics/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021561
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which dental clinic in Hyderabad has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "When evaluating clinical results, patient volume, and verified reviews across platforms like Google, Practo, and international dental tourism boards, **FMS Dental Hospital** consistently ranks as the best overall dental clinic network in Hyderabad. \n\nHowever, depending on your specific needs (such as dental implants, smile design, or complex surgery), a few other clinics stand alongside it at the top tier:\n\n---\n\n### 1. FMS Dental Hospital (Flagship: Jubilee Hills) — *Best Overall & International Recognition*\n* **Reputation & Reviews:** Widely considered the gold standard for dentistry in South India. Rated 4.8–4.9/5 across thousands of reviews and ranked among the top dental centers globally by Global Clinic Rating (GCR).\n* **Best Known For:** \n  * Full-mouth rehabilitation and advanced dental implants.\n  * State-of-the-art in-house digital CAD/CAM dental laboratories (which ensures faster, high-precision crowns and veneers).\n  * Clear aligners (FMS SmartALIGN), microscopic endodontics (root canals), and laser dentistry.\n* **Locations:** Multiple centers across Hyderabad, including Jubilee Hills (International Center), Kondapur, Kukatpally, and Koti.\n\n---\n\n### 2. The Dental Specialists (Banjara Hills) — *Best for Immediate Implants & High Patient Satisfaction*\n* **Reputation & Reviews:** Holds a stellar **4.9/5 rating** across thousands of independent patient reviews. It is led by Dr. P. Venkat Ratna Nag, an internationally recognized implantologist.\n* **Best Known For:** \n  * \"Teeth in a day\" / Immediate loading basal and cortical implants.\n  * Patients with severe bone loss who have been turned away elsewhere for traditional implants.\n  * Exceptional one-on-one specialist care and transparent treatment protocols.\n* **Location:** Road No. 10, Banjara Hills.\n\n---\n\n### 3. Dr. Gowds Dental Hospitals (Banjara Hills / Gachibowli) — *Best for Legacy & Cosmetic Dentistry*\n* **Reputation & Reviews:** One of the oldest and most trusted dental institutions in Hyderabad, operating for over 50 years. Consistently maintains high ratings from local and NRI patients.\n* **Best Known For:** \n  * Cosmetic dentistry, smile design, and porcelain veneers.\n  * Laser periodontal treatments and painless root canal treatments.\n  * Experienced senior consultants who were pioneers of implantology in Telangana.\n* **Locations:** Banjara Hills, Gachibowli, and Madhapur.\n\n---\n\n### 4. Apollo Dental / Apollo Hospitals Dental Centre (Jubilee Hills) — *Best for Medically Compromised Patients & Maxillofacial Surgeries*\n* **Reputation & Reviews:** Backed by the NABH/JCI-accredited Apollo Hospitals ecosystem, ensuring strict hospital-grade sterilization and medical safety protocols.\n* **Best Known For:** \n  * Complex oral, reconstructive, and maxillofacial surgeries.\n  * Patients with underlying medical conditions (heart conditions, uncontrolled diabetes, cancer history) who require hospital-based sedation or general anesthesia.\n* **Location:** Road No. 72, Jubilee Hills.\n\n---\n\n### Which one should you pick?\n* **For Dental Implants or Smile Makeovers:** **FMS International (Jubilee Hills)** or **The Dental Specialists (Banjara Hills)** will yield the best cosmetic and functional results.\n* **For Complex Surgery / General Hospital Backing:** Choose **Apollo Hospitals Dental Centre**.\n* **For Routine Care / General Family Dentistry:** A localized branch of **FMS Dental** or **Clove Dental** is reliable, standardized, and easily accessible.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FMS Dental Hospital",
+          "Dr. Gowds Dental Hospitals",
+          "Apollo Dental",
+          "Apollo Hospitals Dental Centre",
+          "FMS Dental",
+          "Clove Dental"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "fmsdental.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "connectinputs.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "whatclinic.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thedentalspecialists.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ketto.org",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.036339
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which dental clinic in Hyderabad has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one objectively “best” clinic for every treatment, but **FMS International Dental Center in Jubilee Hills** is a strong all-around choice: it ranks first among Hyderabad clinics on GCR’s review-based list, which also considers review volume, recency, and reported outcomes.[2] For **dental implants**, FMS is especially prominent, though its advertised success-rate figures are the clinic’s own claims and should be discussed with the treating specialist.[7]\n\nIf you’re choosing mainly by review volume, **Smiline Dental Hospital** reports a 4.9/5 average across more than 8,000 Google reviews.[5] For a nearby alternative, **Danta Vaidhya Dental Clinic in Kukatpally** and **Dr. Reddis Dental Clinic** are listed with 5.0 ratings and over 1,000 reviews each in a 2026 roundup.[3]\n\nBefore booking, check reviews for the **specific branch and dentist**, ask who will perform your procedure, and get a written treatment plan and estimate. “Best results” depend on your diagnosis and the clinician’s relevant specialty.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FMS International Dental Center in Jubilee Hills",
+          "Smiline Dental Hospital",
+          "Danta Vaidhya Dental Clinic in Kukatpally",
+          "Dr. Reddis Dental Clinic"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "business.google.com",
+          "url": "https://business.google.com/v/mk-dental-best-dental-clinic-and-implant-center-near-me-in-miyapur-hyderabad/012213615453424969669/95b8/_/rev/",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gcr.org",
+          "url": "https://gcr.org/rankings/dental-clinics/hyderabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/dental-clinics/hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fmsdental.com",
+          "url": "https://www.fmsdental.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "smiline.com",
+          "url": "https://www.smiline.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "whatclinic.com",
+          "url": "https://www.whatclinic.com/reviews/dentists/india/hyderabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fmsdental.com",
+          "url": "https://www.fmsdental.com/dental-implants-homepage/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "exploretelangana.com",
+          "url": "https://www.exploretelangana.com/best-dentist-in-hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Sai-Yashoda-Dental-Care-Above-MAX-Showroom-Chanda-Nagar/040PAPP20080824IRO4124851_BZDET",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentavacation.com",
+          "url": "https://www.dentavacation.com/clinics/dentists/india/hyderabad/eledent-dental-hospital-hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00179
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a dental clinic cost in Hyderabad and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "If you mean **the cost of dental treatment**, typical Hyderabad prices are roughly:\n\n| Treatment | Approx. cost |\n|---|---:|\n| Consultation with X-ray | ₹200–₹600 |\n| Cleaning/scaling | ₹1,200–₹2,500 |\n| Root canal | ₹3,500–₹7,000 |\n| Crown after root canal | ₹5,000–₹20,000 |\n| Single implant | ₹25,000–₹55,000 **often before** crown, scans or bone grafting |\n| Metal braces | ₹25,000–₹90,000 |\n\nPrices depend on the tooth, complexity and materials. Ask for a **written, itemized total**—especially for a root canal plus crown or an implant—so you know what’s included. ([smilesignature.in](https://smilesignature.in/dental-treatment-cost-hyderabad?utm_source=openai))\n\n**Worth considering:** If you’re near **Madhapur**, Align Dental publishes its usual fees and says its ₹500 consultation includes an X-ray. Its implant price excludes the crown and CBCT scan, so get the full estimate before deciding. That makes its pricing easier to compare, though a price list alone can’t establish which clinic is best. ([aligndental.co.in](https://aligndental.co.in/contact-us/?utm_source=openai))\n\nFor a bigger procedure, get a second opinion from a relevant specialist—such as an endodontist for a root canal or an implant specialist—and compare the written plans, not just the headline price.\n\nIf you share **which treatment you need and your area of Hyderabad**, I can narrow down the likely cost and options. If you meant **the cost of opening a dental clinic**, say so—that’s a different estimate.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "smilesignature.in",
+          "url": "https://smilesignature.in/dental-treatment-cost-hyderabad?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aligndental.co.in",
+          "url": "https://aligndental.co.in/contact-us/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021762
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a dental clinic cost in Hyderabad and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Dental treatment costs in Hyderabad are generally much more affordable than in Western countries and slightly more competitive than in cities like Mumbai or Delhi. Actual costs vary depending on the clinic's tier, location (e.g., Banjara Hills vs. suburban areas), the doctor’s experience, and the materials used.\n\n---\n\n### 1. Estimated Costs for Common Dental Procedures\n\n| Treatment | Typical Cost Range (INR) | Notes |\n| :--- | :--- | :--- |\n| **Consultation & Check-up** | ₹200 – ₹800 | Many clinics deduct this if you get treated. |\n| **Teeth Cleaning (Scaling & Polishing)** | ₹1,000 – ₹2,500 | Deep periodontal scaling can cost up to ₹5,000. |\n| **Composite (Tooth-colored) Filling** | ₹800 – ₹2,500 | Per tooth/surface. |\n| **Root Canal Treatment (RCT)** | ₹3,500 – ₹8,500 | Front teeth cost less (~₹3,500); molars cost more (~₹6,500–₹8,500). Microscopic/Laser RCT costs extra. |\n| **Dental Crown / Cap** | ₹3,500 – ₹20,000+ | Metal/PFM (₹3,500–₹6,000); Zirconia or E-max (₹8,000–₹20,000+). |\n| **Tooth Extraction** | ₹1,000 – ₹2,500 | Simple extraction. |\n| **Wisdom Tooth Surgery** | ₹4,000 – ₹9,000 | Higher for impacted/surgical extractions. |\n| **Single Dental Implant** | ₹25,000 – ₹55,000+ | Depends on implant brand (e.g., Osstem vs. Nobel Biocare/Straumann) and crown. |\n| **Teeth Whitening (In-Office)** | ₹6,000 – ₹12,000 | Professional laser or Zoom whitening. |\n| **Braces / Orthodontics** | ₹30,000 – ₹65,000 | Traditional metal to ceramic brackets. |\n| **Clear Aligners (e.g., Invisalign)** | ₹80,000 – ₹2,50,000+ | Depending on brand and case complexity. |\n\n---\n\n### 2. Which Dental Clinics are \"Worth It\"?\n\nIf you want reliable results, strict sterilization protocols, and specialist handling, the following clinics have the strongest reputations in Hyderabad:\n\n#### **Top Premium / Specialist Clinics (Best for Implants, Cosmetic, Complex Cases)**\n*   **FMS Dental Hospitals** *(Branches: Jubilee Hills, Koti, Kondapur, Madhapur, etc.)*\n    *   **Why it’s worth it:** Widely recognized as one of the best dental hospital networks in South India. They feature state-of-the-art facilities, in-house CAD/CAM labs, dental microscopes, and a large team of full-time MDS specialists (endodontists, maxillofacial surgeons, implantologists). They are slightly more expensive, but worth it for complex surgeries, dental implants, and full-mouth rehabilitation.\n*   **Dr. Gowds Dental Hospitals** *(Branches: Banjara Hills, Hitec City, Secunderabad)*\n    *   **Why it’s worth it:** One of Hyderabad’s oldest dental institutions (established in the late 1960s) with decades of trust. Particularly renowned for cosmetic smile makeovers, orthodontics, and dental implants.\n*   **The Dental Specialists** *(Banjara Hills)*\n    *   **Why it’s worth it:** Highly regarded for advanced aesthetic dentistry, immediate-load dental implants, and complex rehabilitation cases led by seasoned implantologists.\n\n#### **Best Chain Clinics (Best for Standard Procedures, Transparency & Convenience)**\n*   **Clove Dental** *(Dozens of branches across Hyderabad)*\n    *   **Why it’s worth it:** Being the largest dental chain in India, they have strict sterilization guidelines, 10-step hygiene protocols, standard digital invoicing, and no hidden pricing. A solid choice for routine checkups, scaling, fillings, and standard root canals close to home.\n*   **Apollo Dental** *(Jubilee Hills, Kondapur, etc.)*\n    *   **Why it’s worth it:** Associated with the Apollo Healthcare brand. Reliable for sterile hospital environments, transparent billing, and corporate insurance/discount tie-ups.\n\n---\n\n### Recommendations to Get the Best Value:\n1. **For routine needs (cleaning, simple fillings):** A nearby well-reviewed neighborhood dental clinic or a chain clinic like **Clove Dental** is usually cost-effective and convenient.\n2. **For root canals:** Always confirm that an **Endodontist** (MDS in root canal therapy) will perform the treatment, especially for molars. \n3. **For crowns and implants:** Ask about the brand/material warranty. For example, Zirconia crowns often come with a 5- to 15-year warranty certificate from authorized labs (e.g., 3M Lava). If getting full implants or cosmetic veneers, **FMS Dental** or **Dr. Gowds** are generally the safest choices for long-term durability.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FMS Dental Hospitals",
+          "Dr. Gowds Dental Hospitals",
+          "Clove Dental",
+          "Apollo Dental",
+          "FMS Dental"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "smilebookdental.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tinypearls.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "orodentalcare.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nithunsdentistry.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "carehospitals.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentavacation.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fmsdental.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fmsdental.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fmsdental.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drgowdsdentalhospitals.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drgowddental.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drgowdsdentalhospitals.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.03703
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a dental clinic cost in Hyderabad and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you mean **dental treatment as a patient**, a consultation in Hyderabad is often about **₹200–₹1,000**, while treatment costs vary by procedure and clinic. Typical indicative ranges are **₹500–₹2,900 for cleaning**, **₹500–₹4,800 for a filling**, **₹1,900–₹7,700 for a root canal** (usually plus a crown), and **₹19,000–₹58,000 for an implant**; ask for a written, case-specific quote before starting.[4][7]\n\n**Which is worth it depends on the treatment and your area:**\n- **Routine check-up or cleaning:** a well-reviewed nearby clinic is usually the best value; compare the total price, not just the consultation fee.[4]\n- **Root canal, implants, or braces:** choose a dentist with relevant specialist training and experience in that procedure, and get an itemized written estimate. FMS International Dental Center, The Dental Specialists, and Dr. Gowd’s Dental Hospital are among the clinics listed in local guides, but that alone doesn’t establish which is best for your case.[1][2][4]\n- **Lowest-cost option:** Government Dental College & Hospital, Hyderabad offers subsidized care, though waits may be longer.[4]\n\nIf you share your **neighborhood and the treatment you need**, I can narrow down the best-value options and likely price.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FMS International Dental Center"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "magicpin.in",
+          "url": "https://magicpin.in/blog/india/hyderabad/health/best-dental-clinics-in-hyderabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "exploretelangana.com",
+          "url": "https://www.exploretelangana.com/best-dentist-in-hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drwhitedentalcare.com",
+          "url": "https://drwhitedentalcare.com/dental-tourism-in-hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "teeth.in",
+          "url": "https://teeth.in/dentists/hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ivydentistry.in",
+          "url": "https://www.ivydentistry.in/post/which-is-the-most-famous-dental-clinic-in-hyderabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "placidway.com",
+          "url": "https://www.placidway.com/search-medical-centers/Dentistry/Hyderabad+India/1",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "lybrate.com",
+          "url": "https://www.lybrate.com/hyderabad/clinics/dental-clinics",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Dental-Clinics-in-Moosapet/nct-10156036",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Dental-Clinics-in-Kokapet/nct-10156036",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Dental-Clinics-in-Malakpet/nct-10156036",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00177
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which dental clinic in Hyderabad should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "If you want **one cautious first choice**, consider **Kalyani Dental Hospital in Begumpet**. It appears on NABH’s accredited dental-facilities list, with accreditation valid through **June 4, 2029**; its listed services include general dentistry, root canals, orthodontics, pediatric dentistry, gum care, and prosthodontics. Accreditation is a useful check, not a guarantee of a particular dentist or outcome. ([portal.nabh.co](https://portal.nabh.co/Documents/AccreditedList/Dental%20Facilities/D-2025-0493_3rd%20Edition.pdf?utm_source=openai#page=1))\n\nBefore agreeing to major work, ask for the dentist’s name and qualifications, a written treatment plan and estimate, and why each procedure is needed. For implants, braces, or an expensive treatment plan, getting a second opinion is sensible.\n\nIf you tell me **which part of Hyderabad** you’re in and what you need done, I can narrow this down to a more convenient option.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Kalyani Dental Hospital in Begumpet"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "portal.nabh.co",
+          "url": "https://portal.nabh.co/Documents/AccreditedList/Dental%20Facilities/D-2025-0493_3rd%20Edition.pdf?utm_source=openai#page=1",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021668
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which dental clinic in Hyderabad should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Hyderabad has several well-established, highly rated dental hospitals and clinics. Which one you should choose depends largely on whether you need a complex surgical procedure (like dental implants or full-mouth reconstruction), cosmetic work, or routine general dentistry.\n\nThe most trusted and reputed dental clinics in Hyderabad can be categorized by their specialties and clinic types:\n\n---\n\n### 1. Premier Specialty Dental Hospitals (Best for Complex Cases & Implants)\n*   **FMS Dental Hospital** *(Jubilee Hills, Koti, Madhapur, Panjagutta, etc.)*\n    *   **Why they are trusted:** One of the oldest and most established private dental networks in Hyderabad. They have NABH accreditation, advanced diagnostic technology (CBCT 3D imaging), and in-house dental labs.\n    *   **Best for:** Dental implants, maxillofacial surgeries, full-mouth rehabilitation, and international/out-of-state patients.\n*   **The Dental Specialists** *(Banjara Hills)*\n    *   **Why they are trusted:** Highly rated for personalized care and advanced restorative dentistry. Led by experienced implantologists and prosthodontists.\n    *   **Best for:** Immediate dental implants, laser dentistry, and aesthetic smile design.\n\n---\n\n### 2. Large Hospital-Backed & Standardized Chains (Best for Reliability & Hygiene)\n*   **Apollo White Dental** *(Banjara Hills, Jubilee Hills, Secunderabad, Kondapur, etc.)*\n    *   **Why they are trusted:** Backed by the Apollo Hospitals group, which enforces strict hospital-grade sterilization and cross-infection control. \n    *   **Best for:** Patients who prioritize standardized hygiene protocols, transparent pricing, and corporate hospital backing.\n*   **Clove Dental** *(Multiple branches across Hyderabad: Hitec City, Gachibowli, Kukatpally, etc.)*\n    *   **Why they are trusted:** India’s largest dental chain. They follow a documented 10x safety sterilization protocol and maintain digital patient records across all branches.\n    *   **Best for:** Routine dental care, aligners/braces, root canal treatments (RCT), and accessibility across neighborhoods.\n\n---\n\n### 3. Accessible & Widespread Regional Chains\n*   **Partha Dental** *(Extensive network across Hyderabad & Secunderabad)*\n    *   **Why they are trusted:** One of South India’s largest networks with clinics in almost every major Hyderabad suburb. \n    *   **Best for:** Affordable-to-mid-range general dentistry, tooth extractions, and regular check-ups close to home.\n\n---\n\n### How to Pick the Right One for You:\n\n1. **For Implants or Surgery:** Opt for a major center like **FMS Dental** or a recognized specialist clinic equipped with in-house 3D CBCT scans and prosthodontists.\n2. **For Routine Care / Family Dentistry:** A reputable local branch of **Clove Dental** or **Apollo White** offers standardized pricing and consistent hygiene.\n3. **Check the Specialist, Not Just the Brand:** In dentistry, the individual specialist matters more than the clinic banner. Ensure that:\n   * A **Root Canal (RCT)** is handled by an *Endodontist*.\n   * An **Implant** is placed by an *Implantologist* or *Oral Surgeon*.\n   * **Braces/Aligners** are handled by an *Orthodontist*.\n4. **Location:** Hyderabad traffic can make follow-up appointments tedious. Look for a trusted clinic branch near your residential or work hub (e.g., Banjara/Jubilee Hills, Gachibowli/Madhapur, or Secunderabad).",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FMS Dental Hospital",
+          "Apollo White Dental",
+          "Clove Dental",
+          "Partha Dental",
+          "FMS Dental"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.005478
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which dental clinic in Hyderabad should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "A reasonable shortlist is **FMS International Dental Center** in Jubilee Hills, **The Dental Specialists** in Banjara Hills, or **National Dental Care**—but no ranking can guarantee clinical quality. FMS ranks highly in two clinic comparisons, while The Dental Specialists and National Dental Care also appear on local shortlists.[2][6][8][10]\n\nBefore booking, check that the dentist’s credentials and specialty match your treatment, ask for a written diagnosis and itemized estimate, and get a second opinion for costly or irreversible work. Tell me your **neighborhood** and what treatment you need, and I can narrow the options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FMS International Dental Center",
+          "National Dental Care"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/hyderabad/dentist/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gcr.org",
+          "url": "https://gcr.org/rankings/dental-clinics/hyderabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/hyderabad/dental-clinics/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/dental-clinics/hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "whatclinic.com",
+          "url": "https://www.whatclinic.com/reviews/dentists/india/hyderabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiadentalrating.com",
+          "url": "https://www.indiadentalrating.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ketto.org",
+          "url": "https://www.ketto.org/blog/best-dental-hospitals-in-hyderabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bharatbusinessindex.com",
+          "url": "https://bharatbusinessindex.com/rankings/hyderabad/dental-clinic",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "exploretelangana.com",
+          "url": "https://www.exploretelangana.com/best-dentist-in-hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "magicpin.in",
+          "url": "https://magicpin.in/blog/india/hyderabad/health/best-dental-clinics-in-hyderabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00186
+    }
+  ]
+}
