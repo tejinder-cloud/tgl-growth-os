@@ -27,3 +27,32 @@
 - **Next:** Next pair in rotation: Hisar · hotels.
 
 
+### Run — 09:31 IST (Hisar · hotels)
+- **Scheduled Pair:** Hisar × hotels
+- **Rubric:** v2 (qualified at 65 or above, benched from 50)
+- **Qualified Accounts:** 3 / 20
+- **Benched This Run (saved with status bench):** 1 (1 verified in the prospects table)
+- **Benched Re-score (v2, before discovery):** 0 eligible · 0 promoted · 0 still benched · 0 rejected · 0 not probed
+- **Dim 4 Probes (gemini):** 4 completed · 0 failed · 0 skipped at daily cap · 0 skipped, engine unavailable · probe spend $0.1285 USD
+- **Validator Funnel:**
+  - Raw Candidates (Places API): 20 (from 1 searches; 10 needed no separate details call)
+  - Live DNS Passed: 7 (Failed: 3)
+  - Playbook C Disqualified (Enterprise Chains): 10
+  - Place Details Enriched: 3 (Failed: 0)
+  - Email Verified via Hunter: 0
+  - Published Business Email (own website): 5
+  - Places Phone Verified (Owner-Run <50 staff only): 0
+  - Contact Unverified / Dropped: 2
+  - Fit Score >= 65: 3 (Sub-cutoff: 2, of which benched: 1, Not probed: 0)
+  - Write Gate Validated: 3 (Rejected: 0)
+- **Places API Daily Quota:** 7 / 95 calls
+- **Estimated Run Cost:** $0.0153 USD
+- **Review Card:** Not posted (Slack dispatch unavailable or skipped)
+
+#### Standup Contribution (18:00 IST):
+- **Did:** Sourced and qualified 3 accounts for Door AEO in Hisar (hotels) with avg fit score 73.0 (Shortfall of 17 accounts: 20 candidates discovered via Places, 7 DNS alive, 10 disqualified by Playbook C, 3 Place Details enriched, 0 email verified via Hunter, 0 owner phones, 3 scored >= 65, 1 benched); Places API quota: 7/95 calls; Dim 4 probes: 4 ($0.1285).
+- **Blocked:** None.
+- **Need from the Architect:** Architect review on the daily approval card in #revenue.
+- **Next:** Next pair in rotation: Ahmedabad · real_estate.
+
+
