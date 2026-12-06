@@ -1,0 +1,937 @@
+{
+  "brand": {
+    "name": "SRIABHIDA College for IIT-JEE & NEET (Day Campus)(KSR's SRI ABHIDA)",
+    "primaryDomain": "sriabhida.co.in",
+    "domains": [
+      "sriabhida.co.in"
+    ],
+    "variants": [
+      "SRIABHIDA College for IIT-JEE & NEET (Day Campus)(KSR's SRI ABHIDA)",
+      "SRIABHIDA College for IIT-JEE & NEET",
+      "sriabhida"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-12-06T05:33:54.752Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "RC Reddy IAS Study Circle": 3,
+      "Analog IAS Academy": 2,
+      "La Excellence IAS": 5,
+      "Brain Tree": 3,
+      "Shankar IAS Academy": 2,
+      "Allen Career Institute": 6,
+      "FIITJEE": 7,
+      "Aakash Institute": 3,
+      "T.I.M.E.": 6,
+      "Career Launcher": 5,
+      "IMS": 8,
+      "Naresh i Technologies": 5,
+      "Durga Software Solutions": 2,
+      "Digital Lync / Quality Thought": 3,
+      "Jamboree Education": 2,
+      "Texas Review": 4,
+      "Manhattan Review": 2,
+      "Vision IAS": 3,
+      "Sri Chaitanya / Narayana": 3,
+      "IMS Learning Resources": 1,
+      "ACE Engineering Academy": 2,
+      "MADE EASY": 2,
+      "The Princeton Review / Manya": 1,
+      "Rankridge": 1,
+      "Nano Junior College & Academy": 1,
+      "Ashok IT": 1
+    },
+    "citationDomains": {
+      "aglocom.com": 3,
+      "gokalki.com": 2,
+      "coachingrank.in": 1,
+      "justdial.com": 5,
+      "onlinecoaching4u.in": 2,
+      "imsindia.com": 3,
+      "academycheck.com": 2,
+      "collegedunia.com": 2,
+      "bodhdisha.com": 1,
+      "business.google.com": 1,
+      "prayasconceptclasses.com": 1,
+      "topcoachings.in": 1,
+      "shiksha.com": 1,
+      "servicebazzar.com": 1,
+      "rcreddyiasstudycircle.com": 1,
+      "online-ias.com": 1,
+      "nineeducation.in": 2,
+      "eduyush.com": 1,
+      "neetworld.in": 1,
+      "reddit.com": 1
+    },
+    "totalCostUsd": 0.0867,
+    "totalCostInr": 8.03
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "IMS",
+    "winningCompetitorCount": 8,
+    "topCitationGap": "justdial.com",
+    "formattedText": "SRIABHIDA College for IIT-JEE & NEET (Day Campus)(KSR's SRI ABHIDA) was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name SRIABHIDA College for IIT-JEE & NEET (Day Campus)(KSR's SRI ABHIDA) in any of the 5 questions. IMS was named most often instead, in 8 of 15 answers. The questions where SRIABHIDA College for IIT-JEE & NEET (Day Campus)(KSR's SRI ABHIDA) did worst: \"Best coaching institute in Hyderabad\" (0 of 3 assistants named SRIABHIDA College for IIT-JEE & NEET (Day Campus)(KSR's SRI ABHIDA)); \"Top coaching institute near me in Hyderabad\" (0 of 3 assistants named SRIABHIDA College for IIT-JEE & NEET (Day Campus)(KSR's SRI ABHIDA))."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Hyderabad",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one “best” coaching institute for every goal. For IIT-JEE or NEET , ALLEN Hyderabad is a reasonable place to compar..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Hyderabad",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "“Best” depends on what you’re preparing for—and your neighborhood. A few Hyderabad options to consider: - JEE/NEET: Smart Minds..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Hyderabad has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you mean IIT-JEE coaching , Allen Career Institute Hyderabad looks like the strongest all-round pick in the available 2026 c..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Hyderabad and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "It depends on what you’re preparing for . For JEE/NEET in Hyderabad, a rough 2026 guide is ₹80,000–₹2.5 lakh per year for coach..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Hyderabad should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one Hyderabad coaching institute I’d recommend for everyone—the right choice depends on the exam, branch, teachers,..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Hyderabad",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "Which kind of coaching are you looking for in Hyderabad—**JEE/NEET, UPSC, CAT, government jobs, IELTS, coding**, or something else? The best institute depends on the exam and your preferred area or budget.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [],
+      "costUsd": 0.000511
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Hyderabad",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because Hyderabad is a major educational hub, the \"best\" coaching institute depends on the specific exam or skill you are preparing for. The city is famous for distinct study hubs—such as **Ashok Nagar** for Civil Services, **Ameerpet** for IT and Software, and **Madhapur/Kukatpally** for competitive entrance exams.\n\nHere is a breakdown of the top-rated coaching institutes in Hyderabad by category:\n\n---\n\n### 1. UPSC Civil Services & TSPSC (State PSC)\n*Most of these are concentrated in and around **Ashok Nagar / RTC X Roads**.*\n* **RC Reddy IAS Study Circle:** One of the oldest and most respected institutes in South India, renowned for foundational civil services prep.\n* **Analog IAS Academy:** Extremely popular for core General Studies, Mathematics, and Public Administration optionals.\n* **La Excellence IAS:** Known for structured mentorship, regular test series, current affairs analysis, and modern pedagogy.\n* **Brain Tree:** Highly regarded, especially for experienced mentorship under Gopala Krishna.\n* **Shankar IAS Academy:** Known nationally, with a strong presence in Hyderabad for standard UPSC preparation.\n\n---\n\n### 2. IIT-JEE & NEET (Medical & Engineering)\n* **Allen Career Institute:** (Multiple branches: Madhapur, Kukatpally, Himayatnagar) High track record of top national ranks in both JEE Advanced and NEET.\n* **Sri Chaitanya & Narayana (IPL / Techno campuses):** The traditional powerhouses of Andhra Pradesh and Telangana. Known for rigorous, intensive daily schedules and strong local/national ranking outcomes.\n* **FIITJEE:** (Saifabad, Dilsukhnagar, Kukatpally) Well-regarded for rigorous, concept-heavy JEE Advanced training.\n* **Aakash Institute:** (Multiple branches) A national leader with a particularly strong reputation for NEET and medical entrance exams.\n\n---\n\n### 3. CAT, GMAT & Management Entrances\n* **T.I.M.E. (Triumphant Institute of Management Education):** Headquartered in Hyderabad, this is historically the most popular and comprehensive institute in the city for CAT, with extensive mock test series (AIMCAT).\n* **Career Launcher (CL):** Known for personalized mentoring, strong verbal faculty, and balanced Quant training.\n* **IMS:** Known for structured material, personalized mentoring, and excellent GD/PI (interview) prep.\n\n---\n\n### 4. Software, IT & Tech Courses (Data Science, Full Stack, Cloud, DevOps)\n*Concentrated heavily in **Ameerpet**, though premium bootcamps also operate in **Hitec City / Madhapur**.*\n* **Naresh i Technologies (NareshIT):** Ameerpet's leading institute for core programming languages (Java, Python, .NET, Full Stack).\n* **Durga Software Solutions:** Renowned for in-depth Java and core programming concepts.\n* **Digital Lync / Quality Thought:** Good for modern tech stacks such as Data Science, DevOps, AWS, and Cloud Computing with live project exposure.\n\n---\n\n### 5. Study Abroad (GRE, IELTS, TOEFL, SAT)\n* **Jamboree Education:** (Begumpet, Jubilee Hills) Popular for structured GMAT/GRE prep and university admissions consulting.\n* **Texas Review:** (Multiple branches) Specializes in IELTS, GRE, and end-to-end overseas education guidance.\n* **Manhattan Review:** Known for small batch sizes and international curriculum standards.\n\n---\n\n### How to Choose the Right One:\n1. **Attend Demo Classes:** Most institutes allow 1–2 trial lectures; evaluate the teaching style of the specific faculty teaching your batch (not just the institute brand name).\n2. **Batch Size:** Especially in Ameerpet or Ashok Nagar, batches can exceed 100–200 students. If you require personal doubt-clearing, opt for smaller batches or dedicated mentorship programs.\n3. **Location & Commute:** Traffic in Hyderabad can consume significant study time; look for an institute accessible via the **Hyderabad Metro** (e.g., Ameerpet, RTC X Roads, or Chikkadpally lines).",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "RC Reddy IAS Study Circle",
+          "Analog IAS Academy",
+          "La Excellence IAS",
+          "Brain Tree",
+          "Shankar IAS Academy",
+          "Allen Career Institute",
+          "FIITJEE",
+          "Aakash Institute",
+          "T.I.M.E.",
+          "Career Launcher",
+          "IMS",
+          "Naresh i Technologies",
+          "Durga Software Solutions",
+          "Digital Lync / Quality Thought",
+          "Jamboree Education",
+          "Texas Review",
+          "Manhattan Review"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.005914
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Hyderabad",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one “best” coaching institute for every goal. For **IIT-JEE or NEET**, ALLEN Hyderabad is a reasonable place to compare; for **CAT, CLAT, GRE/GMAT or SAT**, consider IMS Hyderabad; and for **UPSC**, compare Vision IAS and Shankar IAS Academy.[5][10]\n\nBefore enrolling, visit the specific branch and ask for a demo class, current faculty and batch size, total fees, and recent results for that branch. The right choice depends on your exam, budget, and preferred location.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "IMS",
+          "Vision IAS",
+          "Shankar IAS Academy"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "aglocom.com",
+          "url": "https://aglocom.com/schools/best-coaching-institutes-hyderabad.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "coachingrank.in",
+          "url": "https://coachingrank.in/city/best-coaching-institutes-in-hyderabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Tutorials/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "onlinecoaching4u.in",
+          "url": "https://www.onlinecoaching4u.in/feed/best-verified-coaching-institutes-hyderabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Educational-Institutes/nct-10180445",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Competitive-Exam-Tutorials/nct-10966995",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Coaching-Institutes/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Coaching/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "imsindia.com",
+          "url": "https://imsindia.com/center/hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.0028
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Hyderabad",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "The best choice depends on **which exam or subject** you need coaching for—JEE/NEET, UPSC, CAT, banking, IELTS, etc. I also need your **Hyderabad area or nearest landmark** to find options close to you.\n\nTell me those two things, and I’ll shortlist nearby institutes.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [],
+      "costUsd": 0.011003
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Hyderabad",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because coaching institutes in Hyderabad specialize heavily by field and area, the top institute for you depends on the **exam or skill** you are preparing for. \n\nHere is a breakdown of the most reputed and top-rated coaching institutes in Hyderabad across key categories:\n\n---\n\n### 1. Engineering & Medical Entrance (IIT-JEE / NEET)\n*Top areas: Himayatnagar, Kukatpally, Madhapur, Dilsukhnagar*\n* **FIITJEE** (Saifabad, Kukatpally, Madhapur): Highly regarded for JEE Advanced with strong national track records.\n* **Allen Career Institute** (Madhapur, Kukatpally, Himayatnagar): Excellent faculty and structured test series for both NEET and JEE.\n* **Aakash Institute** (Himayatnagar, Kukatpally, A.S. Rao Nagar): Best known for medical entrance (NEET) coaching.\n* **Sri Chaitanya / Narayana Academy** (Multiple branches across the city): Dominant local presence with rigorous daily schedules for state and national-level entrances.\n\n---\n\n### 2. Civil Services (UPSC / TSPSC)\n*Top area: Ashok Nagar / RTC X Roads (The primary Civil Services hub of Hyderabad)*\n* **R.C. Reddy IAS Study Circle** (Ashok Nagar): One of the oldest and most trusted institutes in South India for UPSC and Group 1/2 state exams.\n* **La Excellence IAS** (Ashok Nagar, Madhapur): Popular for current affairs, mentorship programs, and structured test series.\n* **Analog IAS Academy** (Ashok Nagar): Strong reputation for General Studies and specific optionals like Mathematics.\n* **Brain Tree** (Himayatnagar): Known for focused, personalized guidance for the Civil Services examination.\n\n---\n\n### 3. Management Entrances (CAT, XAT, GMAT)\n*Top areas: Begumpet, Narayanguda, Madhapur, Kukatpally*\n* **T.I.M.E. (Triumphant Institute of Management Education)** (Headquartered in Begumpet, branches citywide): The leading brand for CAT preparation in Hyderabad, offering classroom and AIMCAT test series.\n* **Career Launcher** (Himayatnagar, Madhapur): Reputed for CAT, CLAT, and IPMAT coaching.\n* **IMS Learning Resources** (Begumpet): Known for smaller batch sizes and dedicated GD/PI mentorship.\n\n---\n\n### 4. Technical / Engineering Competitive Exams (GATE / ESE)\n*Top area: Abids, RTC X Roads*\n* **ACE Engineering Academy** (Abids, RTC X Roads, Kukatpally): Founded in Hyderabad, it is widely considered the gold standard for GATE and ESE preparation across India.\n* **MADE EASY** (RTC X Roads / Ashok Nagar): Another premier institute nationally for GATE/PSU exams.\n\n---\n\n### 5. Study Abroad & English Proficiency (GRE, GMAT, IELTS, TOEFL)\n*Top areas: Begumpet, Somajiguda, Madhapur, Jubilee Hills*\n* **Jamboree Education** (Begumpet, Madhapur): Very high success rate for GRE and GMAT test prep.\n* **Texas Review** (Begumpet, Kukatpally, Hitec City): Popular for combined test prep (IELTS/GRE) and overseas admissions counseling.\n* **The Princeton Review / Manya** (Begumpet): Known for standardized test preparation and US/UK university admissions.\n\n---\n\n### 6. IT & Software Training\n*Top areas: Ameerpet, Madhapur, Hitec City*\n* **Ameerpet Hub** (e.g., *Naresh i Technologies, Durga Soft, Quality Thought*): Known for hands-on, fast-track coding courses in Java, Python, Full Stack, AWS/DevOps, and Data Science.\n\n---\n\n### Next Step\nTo get recommendations closest to your neighborhood, tell me:\n1. **Which exam or course** you are targeting?\n2. **Which area/locality** of Hyderabad are you located in (e.g., Kukatpally, Gachibowli, Secunderabad, Dilsukhnagar)?",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FIITJEE",
+          "Allen Career Institute",
+          "Aakash Institute",
+          "Sri Chaitanya / Narayana",
+          "La Excellence IAS",
+          "Analog IAS Academy",
+          "Brain Tree",
+          "T.I.M.E.",
+          "Career Launcher",
+          "IMS Learning Resources",
+          "ACE Engineering Academy",
+          "MADE EASY",
+          "Jamboree Education",
+          "Texas Review",
+          "The Princeton Review / Manya",
+          "Naresh i Technologies"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.005342
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Hyderabad",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "“Best” depends on what you’re preparing for—and your neighborhood. A few Hyderabad options to consider:\n\n- **JEE/NEET:** Smart Minds IIT Academy (Kukatpally) or Bansal Junior College (Madinaguda). Both list engineering/medical entrance coaching.[1][2]\n- **Banking and government exams:** IACE (Dilsukhnagar) or Sreedhar’s CCE (Ameerpet); both appear among Hyderabad competitive-exam providers.[6]\n- **CAT, CLAT, GMAT, GATE:** IMS Hyderabad offers coaching for these exams.[5]\n- **IAS/UPSC:** AKS IAS Academy is listed at RTC Cross Roads.[4]\n\nShare your **area/locality and the exam or subject**, and I can narrow this down to nearby choices. Ratings and listings are only a starting point—check recent student feedback, faculty, batch size, fees, and a demo class before enrolling.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "IMS"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Tutorials/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Coaching-Institutes/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Educational-Institutes/nct-10180445",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "academycheck.com",
+          "url": "https://academycheck.com/coaching/list/hyderabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "imsindia.com",
+          "url": "https://imsindia.com/center/hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Competitive-Exam-Tutorials/nct-10966995",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/hyderabad-institutes/page-9",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Coaching-Centres/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/hyderabad-institutes/page-2",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/hyderabad-institutes/page-13",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00123
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Hyderabad has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "Which exam or course are you looking for—**JEE, NEET, UPSC, CAT, or something else**? “Best” varies a lot by subject and even by branch.\n\nIf you mean **JEE/NEET**, a directory currently lists **ALLEN Hyderabad, Narayana, and Aakash** among the highly rated options, but ratings alone don’t establish which has the strongest teaching or results at a particular centre. ([bodhdisha.com](https://bodhdisha.com/coaching-in-hyderabad?utm_source=openai)) Tell me the exam, your class/year, and preferred area of Hyderabad, and I can compare relevant branches and recent results.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "bodhdisha.com",
+          "url": "https://bodhdisha.com/coaching-in-hyderabad?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.010979
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Hyderabad has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because the “best” coaching institute depends on the exam or subject you are preparing for, here is a breakdown of the top-rated coaching institutes in Hyderabad categorized by field, based on verified student reviews, faculty reputation, and proven track records:\n\n---\n\n### 1. IIT-JEE & NEET (Engineering & Medical Entrances)\n\n* **Allen Career Institute (Kukatpally, Madhapur, Dilsukhnagar)**\n  * **Reviews:** ⭐⭐⭐⭐☆ (Known for better student care, balanced pressure, and responsive doubt-clearing compared to local residential models).\n  * **Results:** Produces consistent top-100 ranks across both JEE Advanced and NEET.\n* **Sri Chaitanya & Narayana (Multiple Campuses across Hyderabad)**\n  * **Reviews:** ⭐⭐⭐☆☆ (Very intense, high-pressure, rote-heavy environment; students either thrive or burn out).\n  * **Results:** Statistically dominates the volume of top ranks in JEE Mains/Advanced and NEET in the Telugu states due to sheer scale and intensive testing schedules.\n* **FIITJEE (Saifabad, Dilsukhnagar, Kukatpally)**\n  * **Reviews:** ⭐⭐⭐⭐☆ (Strong academic rigor, ideal for students aiming specifically for top-tier IITs via JEE Advanced).\n\n---\n\n### 2. UPSC / Civil Services (IAS / IPS)\n*(Hyderabad’s UPSC hub is centered around **Ashok Nagar**)*\n\n* **La Excellence IAS (Ashok Nagar & Madhapur)**\n  * **Reviews:** ⭐⭐⭐⭐½ (One of the highest-rated in student engagement, mentorship programs, and daily answer-writing practice).\n  * **Results:** Consistently produces multiple selections in the final UPSC rank list every year.\n* **RC Reddy IAS Study Circle (Ashok Nagar)**\n  * **Reviews:** ⭐⭐⭐⭐☆ (A legendary heritage institute in South India; highly disciplined, traditional classroom approach).\n  * **Results:** One of the longest and most consistent track records of producing IAS/IPS officers from the region.\n* **Analog IAS / VisionIAS (Ashok Nagar)**\n  * **Reviews:** Known especially for GS test series, specialized optionals (like Mathematics at Analog), and comprehensive study material.\n\n---\n\n### 3. CAT & Management Entrances (MBA)\n\n* **T.I.M.E. (Triumphant Institute of Management Education - Secunderabad, Ameerpet, Dilsukhnagar)**\n  * **Reviews:** ⭐⭐⭐⭐½ (Hyderabad is T.I.M.E.’s headquarters; it boasts arguably the strongest faculty panel and national mock test series, AIMCAT).\n  * **Results:** Industry leader in sending students to IIM Ahmedabad, Bangalore, Calcutta, and top Tier-1 B-schools.\n* **IMS / Career Launcher**\n  * **Reviews:** ⭐⭐⭐⭐☆ (Excellent alternative, favored by students looking for smaller batch sizes and personalized mentoring for GD/PI rounds).\n\n---\n\n### 4. Software & IT Technologies (Full Stack, Data Science, AWS/DevOps)\n*(Centered around **Ameerpet** and **Madhapur**)*\n\n* **Naresh i Technologies (Ameerpet)**\n  * **Reviews:** ⭐⭐⭐⭐☆ (Massive popularity for core Java, Python, and Full Stack development with affordable fee structures).\n* **Durga Software Solutions (Ameerpet)**\n  * **Reviews:** ⭐⭐⭐⭐½ (Famous across India for Java, Spring Boot, and backend tech; highly regarded training quality).\n* **Digital Lync / Quality Thought (Kukatpally & Ameerpet)**\n  * **Reviews:** Known for cloud (AWS/DevOps) and Data Science with hands-on lab infrastructure and placement assistance.\n\n---\n\n### 5. Study Abroad (GRE, GMAT, IELTS, TOEFL)\n\n* **Texas Review (Begumpet, Madhapur, Kukatpally)**\n  * **Reviews:** High volume of admissions and visa success rates; comprehensive package from prep to counseling.\n* **Manya – The Princeton Review & Manhattan Review**\n  * **Reviews:** Top tier for high-percentile test prep strategies (particularly 700+ in GMAT / 320+ in GRE).\n\n---\n\n### Summary Recommendation:\n* **For IIT-JEE/NEET:** Choose **Allen** if you want a balanced, modern teaching environment, or **Sri Chaitanya/Narayana (CO-Batch)** if you thrive under extreme competition.\n* **For UPSC:** **La Excellence** or **RC Reddy** in Ashok Nagar.\n* **For CAT:** **T.I.M.E.** (Secunderabad/Park Lane branch).",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Allen Career Institute",
+          "FIITJEE",
+          "La Excellence IAS",
+          "RC Reddy IAS Study Circle",
+          "T.I.M.E.",
+          "IMS",
+          "Career Launcher",
+          "Naresh i Technologies",
+          "Durga Software Solutions",
+          "Digital Lync / Quality Thought",
+          "Texas Review",
+          "Manhattan Review"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.006583
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Hyderabad has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you mean **IIT-JEE coaching**, **Allen Career Institute Hyderabad** looks like the strongest all-round pick in the available 2026 comparison: it ranked first for faculty, results and student support, with a reported 4.8 rating. FIITJEE and Sri Chaitanya were close alternatives.[9]\n\nFor **NEET or combined JEE/NEET**, **Rankridge** is worth checking: its listing shows 4.9/362 reviews and reports strong 2025 exam results—but treat the success-rate claims as institute-reported, not independently verified.[1]\n\nThere isn’t one “best” institute for every exam or student. Ratings and results can vary by branch and batch, so visit the specific campus, attend a demo class, and ask for recent results with the number of students enrolled—not just top ranks.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Allen Career Institute",
+          "FIITJEE",
+          "Rankridge"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "business.google.com",
+          "url": "https://business.google.com/v/_/07170007462220091014/7e0e/_/lp/8919812695390071002/",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "business.google.com",
+          "url": "https://business.google.com/v/_/07170007462220091014/7e0e/_/lp/2883307625295517817/",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "prayasconceptclasses.com",
+          "url": "https://prayasconceptclasses.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Aakash-Institute/nct-11988476",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Tutorials/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "business.google.com",
+          "url": "https://business.google.com/v/_/04960031497069099253/ea26/_/lp/5195467448762910178/",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Educational-Institutes/nct-10180445",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "topcoachings.in",
+          "url": "https://topcoachings.in/best-jee-coaching-in-hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Competitive-Exam-Tutorials/nct-10966995",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00124
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Hyderabad and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "It depends on **what you’re preparing for**—there isn’t one coaching institute that’s best for every exam. As a rough guide, Hyderabad fees can look like this:\n\n| Preparation | Approximate fee |\n|---|---:|\n| **CAT/MBA entrance** | About **₹15,000–₹65,000 per course**, depending on the institute and format. ([shiksha.com](https://www.shiksha.com/mba/articles/cat-coaching-institutes-in-hyderabad-blogId-235433?utm_source=openai)) |\n| **JEE/NEET** | Roughly **₹75,000–₹1.4 lakh per year** for some classroom programs; residential options can cost much more. Treat this as a broad estimate and get a written quote. ([servicebazzar.com](https://www.servicebazzar.com/hyderabad/neet-coaching-institute-in-gandhinagar-hyderabad?utm_source=openai)) |\n| **UPSC** | A Hyderabad classroom-course brochure lists **₹1.5 lakh plus GST**; fees vary by course and the brochure may not reflect current pricing. ([rcreddyiasstudycircle.com](https://www.rcreddyiasstudycircle.com/public/images/R.C__.Reddy_IAS_Study_Circle_CSE_All_Inclusive_Prelim_Cum_Main_Foundation_Course_brochure__compressed_.pdf?utm_source=openai#page=3)) |\n\n**Which is worth it?** For CAT, compare **T.I.M.E., IMS and Career Launcher**—their reported fee ranges overlap, so the specific teacher, batch and support matter more than the brand. A lower-cost option such as CATguru may also be worth checking. ([shiksha.com](https://www.shiksha.com/mba/articles/cat-coaching-institutes-in-hyderabad-blogId-235433?utm_source=openai))\n\nBefore paying, attend a demo and ask for the **total fee in writing** (including GST, materials and mock tests), the actual faculty for your batch, batch size, and doubt-clearing arrangements. Don’t decide based only on advertised toppers or a discount.\n\nTell me **which exam or subject**, your **budget**, and your preferred area of Hyderabad, and I can narrow it down to a more useful shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "T.I.M.E.",
+          "IMS",
+          "Career Launcher"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "shiksha.com",
+          "url": "https://www.shiksha.com/mba/articles/cat-coaching-institutes-in-hyderabad-blogId-235433?utm_source=openai",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "servicebazzar.com",
+          "url": "https://www.servicebazzar.com/hyderabad/neet-coaching-institute-in-gandhinagar-hyderabad?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "rcreddyiasstudycircle.com",
+          "url": "https://www.rcreddyiasstudycircle.com/public/images/R.C__.Reddy_IAS_Study_Circle_CSE_All_Inclusive_Prelim_Cum_Main_Foundation_Course_brochure__compressed_.pdf?utm_source=openai#page=3",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011842
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Hyderabad and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because the cost and value of a coaching institute in Hyderabad depend heavily on the **specific exam or domain**, here is a breakdown of the typical costs and top-rated options across the most popular categories in the city.\n\n---\n\n### 1. IIT-JEE & NEET Coaching\nHyderabad is a massive hub for engineering and medical entrance exams, largely centered around **Kukatpally, Madhapur, Himayatnagar, and SR Nagar**.\n\n* **Cost Range:**\n  * **Day Scholar (Tuition only):** ₹1,00,000 – ₹1,80,000 per year.\n  * **Residential / Integrated Junior Colleges:** ₹2,50,000 – ₹4,50,000 per year (includes hostel, food, board curriculum, and coaching).\n* **Top Institutes:**\n  * **Allen Career Institute (Kukatpally / Madhapur):** Generally considered the most balanced. Known for high-quality study materials, good doubt resolution, and less toxic pressure compared to traditional residential setups.\n  * **FIITJEE (Saifabad, Kukatpally, Dilsukhnagar):** Excellent for JEE Advanced rankers who already have strong math and analytical fundamentals.\n  * **Sri Chaitanya / Narayana:** The legacy giants. Their specialized batches (e.g., *IPL, Neon, CO-Spark*) yield top ranks, but regular batches can be overcrowded with intense, high-pressure rote drill schedules.\n* **Verdict on \"Worth It\":** If you want a rigorous national-level standard without extreme residential regimentation, **Allen** or **FIITJEE** is usually the most dependable. If looking for integrated state board (TS BIE) + JEE/NEET under one roof, Sri Chaitanya/Narayana top batches are effective if the student thrives under intense pressure.\n\n---\n\n### 2. UPSC / Civil Services (IAS/IPS)\nHyderabad's **Ashok Nagar** is the civil services hub of South India.\n\n* **Cost Range:**\n  * **GS Prelims-cum-Mains Foundation:** ₹1,20,000 – ₹1,85,000.\n  * **Optional Subject:** ₹35,000 – ₹55,000.\n  * **Mentorship / Test Series only:** ₹15,000 – ₹40,000.\n* **Top Institutes:**\n  * **Vision IAS (Hyderabad Branch - Ashok Nagar):** Excellent, structured notes, nationwide test series, and strong digital ecosystem.\n  * **RC Reddy IAS Study Circle:** A legacy institution in Ashok Nagar with experienced faculty, particularly strong for students from Andhra/Telangana backgrounds.\n  * **La Excellence IAS:** Known for personal mentorship, answer-writing sessions, and active current affairs programs.\n  * **Analog IAS:** Well-regarded for specific optional subjects (like Mathematics) and general studies.\n* **Verdict on \"Worth It\":** For national-level evaluation and standard current affairs, **Vision IAS** combined with dedicated answer-writing practice is currently the most popular choice.\n\n---\n\n### 3. IT & Software Training (Tech Courses)\nHyderabad's **Ameerpet** and **Madhapur/Hitec City** are world-renowned for practical IT short-term courses (Full Stack, Python, Java, AWS/DevOps, Data Science, Testing).\n\n* **Cost Range:**\n  * **Individual Tool / Language (e.g., Core Java, Python):** ₹5,000 – ₹15,000 (1–2 months).\n  * **Full-Stack / DevOps / Cloud Program:** ₹25,000 – ₹45,000 (3–6 months).\n  * **Job-Assurance Bootcamps:** ₹60,000 – ₹1,20,000.\n* **Top Institutes:**\n  * **Naresh i Technologies (NareshIT, Ameerpet):** Best-known for high-volume, practical programming fundamentals (Java, .NET, Full Stack) at very affordable rates.\n  * **Durga Soft:** Renowned for Java, Python, and backend frameworks.\n  * **Digital Lync / Quality Thought:** Good for modern cloud technologies, DevOps, and Data Science.\n* **Verdict on \"Worth It\":** For pure skill upgrades at minimal cost, **NareshIT** or **Durga Soft** offer immense value per rupee. If you need 1-on-1 mentorship and capstone projects, modern tech bootcamps in Hitec City are better, though pricier.\n\n---\n\n### 4. CAT / MBA Entrance & Study Abroad (GRE/GMAT/IELTS)\nMost established players operate out of **Begumpet, Himayatnagar, and Madhapur**.\n\n* **Cost Range:**\n  * **CAT Comprehensive:** ₹55,000 – ₹85,000.\n  * **GRE / GMAT:** ₹30,000 – ₹55,000.\n  * **IELTS / TOEFL:** ₹10,000 – ₹20,000.\n* **Top Institutes:**\n  * **T.I.M.E. (Triumphant Institute of Management Education):** Hyderabad is the global headquarters of T.I.M.E. Their flagship Begumpet and Park Lane branches feature the most experienced faculty and their AIMCAT test series is the gold standard.\n  * **Career Launcher (CL) / IMS:** Strong alternatives with better digital platforms and smaller batch sizes.\n* **Verdict on \"Worth It\":** **T.I.M.E. Hyderabad** is almost undisputed locally for CAT preparation due to their deep faculty bench and mock tests.\n\n---\n\n### How to get the best value before paying:\n1. **Never pay upfront without a demo:** Attend at least 2–3 live sessions with the *exact* faculty assigned to your batch.\n2. **Take scholarship tests:** For JEE/NEET (TALLENTEX, FTRE, SCORE), writing their admission tests can reduce tuition fees by 20% to 90%.\n3. **Check the refund and transfer policy:** Many Ameerpet and Ashok Nagar institutes do not provide refunds once classes start.\n\n***\n\n*If you are targeting a specific course, exam, or location in Hyderabad (e.g., Kukatpally vs. Ameerpet), share the details so the recommendation can be tailored further.*",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Allen Career Institute",
+          "FIITJEE",
+          "Sri Chaitanya / Narayana",
+          "Vision IAS",
+          "RC Reddy IAS Study Circle",
+          "La Excellence IAS",
+          "Naresh i Technologies",
+          "Digital Lync / Quality Thought",
+          "T.I.M.E.",
+          "IMS",
+          "Career Launcher"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.009237
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Hyderabad and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "It depends on **what you’re preparing for**. For JEE/NEET in Hyderabad, a rough 2026 guide is **₹80,000–₹2.5 lakh per year** for coaching; integrated two-year junior-college programmes may total about **₹80,000–₹3 lakh**, with hostel and other charges potentially extra.[1][4] For UPSC, full General Studies courses are roughly **₹1–₹2.35 lakh**.[3]\n\n**Which is worth it?** There isn’t one best choice for everyone. For JEE, compare **Allen, FIITJEE, Narayana, Sri Chaitanya, and local smaller-batch options**; for NEET, compare **Aakash, Sri Chaitanya, and Narayana**.[1][6] Choose based on the specific branch and batch—not just the brand or advertised results. Before paying, attend a demo and ask for the full fee breakdown, typical batch size, faculty assigned to your batch, test schedule, doubt support, and refund terms.\n\nIf you share the **exam/course, class or level, budget, and preferred area**, I can narrow it down to a better-fit shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FIITJEE"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "aglocom.com",
+          "url": "https://aglocom.com/schools/best-coaching-institutes-hyderabad.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Tutorials/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "online-ias.com",
+          "url": "https://www.online-ias.com/coaching/ias-coaching-in-hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nineeducation.in",
+          "url": "https://nineeducation.in/top-iit-jee-coaching-institutes-hyderabad-2026/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/jee-main-institutes-in-hyderabad",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "academycheck.com",
+          "url": "https://academycheck.com/blog/best-7-iit-jee-advanced-coaching-institutes-in-hyderabad-with-success-rates-",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nineeducation.in",
+          "url": "https://nineeducation.in/iit-jee-coaching-fees-hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/hyderabad-institutes/page-4",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "eduyush.com",
+          "url": "https://eduyush.com/en-us/blogs/acca/acca-coaching-in-hyderabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Institutes-in-Kphb-Colony/nct-10268288",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.0012
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Hyderabad should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "It depends on **what you’re preparing for**—JEE, NEET, UPSC/TSPSC, CAT, banking, or something else—and which part of Hyderabad you’re in. There isn’t one institute I’d recommend across all of them.\n\nTell me the **exam, your locality, and whether you want online or in-person coaching**, and I can narrow it down. Before enrolling, try a demo class and ask to speak with current students; a big brand name or advertised results won’t tell you how good your particular batch and teachers are.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [],
+      "costUsd": 0.010997
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Hyderabad should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "To give you the most accurate recommendation, it helps to know **which exam or skill** you are preparing for, as Hyderabad has distinct hubs for different fields (like Ashok Nagar for UPSC, Abids for GATE, and Ameerpet for IT). \n\nHere is a breakdown of the most established, reputable institutes in Hyderabad across major domains:\n\n---\n\n### 1. UPSC & State Civil Services (TSPSC / APPSC)\n*Hub: Ashok Nagar*\n* **R.C. Reddy IAS Study Circle:** One of the oldest and most respected institutes in South India with a consistent track record.\n* **La Excellence IAS:** Highly popular for mentorship, current affairs programs, and structured test series.\n* **Brain Tree / Analog IAS:** Well-known for specific optional subjects and experienced core faculty.\n\n---\n\n### 2. IIT-JEE & NEET (Medical / Engineering)\n*Hubs: Kukatpally, Madhapur, Himayatnagar, Tarnaka*\n* **Allen Career Institute:** Currently considered one of the most balanced options in Hyderabad for both JEE and NEET, offering strong national-level test series and disciplined classroom coaching.\n* **Aakash Institute:** Widely trusted, particularly for **NEET/Medical** preparation.\n* **Sri Chaitanya / Narayana:** They produce top ranks every year, but their teaching model is notoriously intense and high-pressure. If you choose them, aim for their top batches (like China/CO batches); regular batches often receive significantly less attention.\n* **Nano Junior College & Academy:** A good boutique alternative if you prefer smaller batch sizes and personalized attention over the large \"rank factory\" setups.\n\n---\n\n### 3. GATE & ESE (Engineering Services)\n*Hub: Abids*\n* **ACE Engineering Academy:** Headquartered in Hyderabad, ACE is arguably the premier GATE coaching institute in India alongside Made Easy.\n* **MADE EASY (Hyderabad Branch):** The strongest alternative to ACE, particularly known for top-tier faculty and rigorous test series.\n\n---\n\n### 4. CAT / Management Entrances\n*Hubs: Begumpet, Madhapur, Dilsukhnagar*\n* **T.I.M.E. (Triumphant Institute of Management Education):** Headquartered in Hyderabad, this is the gold standard locally for CAT preparation with extensive test series (AIMCAT).\n* **IMS:** A close competitor with strong one-on-one GD/PI mentoring and profile-building assistance.\n\n---\n\n### 5. Study Abroad & Test Prep (GRE / GMAT / IELTS / TOEFL)\n* **Jamboree:** Highly trusted for structured GMAT/GRE prep and end-to-end admissions consulting.\n* **T.I.M.E. / Texas Review:** Decent options for GRE and IELTS coaching.\n\n---\n\n### 6. IT & Software Training\n*Hub: Ameerpet / Hitec City*\n* **Word of Caution:** Ameerpet has thousands of institutes, but false placement claims are widespread. Never pay full fees upfront.\n* **Established Names:** **Naresh i Technologies**, **Durga Soft**, and **Ashok IT** are popular for backend/full-stack technologies. \n* *Rule of thumb:* Always attend 2–3 free demo classes, check the instructor's industry background (not just the institute’s name), and verify whether they teach live projects or just theory.\n\n---\n\n### Checklist Before You Pay Fees:\n1. **Who is actually teaching?** Institutes often advertise \"star faculty\" who only teach the top 1–2 batches. Insist on knowing who will handle your specific batch.\n2. **Batch Size:** Avoid batches with 150+ students unless the institute offers dedicated doubt-clearing sessions.\n3. **Refund Policy:** Reputable institutes have clearly defined written policies.\n\n***\n\n**Which specific exam, subject, or course are you planning to prepare for?** Let me know so I can give you a tailored comparison.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "La Excellence IAS",
+          "Brain Tree",
+          "Allen Career Institute",
+          "Aakash Institute",
+          "Sri Chaitanya / Narayana",
+          "Nano Junior College & Academy",
+          "ACE Engineering Academy",
+          "MADE EASY",
+          "T.I.M.E.",
+          "IMS",
+          "Texas Review",
+          "Ashok IT",
+          "Naresh i Technologies"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.006558
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Hyderabad should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one Hyderabad coaching institute I’d recommend for everyone—the right choice depends on the **exam, branch, teachers, and batch**. For a starting shortlist: **JEE/NEET:** compare ALLEN, FIITJEE, Sri Chaitanya, and Narayana; **UPSC:** compare Vision IAS and Shankar IAS; **CAT/CLAT/GRE/GMAT:** consider IMS Hyderabad.[1][2][9]\n\nBefore paying, visit the **specific branch** and attend a demo class. Ask who will teach your batch, how large it is, how doubts and tests are handled, and for verifiable results from that branch—not just institute-wide claims. Get the fee, refund terms, and schedule in writing; a local listing or high rating alone isn’t enough to establish quality.[2][3]\n\nTell me which exam you’re preparing for and your preferred area in Hyderabad, and I can narrow the options down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FIITJEE",
+          "Vision IAS",
+          "IMS"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "aglocom.com",
+          "url": "https://aglocom.com/schools/best-coaching-institutes-hyderabad.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "onlinecoaching4u.in",
+          "url": "https://www.onlinecoaching4u.in/feed/best-verified-coaching-institutes-hyderabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nineeducation.in",
+          "url": "https://nineeducation.in/how-to-choose-a-coaching-institute-in-hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Educational-Institutes/nct-10180445",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Tutorials/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "neetworld.in",
+          "url": "https://neetworld.in/parents-guide-2/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/Competitive-Exam-Tutorials/nct-10966995",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "reddit.com",
+          "url": "https://www.reddit.com/r/hyderabad/comments/1h4sh1y/good_jee_coaching/",
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "imsindia.com",
+          "url": "https://imsindia.com/center/hyderabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Hyderabad/CS-Tutorials/nct-10959739",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00124
+    }
+  ]
+}
