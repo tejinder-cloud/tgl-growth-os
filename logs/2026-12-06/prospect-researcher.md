@@ -56,3 +56,32 @@
 - **Next:** Next pair in rotation: Ahmedabad · real_estate.
 
 
+### Run — 09:33 IST (Ahmedabad · real_estate)
+- **Scheduled Pair:** Ahmedabad × real_estate
+- **Rubric:** v2 (qualified at 65 or above, benched from 50)
+- **Qualified Accounts:** 18 / 20
+- **Benched This Run (saved with status bench):** 10 (10 verified in the prospects table)
+- **Benched Re-score (v2, before discovery):** 0 eligible · 0 promoted · 0 still benched · 0 rejected · 0 not probed
+- **Dim 4 Probes (gemini):** 28 completed · 0 failed · 0 skipped at daily cap · 0 skipped, engine unavailable · probe spend $0.5333 USD
+- **Validator Funnel:**
+  - Raw Candidates (Places API): 56 (from 4 searches; 41 needed no separate details call)
+  - Live DNS Passed: 43 (Failed: 13)
+  - Playbook C Disqualified (Enterprise Chains): 0
+  - Place Details Enriched: 15 (Failed: 0)
+  - Email Verified via Hunter: 0
+  - Published Business Email (own website): 33
+  - Places Phone Verified (Owner-Run <50 staff only): 7
+  - Contact Unverified / Dropped: 3
+  - Fit Score >= 65: 18 (Sub-cutoff: 22, of which benched: 10, Not probed: 0)
+  - Write Gate Validated: 18 (Rejected: 0)
+- **Places API Daily Quota:** 26 / 95 calls
+- **Estimated Run Cost:** $0.0513 USD
+- **Review Card:** Not posted (Slack dispatch unavailable or skipped)
+
+#### Standup Contribution (18:00 IST):
+- **Did:** Sourced and qualified 18 accounts for Door AEO in Ahmedabad (real_estate) with avg fit score 69.7 (Shortfall of 2 accounts: 56 candidates discovered via Places, 43 DNS alive, 0 disqualified by Playbook C, 15 Place Details enriched, 0 email verified via Hunter, 7 owner phones, 18 scored >= 65, 10 benched); Places API quota: 26/95 calls; Dim 4 probes: 28 ($0.5333).
+- **Blocked:** None.
+- **Need from the Architect:** Architect review on the daily approval card in #revenue.
+- **Next:** Next pair in rotation: Indore · hospitals.
+
+
