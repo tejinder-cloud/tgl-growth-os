@@ -1,0 +1,1251 @@
+{
+  "brand": {
+    "name": "Wisdom Classes Amritsar",
+    "primaryDomain": "wisdomclasses.net",
+    "domains": [
+      "wisdomclasses.net"
+    ],
+    "variants": [
+      "Wisdom Classes Amritsar",
+      "wisdomclasses"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-12-06T05:38:26.475Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "Marshall Institute": 1,
+      "Allen Career Institute": 5,
+      "Aakash Institute": 5,
+      "Veron Institute": 3,
+      "Dronacharya IAS Academy": 2,
+      "IBT Institute": 6,
+      "Bright Academy": 2,
+      "Career Launcher": 6,
+      "Touchstone Educationals": 5,
+      "Grey Matters": 4,
+      "Batra Commerce Classes": 1,
+      "Dashmesh Academy": 5,
+      "KBC International": 4,
+      "BDS Institute of English": 2,
+      "Vidyamandir Classes": 1,
+      "Abhimanu’s IAS Study Group": 2,
+      "Classic IAS Academy": 1,
+      "IBS Coaching Institute": 1,
+      "AAA Bright Academy": 1,
+      "Chanakya IAS Academy": 1,
+      "Lakshya Institute": 1,
+      "FIITJEE": 2,
+      "Cambridge International Academy": 1,
+      "Daffodils English Academy": 1,
+      "ALS IAS": 1,
+      "IMS Learning": 1
+    },
+    "citationDomains": {
+      "centers.aakash.ac.in": 3,
+      "online.gndu.ac.in": 1,
+      "allen.ac.in": 3,
+      "allen.in": 3,
+      "aakash.ac.in": 3,
+      "justdial.com": 9,
+      "veronedu.com": 3,
+      "quora.com": 4,
+      "ibtenglish.in": 4,
+      "gokalki.com": 4,
+      "dashmeshacademy.com": 4,
+      "threebestrated.in": 3,
+      "urbanpro.com": 3,
+      "sulekha.com": 1,
+      "ibsindia.co.in": 1,
+      "classiciasacademy.com": 1,
+      "ibtindia.com": 2,
+      "doshacademy.in": 1,
+      "vdcc-web.vercel.app": 1,
+      "collegedunia.com": 4,
+      "onlinecoaching4u.in": 2,
+      "bdsinstituteofenglish.com": 1,
+      "servicebazzar.com": 1,
+      "youngstardefenceacademy.com": 1,
+      "dictionaryindia.in": 1,
+      "toppersacademy.app": 1,
+      "eecglobal.com": 1,
+      "entrancecoaching.com": 1,
+      "prep.yocket.com": 1,
+      "myexamtrack.com": 1
+    },
+    "totalCostUsd": 0.2506,
+    "totalCostInr": 23.22
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "IBT Institute",
+    "winningCompetitorCount": 6,
+    "topCitationGap": "justdial.com",
+    "formattedText": "Wisdom Classes Amritsar was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name Wisdom Classes Amritsar in any of the 5 questions. IBT Institute was named most often instead, in 6 of 15 answers. The questions where Wisdom Classes Amritsar did worst: \"Best coaching institute in Amritsar\" (0 of 3 assistants named Wisdom Classes Amritsar); \"Top coaching institute near me in Amritsar\" (0 of 3 assistants named Wisdom Classes Amritsar)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Amritsar",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one best institute for every student—it depends on the exam. For NEET/JEE and school-level competitive prep, Dashme..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Amritsar",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "“Best” depends on what you’re preparing for. In Amritsar, Dashmesh Academy is a well-established option for school classes, NEE..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Amritsar has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one clear “best” coaching institute in Amritsar—the right choice depends on the exam. For NEET/JEE and school subje..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Amritsar and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "Coaching fees in Amritsar vary mainly by exam, course length, and whether classes are group or one-to-one . As a rough guide, s..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Amritsar should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one trustworthy choice for every student—it depends on the course or exam . For IELTS/PTE, local listings show KBC..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Amritsar",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "“Best” depends on what you’re preparing for. As a starting point:\n\n- **NEET/JEE:** Compare **Aakash** and **Marshall Institute**; both list these courses in Amritsar. ([centers.aakash.ac.in](https://centers.aakash.ac.in/aakash-institute-amritsar-coaching-center-burj-amritsar-99191/Home?utm_source=openai))\n- **UPSC/Punjab Civil Services:** Check the **GNDU All India Services Pre-Examination Training Centre**, which lists coaching for civil services exams. ([online.gndu.ac.in](https://online.gndu.ac.in/pdf/ias.pdf?utm_source=openai#page=1))\n\nBefore enrolling, attend a demo class and ask for the current batch size, fees, and verifiable results. **Which exam or subject are you looking for?** I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Marshall Institute"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "centers.aakash.ac.in",
+          "url": "https://centers.aakash.ac.in/aakash-institute-amritsar-coaching-center-burj-amritsar-99191/Home?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "online.gndu.ac.in",
+          "url": "https://online.gndu.ac.in/pdf/ias.pdf?utm_source=openai#page=1",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011146
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Amritsar",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "The \"best\" coaching institute in Amritsar depends entirely on the specific exam or subject you are preparing for. The city hosts established institutes across various domains:\n\n---\n\n### 1. Medical & Engineering Entrance (NEET / IIT-JEE)\n* **ALLEN Career Institute** *(Ranjit Avenue)*: Known nationwide for its rigorous test series, study materials, and structured curriculum for both JEE and NEET.\n* **Aakash Institute** *(Mall Road / Ranjit Avenue)*: A strong choice particularly for NEET/medical aspirants, with established doubt-clearing sessions and regular testing.\n* **Veron Institute** *(Rani Ka Bagh)*: A popular local choice offering focused coaching for JEE, NEET, and school board foundations.\n\n---\n\n### 2. Civil Services & State Exams (UPSC / PPSC)\n* **Dronacharya IAS Academy**: Well-regarded for UPSC and Punjab Civil Services (PPSC) preparation, offering dedicated answer-writing sessions and current affairs modules.\n* **Launchpad Education / O2 IAS Academy**: Known for personalized mentorship, small batch sizes, and comprehensive Punjab-specific General Studies coverage.\n\n---\n\n### 3. Banking, SSC & Government Job Exams (IBPS, SBI, SSC CGL)\n* **IBT Institute (Institute of Banking Training)**: Amritsar is home to one of IBT’s flagship branches. It is widely recognized for Bank PO, Clerk, SSC, and Railway exam coaching.\n* **Bright Academy**: A major northern India brand with strong preparation tracks for both central and Punjab state government exams.\n* **Career Launcher (CL)**: Reputed for aptitude development, test prep strategies, and quantitative practice.\n\n---\n\n### 4. English Proficiency & Study Abroad (IELTS / PTE)\n* **Touchstone Educationals** *(Ranjit Avenue)*: An official IDP-partnered institute known for structured speaking and writing labs.\n* **Grey Matters**: Long-standing reputation in Punjab for band-score improvement and intensive practice tests.\n* **IBT English Prep**: Focuses on small batch sizes, personalized feedback on speaking, and daily mock evaluations.\n\n---\n\n### 5. Commerce, CA, and Foundation Classes\n* **Batra Commerce Classes**: A widely known local coaching center for Class 11–12 Commerce and CA/CS Foundation.\n* **Commerce Zone / Aldine (Satellite/Online Centres)**: Suitable for CA Intermediate and Final aspirants seeking national-level faculty access.\n\n---\n\n### Tips Before Enrolling:\n1. **Take 2–3 Demo Classes:** Most reputable institutes offer 2 to 3 days of trial lectures. Observe whether you connect with the faculty's teaching style.\n2. **Batch Size:** Ensure the student-to-teacher ratio is manageable (preferably under 40–50 students for competitive entrance exams).\n3. **Study Material & Doubt Resolution:** Ask specifically how post-class doubts are handled and request to look at their printed/online mock test modules.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Allen Career Institute",
+          "Aakash Institute",
+          "Veron Institute",
+          "Dronacharya IAS Academy",
+          "IBT Institute",
+          "Bright Academy",
+          "Career Launcher",
+          "Touchstone Educationals",
+          "Grey Matters",
+          "Batra Commerce Classes"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "allen.ac.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "allen.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aakash.ac.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "veronedu.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "quora.com",
+          "url": null,
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ibtenglish.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.01986
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Amritsar",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one best institute for every student—it depends on the exam. **For NEET/JEE and school-level competitive prep, Dashmesh Academy is a strong option**; it offers coaching for XI–XII, NEET, JEE and NDA, and has operated since 1996.[2][3]\n\nOther options by goal:\n- **IELTS/PTE:** KBC International, Modentum or BDS Institute of English are among the highly rated local choices.[1]\n- **CAT/CLAT/CUET and other entrance exams:** Career Launcher Amritsar is listed for these exams.[3]\n- **Civil services:** Abhimanus IAS Study Group is a local option in the GNDU/UT Market area.[4]\n\nBefore enrolling, attend a demo class and compare the specific teacher, batch size, recent results, fees and distance—ratings alone don’t establish teaching quality.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Dashmesh Academy",
+          "KBC International",
+          "BDS Institute of English",
+          "Career Launcher"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/amritsar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dashmeshacademy.com",
+          "url": "https://dashmeshacademy.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "threebestrated.in",
+          "url": "https://threebestrated.in/coaching-classes-in-amritsar-pb",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Tutorials/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Coaching-Centers/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Elite-Coaching-Institute-Opposite-Gurunanak-Dev-Hospital-Near-Bright-Land-Junior-School-Gopal-Nagar/0183PX183-X183-140614173009-I5I6_BZDET",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "urbanpro.com",
+          "url": "https://www.urbanpro.com/amritsar/exam-coaching-classes/333171",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Bank-Exam-Tutorials-in-Rattan-Singh-Chowk/nct-10966957",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Veron-Institute-Near-State-Bank-Of-India-Rani-Ka-Bagh/0183PX183-X183-170605204105-S9G6_BZDET",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Tutorials-in-City-Centre/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00234
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Amritsar",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "“Top” depends on what you’re studying for. **If it’s NEET or JEE**, Aakash’s Amritsar centre is at **SCO 9, District Shopping Complex, Block B, Ranjit Avenue**; its listed rating is **4.2/5**. ([centers.aakash.ac.in](https://centers.aakash.ac.in/aakash-institute-amritsar-coaching-center-burj-amritsar-99191/Home?utm_source=openai))\n\nWhat course or exam are you looking for—and which area of Amritsar are you in? I can narrow it down to nearby options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "centers.aakash.ac.in",
+          "url": "https://centers.aakash.ac.in/aakash-institute-amritsar-coaching-center-burj-amritsar-99191/Home?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011511
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Amritsar",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Amritsar has several top coaching institutes, mostly concentrated in educational hubs like **Ranjit Avenue (District Shopping Complex)**, **Court Road/Mall Road**, and **Rani Ka Bagh**.\n\nThe leading institutes categorized by field of study include:\n\n---\n\n### 1. Medical (NEET) & Engineering (JEE Mains & Advanced)\n* **ALLEN Career Institute** *(Ranjit Avenue)* – Known nationwide for its competitive curriculum, rigorous test series, and strong track record in both JEE and NEET.\n* **Aakash Institute** *(District Shopping Complex, Ranjit Avenue)* – Top choice for NEET-UG aspirants with structured study materials, mock exams, and disciplined test prep.\n* **Vidyamandir Classes (VMC)** *(Ranjit Avenue)* – Popular for JEE preparation with a focus on core physics, chemistry, and mathematics fundamentals.\n* **Veron Institute** *(Rani Ka Bagh)* – Reputed local center offering coaching for IIT-JEE, NEET, NTSE, and Olympiads.\n\n---\n\n### 2. Civil Services & State Exams (UPSC / PPSC)\n* **Abhimanu's IAS Study Group** *(Ranjit Avenue)* – One of the most established institutes in Punjab for Civil Services (UPSC) and State PCS (PPSC) preparation.\n* **IBS IAS / IBS Institute** – Known for civil services coaching alongside state administrative exam guidance.\n* **Classic IAS Academy** – Provides foundation and target batches for UPSC Prelims and Mains.\n\n---\n\n### 3. Banking, SSC & Government Jobs (IBPS, SBI, Railways, State Exams)\n* **IBT Institute (Institute of Banking Training)** *(Near Bus Stand / Ranjit Avenue)* – High-rated platform for bank PO/Clerk, SSC CGL/CHSL, and Punjab State Exams.\n* **IBS Coaching Institute** *(Opposite Bus Stand)* – Well-known for bank clerical and PO entrance training with dedicated mock-testing labs.\n* **AAA Bright Academy** – Reliable coaching center for general competition exams and banking.\n\n---\n\n### 4. IELTS, PTE & Study Abroad\n* **Touchstone Educationals** *(Ranjit Avenue)* – One of the largest networks for IELTS/PTE coaching with authorized exam training.\n* **Grey Matters** *(Ranjit Avenue / Green Avenue)* – Highly recognized brand across Punjab for overseas exam prep and spoken English.\n* **IBT English Prep** *(District Shopping Complex)* – Specializes in IELTS Band 7+ prep and flexible doubt-clearing sessions.\n\n---\n\n### Tips Before Enrolling:\n1. **Take a Demo Class:** Most institutes around Ranjit Avenue provide 1–2 free trial sessions to gauge faculty teaching style.\n2. **Batch Size:** Ensure the student-to-teacher ratio allows for one-on-one doubt clearing.\n3. **Location Advantage:** If commuting daily, **Ranjit Avenue** is the most accessible hub with almost all major national and regional brands in one radius.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Allen Career Institute",
+          "Aakash Institute",
+          "Vidyamandir Classes",
+          "Veron Institute",
+          "Abhimanu’s IAS Study Group",
+          "Classic IAS Academy",
+          "IBT Institute",
+          "IBS Coaching Institute",
+          "AAA Bright Academy",
+          "Grey Matters",
+          "Touchstone Educationals"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "aakash.ac.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "allen.ac.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "allen.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "sulekha.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "veronedu.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ibsindia.co.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "classiciasacademy.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ibtindia.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "urbanpro.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "quora.com",
+          "url": null,
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ibtenglish.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "doshacademy.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.047977
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Amritsar",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "“Best” depends on what you’re preparing for. In Amritsar, **Dashmesh Academy** is a well-established option for school classes, NEET, JEE, NDA and competitive exams; it’s on Phatak Road, opposite Khalsa College[2]. For **IELTS/PTE**, KBC International is listed among the city’s top-rated coaching centres[1]. **Career Launcher** on Maqbool Road is another option for CAT/MBA and law entrance preparation[5][9].\n\nShare your **course or exam** and **area/locality** in Amritsar, and I can narrow it down to nearby choices.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Dashmesh Academy",
+          "KBC International",
+          "Career Launcher"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/amritsar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dashmeshacademy.com",
+          "url": "https://dashmeshacademy.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Tutorials/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "vdcc-web.vercel.app",
+          "url": "https://vdcc-web.vercel.app/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "threebestrated.in",
+          "url": "https://threebestrated.in/coaching-classes-in-amritsar-pb",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Institutes/nct-10268288?undefined=",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Coaching-Centers/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "urbanpro.com",
+          "url": "https://www.urbanpro.com/amritsar/exam-coaching-classes/333171",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/amritsar-institutes",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "onlinecoaching4u.in",
+          "url": "https://www.onlinecoaching4u.in/coaching-amritsar",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00208
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Amritsar has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one reliable “best” coaching institute for every exam. **If you mean NEET or JEE, Aakash’s Amritsar centre is a sensible option to compare**, but I wouldn’t call it the clear winner: its own centre page shows a 4.2 rating, while another directory reports 4.9—ratings vary by source, and neither proves better results. ([centers.aakash.ac.in](https://centers.aakash.ac.in/aakash-institute-amritsar-coaching-center-burj-amritsar-99191/Home?utm_source=openai))\n\nWhich exam are you preparing for—**NEET, JEE, UPSC/Punjab PCS, IELTS, or something else**—and what level are you at? I can narrow it down to relevant Amritsar options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "centers.aakash.ac.in",
+          "url": "https://centers.aakash.ac.in/aakash-institute-amritsar-coaching-center-burj-amritsar-99191/Home?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021546
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Amritsar has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because the \"best\" coaching institute depends directly on what you are preparing for, here are the top-rated institutes in Amritsar with verified track records broken down by exam category:\n\n---\n\n### 1. Medical & Engineering Entrance (NEET / IIT-JEE)\n* **Aakash Institute (Ranjit Avenue):** \n  * **Strengths:** Known for structured study material, test series (AIATS), and top NEET results. It holds the highest volume of positive reviews in the city for medical aspirants.\n* **ALLEN Career Institute (Ranjit Avenue):**\n  * **Strengths:** Established Kota-style curriculum, strong faculty bench, and disciplined testing for both JEE (Main & Advanced) and NEET. \n* **Dashmesh Academy (Near Khalsa College):**\n  * **Strengths:** One of Amritsar’s oldest and most respected local institutes, popular for personalized attention, school foundation batches, and consistent selections.\n\n---\n\n### 2. IELTS / PTE & English Language (Study Abroad)\n* **Touchstone Educationals (Ranjit Avenue):**\n  * **Strengths:** Widely regarded as one of the most consistent institutes for high band scores (7.0+). They follow standardized curricula and regular mock tests.\n* **BDS Institute of English:**\n  * **Strengths:** Highly rated in local reviews, especially for writing and speaking module feedback and small batch attention.\n* **Grey Matters / Target 9:**\n  * **Strengths:** Experienced trainers with proven score improvements for PTE and computer-delivered IELTS.\n\n---\n\n### 3. Civil Services (UPSC / Punjab PCS)\n* **Chanakya IAS Academy (Ranjit Avenue):**\n  * **Strengths:** Solid national reputation with structured GS foundation programs, test series, and guest lectures from serving civil servants.\n* **Abhimanu’s IAS Study Group:**\n  * **Strengths:** One of the most specialized institutes in the Punjab/North India region, especially effective for Punjab Civil Services (PCS) combined with UPSC prep.\n\n---\n\n### 4. Management & Law (CAT / CLAT / Aptitude)\n* **Career Launcher (Maqbool Road / Anand Avenue):**\n  * **Strengths:** Stands out as the best-reviewed center for CAT, CLAT, IPMAT, and B-school GD/PI preparation, backed by national percentile toppers and adaptive mock exams.\n\n---\n\n### 5. Banking, SSC & Government Job Exams\n* **IBT Institute (Institute of Banking Training):**\n  * **Strengths:** Specialized preparation for Bank PO/Clerk, SSC CGL/CHSL, and state government jobs, known for short-cut maths tricks and daily speed tests.\n\n---\n\n### Key Tips Before Enrolling:\n1. **Verify Local Results:** For national franchises (like Aakash, Allen, or Chanakya), ask specifically for selections from the **Amritsar center**, rather than their pan-India marketing flyers.\n2. **Attend 2–3 Demo Classes:** Faculty quality can vary year to year; sit in on live lectures to evaluate batch size, classroom acoustics, and teaching pace.\n3. **Check Doubt-Clearing Policies:** Ensure the institute provides dedicated 1-on-1 doubt sessions rather than relying solely on large-group lectures.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Aakash Institute",
+          "Allen Career Institute",
+          "Dashmesh Academy",
+          "Touchstone Educationals",
+          "BDS Institute of English",
+          "Grey Matters",
+          "Chanakya IAS Academy",
+          "Abhimanu’s IAS Study Group",
+          "Career Launcher",
+          "IBT Institute"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "collegedunia.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aakash.ac.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "allen.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dashmeshacademy.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "quora.com",
+          "url": null,
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "quora.com",
+          "url": null,
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bdsinstituteofenglish.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ibtenglish.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "quora.com",
+          "url": null,
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "quora.com",
+          "url": null,
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "servicebazzar.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.062189
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Amritsar has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one clear “best” coaching institute in Amritsar—the right choice depends on the exam. **For NEET/JEE and school subjects, Dashmesh Academy is a reasonable shortlist candidate**, with 387 reviews reported on its site, but that alone doesn’t verify its results.[2] **For defence exams such as NDA, AISSEE, RMS, or RIMC, Young Star Defence Academy reports a 4.9 Google rating from 412+ reviews and substantial selection totals**; verify the figures and ask for recent, exam-specific results before enrolling.[3]\n\nFor IELTS/PTE, local listings put **KBC International** among the highest-rated centres, at 5.0 from 491 reviews in an October 2026 ranking.[1] Ratings and result claims can be self-reported or change, so compare recent reviews, ask to see verifiable results for your specific exam, and attend a demo class. **Which exam are you preparing for?**",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Dashmesh Academy",
+          "KBC International"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/amritsar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dashmeshacademy.com",
+          "url": "https://dashmeshacademy.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youngstardefenceacademy.com",
+          "url": "https://youngstardefenceacademy.com/courses/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dictionaryindia.in",
+          "url": "https://dictionaryindia.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Tuitions/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Coaching-Centers/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "toppersacademy.app",
+          "url": "https://toppersacademy.app/best-iit-jee-coaching-in-amritsar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "eecglobal.com",
+          "url": "https://eecglobal.com/ielts-coaching/amritsar",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Institutes/nct-10268288/page-2",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Educational-Institutions/nct-10180449/page-2",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00254
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Amritsar and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "It depends on **what you’re preparing for**. For **JEE/NEET**, published listings put Amritsar course fees roughly here:\n\n- **Lakshya Institute:** ₹30,000–₹70,000  \n- **Aakash:** ₹60,000–₹1.5 lakh  \n- **FIITJEE:** ₹85,000–₹2 lakh  \n\nThese are indicative listing prices—not confirmed quotes—so ask each centre for the **full fee for your class and course**, including books, tests and any extra charges. ([entrancecoaching.com](https://www.entrancecoaching.com/coaching-in/amritsar?utm_source=openai))\n\n**Which is worth it?** Don’t choose just by brand or the highest fee. Attend a demo class and compare the actual teachers, batch size, doubt-solving, test schedule and support if you fall behind. I can’t fairly name a single best option without knowing your exam and class.\n\nIf you mean **IELTS**, local listings show a much lower ballpark—about **₹3,000–₹21,000**, depending on the centre and course. ([prep.yocket.com](https://prep.yocket.com/ielts/best-ielts-coaching-in-amritsar?utm_source=openai))\n\nWhich course are you looking for—**JEE, NEET, IELTS, UPSC, or school tuition**—and what class/year are you in?",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Lakshya Institute",
+          "FIITJEE"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "entrancecoaching.com",
+          "url": "https://www.entrancecoaching.com/coaching-in/amritsar?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "prep.yocket.com",
+          "url": "https://prep.yocket.com/ielts/best-ielts-coaching-in-amritsar?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011645
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Amritsar and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because “coaching institute” covers several different fields, the cost in Amritsar varies significantly depending on the exam you are targeting. Most major coaching centers are clustered in **Ranjit Avenue**, **Rani Ka Bagh**, and around **Court Road / Bus Stand**. \n\nThe cost breakdowns, top institutes, and recommendations for what is genuinely worth it vary across the main categories:\n\n---\n\n### 1. Medical (NEET) & Engineering (IIT-JEE)\n* **Average Cost:**\n  * **Class 11 & 12 (1–2 Year Classroom Course):** ₹1,20,000 – ₹1,65,000 per year.\n  * **Dropper / Repeater Batch:** ₹90,000 – ₹1,40,000.\n  * **Local/Mid-tier Centers (e.g., Veron):** ₹80,000 – ₹95,000.\n* **Top Institutes:**\n  * **Allen Career Institute** (Ranjit Avenue, D-Block)\n  * **Aakash Institute** (Ranjit Avenue)\n  * **FIITJEE** (Ranjit Avenue – primarily JEE)\n* **Which one is worth it?**\n  * **For NEET:** **Allen** and **Aakash** are the clear leaders in Amritsar. Both offer high-standard test series with national benchmarking, structured doubt counters, and experienced faculties. \n  * **For JEE:** **Allen** is generally preferred locally for peer competition and balanced coverage of Main + Advanced. \n  * *Money-saving tip:* Never pay full price upfront; take their scholarship entrance tests (like **TALLENTEX** or **ANTHE**), which commonly waive 20% to 70% of tuition fees.\n\n---\n\n### 2. IELTS / PTE & Study Abroad English Prep\n* **Average Cost:**\n  * **Per Month:** ₹7,000 – ₹12,000.\n  * **Comprehensive Package (2–3 Months):** ₹15,000 – ₹25,000.\n* **Top Institutes:**\n  * **Touchstone Educationals** (Ranjit Avenue / Green Avenue)\n  * **Grey Matters** (Ranjit Avenue)\n  * **IBT English Prep**\n* **Which one is worth it?**\n  * **Touchstone** and **Grey Matters** are generally the most reliable for structured writing evaluations and full mock test environments. \n  * If you need intense spoken English grammar prep before attempting IELTS mock tests, **IBT English** provides affordable, hands-on batch setups.\n\n---\n\n### 3. Banking, SSC, Railways & Punjab State Exams (Patwari, Police)\n* **Average Cost:**\n  * **Short Crash Courses (2–3 Months):** ₹10,000 – ₹15,000.\n  * **Foundation / Lifetime Membership Courses (6–12 Months):** ₹16,000 – ₹25,000.\n* **Top Institutes:**\n  * **IBT Institute** (near Bus Stand / Medical Enclave)\n  * **Veron Institute** (Rani Ka Bagh)\n* **Which one is worth it?**\n  * **IBT Amritsar** is widely considered the best value-for-money option for SSC and Banking in this region due to its daily speed-test labs, updated question banks, and dedicated faculty for quantitative aptitude.\n\n---\n\n### 4. UPSC & Punjab Civil Services (PCS)\n* **Average Cost:**\n  * **GS Foundation (Prelims + Mains, 1 Year):** ₹75,000 – ₹1,40,000.\n* **Top Institutes:**\n  * **Abhimanu IAS**\n  * **Dronacharya IAS Academy**\n* **Which one is worth it?**\n  * For state-level civil services (PCS), **Abhimanu** has a strong track record across Punjab. However, for pure UPSC CSE, many local toppers prefer enrolling in hybrid/online programs from national Delhi-based institutes (such as VisionIAS or ForumIAS) while studying in local reading libraries in Amritsar, as Amritsar’s local UPSC faculty pool is limited compared to Delhi or Chandigarh.\n\n---\n\n### Key Advice Before Enrolling\n1. **Insist on a 2-Day Demo:** Reputed institutes will allow you to sit in a live class before paying a non-refundable deposit.\n2. **Check the Current Batch Teachers:** Large corporate brand names sometimes experience faculty turnover midway through the academic session. Ask senior students currently enrolled in the branch whether the core faculty members are permanent or visiting.\n3. **Location/Commute:** Traffic around Ranjit Avenue and Court Road can be congested during peak morning and evening hours. Choose a center that does not consume more than 30–40 minutes of your daily travel time.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Allen Career Institute",
+          "Aakash Institute",
+          "FIITJEE",
+          "Touchstone Educationals",
+          "Grey Matters",
+          "IBT Institute",
+          "Veron Institute",
+          "Dronacharya IAS Academy"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "collegedunia.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "veronedu.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "quora.com",
+          "url": null,
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ibtenglish.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ibtindia.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.037165
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Amritsar and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "Coaching fees in Amritsar vary mainly by **exam, course length, and whether classes are group or one-to-one**. As a rough guide, school tuition is listed around **₹2,500–₹6,000 per subject per month**; specialist or competitive-exam courses can cost much more. For example, listings show a two-year JEE course around **₹1.5–₹3.75 lakh**, while CAT full courses are roughly **₹70,000–₹94,000**.[1][3][8][9]\n\n**Which is worth it depends on what you’re preparing for:**\n- **School subjects:** Start with a local tutor or small batch; compare the monthly fee, class size, and whether tests and doubt-clearing are included.[1]\n- **JEE/NEET:** Compare the local branches of **Aakash, Allen, and Dashmesh Academy** in person. Listings show substantial fee differences, so don’t choose by brand or rating alone—ask to see the actual batch schedule, teacher assignment, and full fee breakdown.[8][9]\n- **CAT:** **Career Launcher** is a reasonable option to shortlist for a structured programme; compare it with local alternatives and ask how much teaching is specifically CAT-focused.[3]\n\nBefore paying, attend a demo class, speak to current students, confirm refund/transfer terms in writing, and check whether materials, mock tests, and taxes are included. **Tell me the exam or class level and your budget**, and I can narrow this to a more useful shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Dashmesh Academy",
+          "Career Launcher"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Coaching-Centers/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Tutorials/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "onlinecoaching4u.in",
+          "url": "https://www.onlinecoaching4u.in/top-10-cat-coaching-institutes-amritsar-2026",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "myexamtrack.com",
+          "url": "https://www.myexamtrack.com/blog/top-10-ipmat-coaching-in-amritsar",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Tutorials-For-IIT-Jam/nct-11192334",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Tutorials-for-ITI-Entrance/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Institutes/nct-10268288/page-7",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/punjab-institutes",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/jee-main-institutes-in-punjab",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Training-Centres/nct-11003170",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00278
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Amritsar should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "It depends on **what you’re preparing for**—NEET/JEE, IELTS, UPSC, banking, or something else. There isn’t one Amritsar institute I’d recommend for every course.\n\nIf you mean **NEET or JEE**, start by comparing the local **ALLEN and Aakash** branches; both list those programs in Amritsar, but that alone doesn’t prove which branch or batch is better for you. ([allen.ac.in](https://www.allen.ac.in/Amritsar/?utm_source=openai))\n\nBefore paying, take a demo class and ask who will teach your batch, how large it is, and for **recent results from students who actually studied at that branch**. Check the fee/refund terms in writing, too.\n\nTell me **the exam/course and your class or level**, and I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "allen.ac.in",
+          "url": "https://www.allen.ac.in/Amritsar/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011192
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Amritsar should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because the best coaching institute depends heavily on the exam or subject you are preparing for, here are the most trusted and established coaching institutes in Amritsar across the major categories:\n\n---\n\n### 1. Medical (NEET) & Engineering (IIT-JEE)\n* **Aakash Institute (Ranjit Avenue / Mall Road):** The most popular and well-established option in Amritsar for NEET and JEE. Known for structured study material, regular test series, and experienced faculty.\n* **Allen Career Institute:** A strong competitor for both NEET and JEE, offering rigorous test series and disciplined classroom environments.\n* **Motion Education / Resonance:** Good alternatives for engineering aspirants seeking focused batch environments.\n\n### 2. Study Abroad & English Proficiency (IELTS / PTE / Spoken English)\nAmritsar has hundreds of immigration institutes, but the most established and reputable for language training include:\n* **Touchstone Educationals (Ranjit Avenue):** One of the largest and most reliable chains across Punjab for IELTS and PTE prep, known for certified IDP/British Council trainers.\n* **Cambridge International Academy:** Reputed for individualized attention, mock tests, and visa consultation.\n* **Gray Matters:** Well-known for consistent scoring and structured module practice.\n* **Daffodils English Academy:** Popular for foundational grammar and spoken English paired with IELTS.\n\n### 3. Government Exams (Banking, SSC, Railways, State Exams)\n* **IBT Institute (Near Bus Stand):** Highly rated for Bank PO/Clerk, SSC CGL/CHSL, and Punjab state exams. Offers good computer lab facilities, speed-test portals, and comprehensive material.\n* **Bright Academy:** A respected Punjab-wide institute with a strong track record for state-level recruitments and banking exams.\n* **Race Institute / Career Power (Adda247):** Good options for national-level competitive exam test prep.\n\n### 4. Civil Services (UPSC / PPSC)\n* **ALS IAS:** Good option for UPSC preparation using national-level satellite classes combined with local mentor support.\n* **Dronacharya IAS / Chanakya IAS:** Well-known local centers for state civil services (PPSC) and UPSC foundation courses.\n\n### 5. Management & Law Entrance (CAT, CLAT, IPMAT)\n* **Career Launcher (Ranjit Avenue):** The top choice in Amritsar for CLAT, CAT, and BBA/IPMAT entrance preparation, offering national-level mock percentiles and GD/PI preparation.\n* **IMS Learning:** Another reliable name for MBA (CAT/XAT) and law test preparation.\n\n---\n\n### 5 Checks Before Paying Fees\nNo matter which institute you choose, follow these steps before committing:\n1. **Take 2–3 Demo Classes:** Never pay full tuition after just a counseling session. Sit in real classroom batches to see teaching quality.\n2. **Check Current Faculty:** Confirm whether the teachers taking the demo classes will actually teach your regular batch (faculty turnover can be high).\n3. **Ask About Doubt-Clearing Support:** Ask current students how doubts are resolved outside of lecture hours.\n4. **Batch Size:** Ensure the student-to-teacher ratio is manageable (ideally under 30–40 for aptitude/IELTS; under 60–70 for JEE/NEET).\n5. **Fee Breakdown & Refund Terms:** Read the fine print regarding study material costs, GST, and refund policies.\n\n***\n\n**Which specific exam or subject are you planning to prepare for?** Let me know, and I can give you a more focused recommendation and compare specific centers.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Aakash Institute",
+          "Allen Career Institute",
+          "Touchstone Educationals",
+          "Cambridge International Academy",
+          "Daffodils English Academy",
+          "IBT Institute",
+          "Bright Academy",
+          "ALS IAS",
+          "Career Launcher",
+          "IMS Learning"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.00429
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Amritsar should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one trustworthy choice for every student—it depends on the **course or exam**. For IELTS/PTE, local listings show KBC International, Achievers Villa, and Modentum with high ratings and substantial review counts; for broader tutorials and competitive exams, Nexgen Academy and IBT Institute are among the listed options.[1][2][4]\n\nTreat ratings as a shortlist, not proof. Before paying, attend a demo, speak with current students, check the exact teacher and batch size, and get fees, refund terms, and promised results in writing. Tell me which course you need—such as IELTS, NEET, JEE, UPSC, or school tuition—and I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "KBC International",
+          "IBT Institute"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/amritsar/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Tutorials/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "threebestrated.in",
+          "url": "https://threebestrated.in/coaching-classes-in-amritsar-pb",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Institutes/nct-10268288?undefined=",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Anysol-Institute-Near-Indian-Public-School-Inside-Street-Near-Sareen-Medical-Store-Gumtala-Chowk/0183PX183-X183-161104234535-S1U6_BZDET",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Tutorials-in-City-Centre/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Coaching-Centers/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Educational-Institutions/nct-10180449/page-2",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Ixora-Academy-Near-Distt-Shopping-Complex-Ranjit-Avenue/0183PX183-X183-131005121449-C8P4_BZDET",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Amritsar/Abhyaas-Institute-Of-Learning-Opposite-Manav-Public-School-Anand-Avenue/0183PX183-X183-230221164623-Z5Q3_BZDET",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00229
+    }
+  ]
+}
