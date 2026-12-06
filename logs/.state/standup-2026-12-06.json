@@ -2,5 +2,15 @@
   "date": "2026-12-06",
   "posted": false,
   "standupTs": "1796473800.977169",
-  "channel": "C0ASF13879Q"
+  "channel": "C0ASF13879Q",
+  "compiledAt": "2026-12-06T12:20:22.710Z",
+  "digestText": "Good evening. Brief for Sun 6 Dec.\n*Outreach:* 10 emails sent today, 0 replies. 39 businesses are in a sequence, 3 paused. Daily limit tomorrow: 10.\n*Money:* 0 audit requests, 0 calls booked, 0 proposals, 0 retainers, ₹0 invoiced. Today's spend was ₹301.\n*Needs you:*\n1. @prospect-researcher is at 81% of its daily cost cap; decide whether to raise it before it stops → today's remaining runs finish without a stop.\n2. @outreach-sequencer has stopped at 101% of its daily cost cap; raise the cap in config/agents.yaml or let it resume tomorrow → its paused work restarts.\nThat is the Daily Standup Digest for 2026-12-06, compiled at 17:50 IST.",
+  "synthesis": {
+    "model": "claude-sonnet-5-5",
+    "inputTokens": 4977,
+    "outputTokens": 762,
+    "totalCostUsd": 0.0264,
+    "costLine": "Standup compilation: 4977 input, 762 output (claude-sonnet-5-5) · Cost: $0.0264 USD"
+  },
+  "source": "cron"
 }
