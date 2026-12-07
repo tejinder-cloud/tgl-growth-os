@@ -1,0 +1,975 @@
+{
+  "brand": {
+    "name": "iNsight Classes",
+    "primaryDomain": "insightclasses.com",
+    "domains": [
+      "insightclasses.com"
+    ],
+    "variants": [
+      "iNsight Classes",
+      "insightclasses"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-12-07T05:30:01.129Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "ALLEN Career Institute": 5,
+      "Aakash Institute": 5,
+      "Gravity Classes": 6,
+      "FIITJEE": 3,
+      "New Light Institute": 2,
+      "Dhyeya IAS": 5,
+      "Drishti IAS": 5,
+      "Vaid’s ICS": 2,
+      "GS World / Vision IAS": 1,
+      "Mahendra’s Educational Pvt. Ltd": 3,
+      "KD Campus": 4,
+      "Career Power / Adda247": 1,
+      "IMS Lucknow": 3,
+      "T.I.M.E": 5,
+      "Career Launcher": 6,
+      "CLAT Possible": 5,
+      "LegalEdge": 5,
+      "Chahal Academy / Shubhra Ranjan IAS": 1,
+      "Physics Wallah": 3,
+      "PW Vidyapeeth": 2,
+      "Vision IAS": 2,
+      "Centurion Defence Academy": 1,
+      "FundaMakers": 1,
+      "Career Point": 2
+    },
+    "citationDomains": {
+      "centers.aakash.ac.in": 1,
+      "gokalki.com": 3,
+      "business.google.com": 3,
+      "instiwise.com": 2,
+      "upseva.in": 2,
+      "justdial.com": 6,
+      "threebestrated.in": 1,
+      "stalwartcareers.com": 1,
+      "srichaitanyaacademy.net": 1,
+      "collegedunia.com": 5,
+      "academycheck.com": 3,
+      "careerlauncher.com": 1,
+      "addressguru.in": 1,
+      "merithub.com": 1,
+      "quora.com": 1,
+      "gravityclasses.org": 1,
+      "geeksforgeeks.org": 1,
+      "allen.ac.in": 1,
+      "interlude.in": 2,
+      "coachingclassesnearme.com": 2,
+      "entrancecoaching.com": 1,
+      "upscresources.com": 1,
+      "gurukulgalaxy.com": 1,
+      "notesly.in": 1
+    },
+    "totalCostUsd": 0.1144,
+    "totalCostInr": 10.6
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "Gravity Classes",
+    "winningCompetitorCount": 6,
+    "topCitationGap": "justdial.com",
+    "formattedText": "iNsight Classes was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name iNsight Classes in any of the 5 questions. Gravity Classes was named most often instead, in 6 of 15 answers. The questions where iNsight Classes did worst: \"Best coaching institute in Lucknow\" (0 of 3 assistants named iNsight Classes); \"Top coaching institute near me in Lucknow\" (0 of 3 assistants named iNsight Classes)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Lucknow",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one best coaching institute for every goal. For JEE/NEET , Quantum Coaching Institute, Aakash, and S-Orbit are amon..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Lucknow",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "“Best” depends on what you’re preparing for. In Lucknow, Career Launcher is a relevant option for CAT, CLAT, IPMAT, and CUET; i..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Lucknow has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one clear “best” coaching institute in Lucknow—the right choice depends on the exam and subject. For JEE-focused ph..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Lucknow and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "Coaching fees in Lucknow vary a lot by exam and course. For JEE classroom coaching , a reasonable guide is about ₹80,000–₹1.8 l..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Lucknow should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one coaching institute in Lucknow that’s trustworthy for every student—it depends on the exam and subject . For JEE..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Lucknow",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one “best” coaching institute for every student—it depends on the exam. **Aakash has a Lucknow centre for NEET and JEE**, while **CSMP IAS offers UPSC and UPPSC coaching**. ([centers.aakash.ac.in](https://centers.aakash.ac.in/aakash-institute-indra-nagar-lucknow-coaching-center-indira-nagar-lucknow-386461/Home?utm_source=openai))\n\nWhich exam are you preparing for—**JEE, NEET, UPSC/UPPSC, SSC, banking, or something else**? I can suggest a more relevant shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "centers.aakash.ac.in",
+          "url": "https://centers.aakash.ac.in/aakash-institute-indra-nagar-lucknow-coaching-center-indira-nagar-lucknow-386461/Home?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021069
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Lucknow",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because Lucknow is a major educational hub, the \"best\" coaching institute depends entirely on the **competitive exam** or **stream** you are targeting. The primary coaching hubs in the city are **Hazratganj, Aliganj, and Gomti Nagar**.\n\nHere are the top-rated coaching institutes in Lucknow categorized by examination:\n\n---\n\n### 1. Medical (NEET) & Engineering (IIT-JEE)\n* **Allen Career Institute** *(Hazratganj, Gomti Nagar)*: Highly structured curriculum, national-level test series, and strong past track record for both NEET and JEE.\n* **Aakash Institute** *(Hazratganj, Aliganj, Gomti Nagar)*: Especially renowned for NEET/medical preparation with extensive study materials and regular testing.\n* **Gravity Classes** *(Hazratganj, Aliganj)*: A popular local favorite with experienced faculty tailored for high-ranking JEE Advanced and NEET aspirants.\n* **FIITJEE** *(Gomti Nagar, Aliganj)*: Renowned primarily for rigorous IIT-JEE (Advanced) coaching and concept-building.\n* **New Light Institute** *(Hazratganj, Kakadeo/Aliganj)*: Long-standing regional reputation for NEET and pre-medical biology preparation.\n\n---\n\n### 2. Civil Services (UPSC & UPPSC)\n* **Dhyeya IAS** *(Aliganj, Gomti Nagar)*: One of the oldest and most trusted institutes in Lucknow for both UPSC and UPPSC (state PCS), offering batches in English and Hindi.\n* **Drishti IAS** *(Aliganj)*: Premier choice for Hindi-medium aspirants, with an expanding English-medium wing and excellent study modules/answer-writing programs.\n* **Vaid’s ICS** *(Aliganj)*: Known for personalized mentoring, optional subject guidance, and interview guidance programs.\n* **GS World / Vision IAS (Test Centre/Off-campus)**: Ideal for comprehensive general studies test series and contemporary current affairs analysis.\n\n---\n\n### 3. Banking, SSC, & Railways (Government Exams)\n* **Mahendra’s Educational Pvt. Ltd.** *(Hazratganj, Alambagh, Aliganj)*: Headquartered in Lucknow; one of India's biggest networks for Bank PO/Clerk, SSC CGL/CHSL, and Railway exams.\n* **KD Campus** *(Hazratganj)*: Popular for SSC preparation with a strong focus on English and Quantitative Aptitude.\n* **Career Power / Adda247**: Strong online-offline hybrid test series and sectional practice.\n\n---\n\n### 4. Management Entrances (CAT / XAT / CMAT)\n* **IMS Lucknow** *(Hazratganj, Aliganj)*: Strong mentorship, GD/PI training, and comprehensive percentile-boosting modules for CAT/XAT.\n* **T.I.M.E.** *(Hazratganj, Gomti Nagar)*: Known for its All India Mock CAT (AIMCAT) series and quant/DI pedagogy.\n* **Career Launcher (CL)** *(Hazratganj)*: Good faculty support and structured personality development programs.\n\n---\n\n### 5. Law Entrances (CLAT / AILET)\n* **Clat Possible** *(Hazratganj)*: Founded in Lucknow, it is one of the premier names nationally for CLAT and NLU preparation.\n* **LegalEdge** *(Hazratganj)*: Excellent mock test series, legal reasoning modules, and current affairs capsules.\n* **Career Launcher (LST)**: Well-structured curriculum and extensive practice material for law aspirants.\n\n---\n\n### How to Choose the Right One for You:\n1. **Take Demo Classes:** Most institutes in Hazratganj and Aliganj provide 2–3 free trial lectures; use them to assess faculty teaching styles.\n2. **Batch Size:** Ensure the student-to-teacher ratio allows for one-on-one doubt clearing.\n3. **Location & Commute:** Daily travel fatigue can hurt study routines; choose a branch accessible via the Lucknow Metro (e.g., Hazratganj or IT Chauraha/Vishwavidyalaya stations).",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "ALLEN Career Institute",
+          "Aakash Institute",
+          "Gravity Classes",
+          "FIITJEE",
+          "New Light Institute",
+          "Dhyeya IAS",
+          "Drishti IAS",
+          "Vaid’s ICS",
+          "GS World / Vision IAS",
+          "Mahendra’s Educational Pvt. Ltd",
+          "KD Campus",
+          "Career Power / Adda247",
+          "IMS Lucknow",
+          "T.I.M.E",
+          "Career Launcher",
+          "CLAT Possible",
+          "LegalEdge"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.005622
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best coaching institute in Lucknow",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one best coaching institute for every goal. **For JEE/NEET**, Quantum Coaching Institute, Aakash, and S-Orbit are among the Lucknow options highlighted in recent local rankings; **for defence exams**, Cosmos Defence Academy is highly rated; and **for CAT/IPMAT/CUET**, Stalwart Career Institute offers focused preparation.[1][7][9]\n\nIf you mean general school subjects, Vinay Physics is the highest-rated centre in one citywide Google-review roundup, though that ranking reflects reviews—not necessarily teaching outcomes or fit for your class.[1]\n\nBefore enrolling, attend a demo class and compare the specific faculty, batch size, fees, test schedule, doubt support, commute, and recent results. Which exam or subject are you preparing for?",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/lucknow/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "business.google.com",
+          "url": "https://business.google.com/v/_/013186562173203298544/69b8/_/rev/",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "instiwise.com",
+          "url": "https://instiwise.com/best-coaching-in-lucknow",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "business.google.com",
+          "url": "https://business.google.com/v/_/013186562173203298544/69b8/_?",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "upseva.in",
+          "url": "https://upseva.in/coaching/lucknow/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Lucknow/Coaching-Institutes/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "threebestrated.in",
+          "url": "https://threebestrated.in/neet-coaching-in-lucknow-up",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Lucknow/Coaching-Centres/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "stalwartcareers.com",
+          "url": "https://www.stalwartcareers.com/centers/lucknow/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "srichaitanyaacademy.net",
+          "url": "https://srichaitanyaacademy.net/centres/sri-chaitanya-lucknow-coaching-centre",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00198
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Lucknow",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "What are you preparing for—**JEE, NEET, UPSC, SSC, banking, or something else**? And which part of Lucknow are you near (for example, **Aliganj, Hazratganj, Gomti Nagar, or Indira Nagar**)? I can suggest nearby options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [],
+      "costUsd": 0.000527
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Lucknow",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because the \"best\" coaching institute depends on the exam or field you are preparing for, here is a categorized guide to the **top-rated coaching institutes in Lucknow**, along with the city’s major coaching hubs:\n\n---\n\n### 1. Engineering (IIT-JEE) & Medical (NEET)\n* **Allen Career Institute**\n  * *Known for:* Strong national curriculum, rigorous testing, excellent NEET & JEE faculty.\n  * *Key Locations:* Hazratganj, Aliganj.\n* **Aakash Institute**\n  * *Known for:* Consistently high results in NEET/medical entrance, alongside strong JEE foundation courses.\n  * *Key Locations:* Hazratganj, Alambagh, Aliganj, Gomti Nagar.\n* **FIITJEE**\n  * *Known for:* Advanced problem-solving and rigorous JEE Advanced preparation.\n  * *Key Locations:* Gomti Nagar, Hazratganj.\n* **Gravity Classes**\n  * *Known for:* One of Lucknow’s most reputed homegrown institutes for JEE and NEET with personalized mentoring.\n  * *Key Locations:* Hazratganj, Aliganj.\n\n---\n\n### 2. Civil Services (UPSC & UPPSC)\n* **Drishti IAS**\n  * *Known for:* Comprehensive Hindi & English medium coverage, renowned study material, and current affairs guidance.\n  * *Key Location:* Aliganj.\n* **Dhyeya IAS**\n  * *Known for:* Long-standing track record for both UPSC and UPPSC exams, particularly strong in state-specific syllabus.\n  * *Key Locations:* Aliganj, Gomti Nagar.\n* **Chahal Academy / Shubhra Ranjan IAS**\n  * *Known for:* Structured foundation batches and specialized optional subjects (e.g., PSIR).\n  * *Key Locations:* Hazratganj, Aliganj.\n\n---\n\n### 3. Banking, SSC, Railways & State Govt. Exams\n* **Mahendra’s Educational Pvt. Ltd.**\n  * *Known for:* One of the largest national networks for Bank PO/Clerk and SSC CGL preparation (headquartered in Lucknow).\n  * *Key Locations:* Kapoorthala (Aliganj), Alambagh, Hazratganj.\n* **KD Campus / Paramount Coaching**\n  * *Known for:* SSC, UP Police, and state-level competitive exams.\n  * *Key Location:* Kapoorthala (Aliganj).\n\n---\n\n### 4. MBA Entrances (CAT, XAT, NMAT, SNAP)\n* **T.I.M.E. (Triumphant Institute of Management Education)**\n  * *Known for:* Proven AIMCAT mock test series and strong Quant/DILR faculty.\n  * *Key Locations:* Hazratganj, Aliganj.\n* **IMS Lucknow**\n  * *Known for:* Personalized mentoring, small batch sizes, and comprehensive GD/PI preparation.\n  * *Key Location:* Hazratganj.\n* **Career Launcher**\n  * *Known for:* High-quality mock tests and structured preparation modules.\n  * *Key Location:* Hazratganj.\n\n---\n\n### 5. Law Entrances (CLAT, AILET)\n* **Clat Possible**\n  * *Known for:* Founded and headquartered in Lucknow; one of India's top institutes for law school prep.\n  * *Key Locations:* Hazratganj, Kapoorthala.\n* **Law Prep Tutorial / LegalEdge**\n  * *Known for:* Comprehensive test series, legal reasoning practice, and GK capsules.\n  * *Key Location:* Hazratganj.\n\n---\n\n### Major Coaching Hubs in Lucknow:\nIf you want to visit multiple centers in one trip, head to these major education corridors:\n1. **Hazratganj / Ashok Marg:** Best for CAT, CLAT, IIT-JEE/NEET, and national brand branches.\n2. **Kapoorthala / Aliganj:** The epicenter for UPSC, UPPSC, and SSC/Banking exams.\n3. **Alambagh & Gomti Nagar:** Convenient secondary hubs for NEET, JEE, and foundation batches.\n\n---\n\n**Tip:** If you let me know **which exam or subject** you are targeting and **which area of Lucknow** is closest to you, I can provide a more tailored recommendation with fees, batch timings, and faculty reviews.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "ALLEN Career Institute",
+          "Aakash Institute",
+          "FIITJEE",
+          "Gravity Classes",
+          "Drishti IAS",
+          "Dhyeya IAS",
+          "Chahal Academy / Shubhra Ranjan IAS",
+          "Mahendra’s Educational Pvt. Ltd",
+          "KD Campus",
+          "T.I.M.E",
+          "IMS Lucknow",
+          "Career Launcher",
+          "CLAT Possible",
+          "LegalEdge"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.006051
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top coaching institute near me in Lucknow",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "“Best” depends on what you’re preparing for. In Lucknow, **Career Launcher** is a relevant option for CAT, CLAT, IPMAT, and CUET; its Kapoorthala branch is listed near Modern Bookshop.[1][8] For school subjects, JEE, or NEET, options vary by subject and neighbourhood—tell me your **course/exam and area or PIN code**, and I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Career Launcher"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "instiwise.com",
+          "url": "https://instiwise.com/lucknow/coaching",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/lucknow-institutes",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Lucknow/Educational-Institutions/nct-10180449",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "academycheck.com",
+          "url": "https://academycheck.com/coaching/list/lucknow",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Lucknow/Coaching-Institutes/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Lucknow/Training-Centers/nct-11003170",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Lucknow/Institutes/nct-10268288",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "careerlauncher.com",
+          "url": "https://www.careerlauncher.com/lucknow/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Lucknow/Coaching-Centres/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "addressguru.in",
+          "url": "https://www.addressguru.in/Coaching-Institute/Lucknow/MQ==",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00231
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Lucknow has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "Which exam are you preparing for—**UPSC, NEET, JEE, SSC, banking, or something else**? The institutes with the strongest reviews and results in Lucknow differ by exam.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [],
+      "costUsd": 0.000514
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Lucknow has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because coaching institutes specialize in specific competitive exams, the \"best\" institute in Lucknow depends entirely on the field of study. \n\nThe institutes in Lucknow with the strongest track records for **student reviews, faculty quality, and exam selections** across each major category include:\n\n---\n\n### 1. IIT-JEE & NEET (Engineering & Medical)\n* **Gravity Classes (Hazratganj, Aliganj):** One of the most established homegrown institutes in Lucknow. It consistently produces top city/state ranks in JEE Advanced and NEET and is known for rigorous test series and accessible faculty.\n* **ALLEN Career Institute (Hazratganj, Gomti Nagar):** Highly recommended for structured national curricula, exhaustive study material, and robust mock testing systems.\n* **Aakash Institute:** Particularly dominant for NEET preparation with high ratings for its medical test series (AIATS) and NCERT-focused approach.\n* **Physics Wallah (PW Vidyapeeth - Hazratganj, Aliganj, Gomti Nagar):** Very popular for cost-effective coaching, modern tech-enabled classrooms, and high student satisfaction reviews.\n\n---\n\n### 2. UPSC & UPPSC (Civil Services)\n* **Dhyeya IAS (Aliganj, Gomti Nagar):** Historically Lucknow’s most trusted institute for civil services, particularly UPPSC (state PCS) and bilingual/Hindi medium UPSC preparation.\n* **Drishti IAS (Aliganj):** Holds stellar reviews for study resources, mentorship programs, and strong coverage of general studies and current affairs.\n* **Vision IAS (Aliganj):** Known for students focusing primarily on the central UPSC CSE, offering high-standard test series and value-add material.\n\n---\n\n### 3. CAT & Management Entrances (MBA)\n* **T.I.M.E. (Mahanagar, Gomti Nagar, Alambagh):** Rated among the top CAT coaching centers in Lucknow. Known for its AIMCAT series, GD/PI preparation, and consistent IIM calls.\n* **Career Launcher (Hazratganj):** Known for personalized mentoring, smaller batch sizes, and quantitative aptitude guidance.\n\n---\n\n### 4. CLAT & Law Entrances\n* **Clat Possible (Hazratganj):** Founded in Lucknow, it is one of the most reputable law entrance coaching institutes nationally, consistently producing top ranks in CLAT and AILET.\n* **LegalEdge (Hazratganj):** High student reviews for focused test modules, current legal affairs coaching, and strong mock test analysis.\n\n---\n\n### 5. Defence Exams (NDA, CDS, AFCAT, SSB)\n* **Centurion Defence Academy (LDA Colony, Alambagh):** Renowned across North India for defence written exams and SSB interview training, featuring dedicated obstacle grounds and ex-officer assessors.\n\n---\n\n### 6. SSC, Banking & Government Jobs\n* **Mahendra’s (Kapoorthala / Mahanagar):** Headquartered in Lucknow, it is the city's legacy name for Bank PO, Clerk, and SSC CGL preparation, with extensive speed-test software and study modules.\n\n---\n\n### Summary Advice:\n* **For IIT/NEET:** Compare **Gravity** (strong local faculty connection) with **ALLEN/Aakash** (national mock rank benchmarking).\n* **For Civil Services:** **Dhyeya** or **Drishti** (Aliganj coaching hub).\n* **For MBA/Law:** **T.I.M.E.** (CAT) or **Clat Possible** (Law).\n\n*Tip: Always take 1–2 demo classes and speak with current students in the batch, as faculty allocations can vary between different centers of the same brand.*",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Gravity Classes",
+          "ALLEN Career Institute",
+          "Aakash Institute",
+          "Physics Wallah",
+          "PW Vidyapeeth",
+          "Dhyeya IAS",
+          "Drishti IAS",
+          "Vision IAS",
+          "T.I.M.E",
+          "Career Launcher",
+          "CLAT Possible",
+          "LegalEdge",
+          "Centurion Defence Academy"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "merithub.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "quora.com",
+          "url": null,
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gravityclasses.org",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "geeksforgeeks.org",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "allen.ac.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.034949
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which coaching institute in Lucknow has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one clear “best” coaching institute in Lucknow—the right choice depends on the exam and subject. **For JEE-focused physics coaching, Vinay Physics stands out for reviews**, with a reported 5.0 rating from over 1,400 Google reviews; that rating reflects student feedback, not necessarily independently verified exam outcomes.[2]\n\nFor **JEE/NEET**, Gravity Classes reports strong recent selection numbers, while Aakash and Resonance are also frequently recommended; published results may be institute-reported and aren’t directly comparable.[4][5][6] Before enrolling, check results for the specific Lucknow branch and batch, meet the teachers, and compare demo classes, batch size, fees, and doubt support.[5]",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Gravity Classes"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "business.google.com",
+          "url": "https://business.google.com/v/_/013186562173203298544/69b8/_/rev/",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/lucknow/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "upseva.in",
+          "url": "https://upseva.in/coaching/lucknow/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "interlude.in",
+          "url": "https://interlude.in/best-iit-jee-coaching-in-lucknow/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/jee-advanced-institutes-in-lucknow",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "coachingclassesnearme.com",
+          "url": "https://www.coachingclassesnearme.com/post/jee-coaching-in-lucknow",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Lucknow/Coaching-Centres/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/institute/8346-vidya-ashram-career-institute-lucknow",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/institute/8980-pathshala-institute-lucknow",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Lucknow/Coaching-Institutes/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00209
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Lucknow and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "**It depends heavily on the exam.** As a rough Lucknow classroom-coaching budget, expect around:\n\n| Exam | Typical fee ballpark |\n|---|---:|\n| JEE/NEET | ₹65,000–₹1.5 lakh for some one-year courses; longer or premium programs can cost more. A Lucknow Resonance listing gives a broad ₹65,000–₹1.35 lakh range, depending on program. ([entrancecoaching.com](https://www.entrancecoaching.com/coaching/resonance-lucknow-branch-1904?utm_source=openai)) |\n| UPSC | About ₹80,000–₹2.1 lakh for a foundation course, depending on institute and course structure. For example, Aakar IAS lists ₹82,600 including GST for a 13–14 month course; Vision IAS lists ₹1.15 lakh and ₹1.5 lakh options. ([upscresources.com](https://upscresources.com/coaching/lucknow?utm_source=openai)) |\n| CAT, SSC or banking | Fees vary a lot by course length and whether mocks, materials and interview support are included—get a current written quote before comparing. |\n\n**Which is worth it?** Don’t choose on the brand name or advertised results alone. Attend a demo at the *specific Lucknow branch* and check who will actually teach your batch, batch size, doubt support, test feedback, and what the fee includes. Ask for the **total payable amount**, including GST and materials.\n\nIf you mean **UPSC**, Aakar is the lower-priced option in the published examples; Vision costs more, so it’s worth considering only if its teaching, course format and support suit you better. That’s a price comparison, not a claim that one has better results.\n\nTell me **which exam, your class/year, and your budget**, and I can narrow this down to a more useful shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Vision IAS"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "entrancecoaching.com",
+          "url": "https://www.entrancecoaching.com/coaching/resonance-lucknow-branch-1904?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "upscresources.com",
+          "url": "https://upscresources.com/coaching/lucknow?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021967
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Lucknow and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "The cost of a coaching institute in Lucknow varies widely depending on the **specific competitive exam** you are preparing for. The primary coaching hubs in Lucknow are **Hazratganj, Aliganj (Kapoorthala), and Gomti Nagar**.\n\n---\n\n### 1. NEET & IIT-JEE (Medical & Engineering)\n* **Average Cost:** ₹90,000 to ₹1,80,000 per year (can drop significantly via scholarship tests).\n* **Which ones are worth it:**\n  * **Allen Career Institute (Hazratganj / Gomti Nagar):** Strong national curriculum, disciplined testing system, and excellent study material for both JEE and NEET.\n  * **Aakash Institute:** Historically the gold standard for **NEET** in North India with rigorous test series (AIATS).\n  * **Gravity Classes (Local powerhouse):** Highly regarded locally for IIT-JEE advanced coaching; known for strong individual faculty attention.\n  * **New Light Institute (Kakadeo style / Lucknow):** Very popular for low-cost, intensive NEET test series and revision batches.\n* **Pro-tip:** Never pay the sticker price. Take their admission/scholarship tests (e.g., TALLENTEX, ANTHE) to get 30% to 90% off tuition.\n\n---\n\n### 2. UPSC / UPPSC (Civil Services)\n* **Average Cost:** ₹80,000 to ₹1,60,000 for a 1-year GS Foundation batch; ₹30,000 to ₹50,000 for an Optional subject.\n* **Which ones are worth it:**\n  * **Drishti IAS (Aliganj):** Top choice, especially if preparing in Hindi medium or looking for modern infrastructure, mentorship labs, and structured test series.\n  * **Dhyeya IAS (Aliganj / Gomti Nagar):** One of the oldest and most trusted names in Lucknow for both UPSC and UPPSC (State PCS). Strong faculty base.\n  * **Vaid’s ICS:** Respected specifically for state service orientation and anthropology/sociology optionals.\n\n---\n\n### 3. CLAT & Law Entrances\n* **Average Cost:** ₹50,000 to ₹1,10,000 depending on whether it is a crash course or a 1–2 year foundation.\n* **Which ones are worth it:**\n  * **Clat Possible (Hazratganj):** Founded in Lucknow, it is one of the top CLAT institutes nationally. Excellent mentors and peer group.\n  * **LegalEdge / Career Launcher (LST):** Strong mocks, exhaustive current affairs modules, and consistent top-100 national ranks.\n\n---\n\n### 4. CAT / MBA Entrances\n* **Average Cost:** ₹45,000 to ₹85,000 for a full season.\n* **Which ones are worth it:**\n  * **T.I.M.E. (Hazratganj / Aliganj):** Renowned for its AIMCAT mock test series and comprehensive quant/DILR modules.\n  * **FundaMakers (Hazratganj / Aliganj):** A very popular local choice in Lucknow known for smaller batch sizes, accessible mentors, and strong doubt-solving.\n  * **Career Launcher / IMS:** Great test series and strong GD/PI preparation support.\n\n---\n\n### 5. SSC, Banking & One-Day Exams\n* **Average Cost:** ₹12,000 to ₹35,000 for a 6 to 9-month batch.\n* **Which ones are worth it:**\n  * **Mahendra’s (Headquartered in Lucknow):** One of the largest networks for bank PO/clerk and SSC exams with budget-friendly fees and extensive speed-test portals.\n  * **KD Campus / Paramount:** Known for specialized English and reasoning faculty targeting SSC CGL.\n\n---\n\n### How to Decide if an Institute is \"Worth It\":\n1. **Demo Classes:** Attend 2–3 live classes of the *exact batch* you will be joining, not just a lecture by a star guest faculty.\n2. **Batch Size:** Avoid batches with more than 100–120 students unless it is purely for GS/lecture-style learning; doubt clearance becomes impossible in overcrowded rooms.\n3. **Library & Study Culture:** In areas like Aliganj and Kapoorthala, institutes that offer dedicated reading rooms/study libraries add immense value.\n\n***\n\n**Which specific exam are you preparing for?** Let me know, and I can give you the exact fee schedule, batch timings, and best branch location for that stream.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "ALLEN Career Institute",
+          "Aakash Institute",
+          "Gravity Classes",
+          "New Light Institute",
+          "Drishti IAS",
+          "Dhyeya IAS",
+          "Vaid’s ICS",
+          "CLAT Possible",
+          "LegalEdge",
+          "Career Launcher",
+          "T.I.M.E",
+          "FundaMakers",
+          "KD Campus"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.006657
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a coaching institute cost in Lucknow and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "Coaching fees in Lucknow vary a lot by exam and course. For **JEE classroom coaching**, a reasonable guide is about **₹80,000–₹1.8 lakh per year**; premium or integrated programs can cost more. NEET coaching is broadly **₹30,000–₹2.1 lakh per year**, depending on the institute and program.[2][4][8]\n\n**Which is worth it?** If you mean JEE, compare **Allen or Resonance** for a structured, competitive program; **Career Point** for a potentially more personal, mid-priced option; and **Matrix or PCM Academy** if value and smaller-scale local coaching matter most. Published fee estimates differ, so treat these as shortlisting options—not a definitive ranking.[2][6]\n\nBefore paying, visit the specific branch and ask for the **all-in fee**, batch size, who teaches your classes, doubt-support arrangements, test schedule, and refund policy. Take a demo class and speak with current students; the best choice depends on your exam, level, budget, and commute.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Career Point"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Lucknow/Institutes/nct-10268288",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "interlude.in",
+          "url": "https://interlude.in/best-iit-jee-coaching-in-lucknow/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "academycheck.com",
+          "url": "https://academycheck.com/blog/top-10-state-pcs-coaching-centres-in-lucknow",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "coachingclassesnearme.com",
+          "url": "https://www.coachingclassesnearme.com/post/neet-coaching-in-lucknow",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Lucknow/Educational-Institutions/nct-10180449",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gurukulgalaxy.com",
+          "url": "https://gurukulgalaxy.com/blog/best-11-coaching-institutes-in-lucknow-for-jee-main-advanced-iits-nits-fees-results-reviews-admission-guide/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Lucknow/Coaching-Centres/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "coachingclassesnearme.com",
+          "url": "https://www.coachingclassesnearme.com/post/jee-coaching-in-lucknow",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "notesly.in",
+          "url": "https://www.notesly.in/article/top-iit-jee-coaching-centers-in-lucknowrankings-fees-and-success-stories",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/jee-main-institutes-in-lucknow",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00176
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Lucknow should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "Which exam or subject are you looking to prepare for—UPSC, JEE/NEET, CAT, SSC/banking, or something else? If you share your area in Lucknow and budget, I can help compare options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [],
+      "costUsd": 0.000524
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Lucknow should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because \"trust\" in a coaching institute depends entirely on the **exam you are targeting**, here is a breakdown of the most reputable, established coaching institutes in Lucknow categorized by domain:\n\n---\n\n### 1. IIT-JEE & NEET (Medical / Engineering)\n*   **Allen Career Institute** *(Hazratganj, Gomti Nagar, Alambagh)*: Excellent pan-India study material, highly disciplined testing system, and strong faculty stability.\n*   **Gravity Classes** *(Hazratganj, Gomti Nagar)*: One of Lucknow’s most trusted homegrown institutes, especially for JEE Advanced, with a consistent local top-ranker record.\n*   **Aakash Institute** *(Hazratganj, Aliganj, Gomti Nagar)*: The national benchmark for NEET (Medical), known for comprehensive biology/chemistry prep and structured test series.\n*   **PW Vidyapeeth (Physics Wallah)**: Highly popular for affordable offline classroom programs, suitable if budget is a major constraint.\n\n---\n\n### 2. UPSC & UPPSC (Civil Services)\n*   **Dhyeya IAS** *(Aliganj, Gomti Nagar)*: Longest-running credibility in UP, especially dominant for UPPSC (State PCS) and UPSC Hindi/Bilingual batches.\n*   **Drishti IAS** *(Aliganj)*: A top choice for UPSC preparation, offering excellent classroom infrastructure, mentorship, and study material (strongest in Hindi medium, rapidly expanding in English).\n*   **GS World / Vajirao & Reddy**: Good track records for General Studies modules and answer-writing programs.\n\n---\n\n### 3. CLAT & Law Entrances\n*   **CLAT Possible** *(Hazratganj, Gomti Nagar)*: Originated in Lucknow and remains the most reputable law-prep brand in the city with national rankers.\n*   **LegalEdge by Toprankers** *(Hazratganj)*: Known for tough mock tests, current affairs analysis, and structured legal reasoning prep.\n*   **Career Launcher (LST)**: Reliable national curriculum and test analytics.\n\n---\n\n### 4. CAT & Management Entrances\n*   **T.I.M.E.** *(Hazratganj, Aliganj)*: The most trusted name for CAT test series (AIMCAT) and Quant/DILR prep.\n*   **IMS Lucknow** *(Hazratganj, Gomti Nagar)*: Known for personalized mentorship, GD/PI prep, and consistent percentile results.\n\n---\n\n### 5. SSC, Banking & One-Day Government Exams\n*   **Mahendra’s Educational Pvt. Ltd.** *(Multiple branches)*: Headquartered in Lucknow; one of the oldest and most reliable networks for Bank PO/Clerk and SSC CGL.\n*   **KD Campus / Paramount**: Strong for SSC-focused preparation, particularly English and Maths.\n\n---\n\n### How to Verify Trust Before Paying Fees:\n1. **Insist on Demo Classes:** Don’t rely only on the orientation seminar. Attend 2–3 actual classes of the ongoing batch to judge the teaching pace.\n2. **Talk to Current Students:** Stand outside the centre during class changeover and ask 2–3 students about faculty stability (whether teachers leave mid-session).\n3. **Check Faculty Roster:** Verify whether the star faculty advertised on hoardings actually teaches the regular batches or just visits occasionally.\n4. **Clarify Refund & Batch Size:** Reliable institutes have transparent refund policies and cap their batches reasonably (under 80–100 students for personal attention).\n\n***\n\n**Which exam or course are you planning to prepare for?** Sharing your target year, preferred medium (Hindi/English), or nearby locality (Hazratganj, Aliganj, Gomti Nagar) will help narrow down the best option.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "ALLEN Career Institute",
+          "Gravity Classes",
+          "Aakash Institute",
+          "PW Vidyapeeth",
+          "Physics Wallah",
+          "Dhyeya IAS",
+          "Drishti IAS",
+          "CLAT Possible",
+          "LegalEdge",
+          "Career Launcher",
+          "T.I.M.E",
+          "IMS Lucknow",
+          "Mahendra’s Educational Pvt. Ltd",
+          "KD Campus"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.005935
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which coaching institute in Lucknow should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one coaching institute in Lucknow that’s trustworthy for every student—it depends on the **exam and subject**. For **JEE**, Aakash, Physics Wallah, Career Point, Resonance, FIITJEE, and Pathshala are among the options listed in a 2026 comparison; for **UPPCS/State PCS**, Vaids ICS, GS Forum, and IAS NEXT are listed as contenders.[10][5]\n\nBefore paying, visit a demo class and verify the **actual teacher for your batch, batch size, doubt support, recent results, full fees, and refund terms**. Don’t choose on star ratings alone: directories show high ratings for many Lucknow institutes, but ratings don’t establish teaching quality or results.[6][8]\n\nTell me which exam or class you’re preparing for, plus your preferred area and budget, and I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Physics Wallah",
+          "Career Point",
+          "FIITJEE"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/coaching-centres/lucknow/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Lucknow/Institutes/nct-10268288",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Lucknow/Educational-Institutions/nct-10180449",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "business.google.com",
+          "url": "https://business.google.com/v/_/013186562173203298544/69b8/_/lp/2674787438718463341/",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "academycheck.com",
+          "url": "https://academycheck.com/blog/top-10-state-pcs-coaching-centres-in-lucknow",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Lucknow/Coaching-Centres/nct-10502492",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Lucknow/Aakash-Institute-Above-Sbi-Bank-Kapoorthala/0522PX522-X522-250123230935-M1H8_BZDET",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Lucknow/Educational-Institutes/nct-10180445/page-2",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "business.google.com",
+          "url": "https://business.google.com/v/_/013186562173203298544/69b8/_/lp/3468263310187722201/",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "collegedunia.com",
+          "url": "https://collegedunia.com/coaching/jee-advanced-institutes-in-lucknow",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00243
+    }
+  ]
+}
