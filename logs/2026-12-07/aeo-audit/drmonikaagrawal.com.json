@@ -1,0 +1,1251 @@
+{
+  "brand": {
+    "name": "Dr Monika Agrawal",
+    "primaryDomain": "drmonikaagrawal.com",
+    "domains": [
+      "drmonikaagrawal.com"
+    ],
+    "variants": [
+      "Dr Monika Agrawal",
+      "drmonikaagrawal"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-12-07T04:03:07.378Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "Nowrosjee Wadia Maternity Hospital": 2,
+      "FertilTree International Fertility Centre": 3,
+      "Bloom IVF Centre": 3,
+      "Kokilaben Dhirubhai Ambani Hospital": 4,
+      "Mumbai Fertility Clinic & IVF Centre": 2,
+      "Corion Fertility Clinic": 1,
+      "Rotunda Fertility Clinic": 1,
+      "Nova IVF Fertility": 5,
+      "Indira IVF": 5,
+      "Birla Fertility & IVF": 2,
+      "Cloudnine Fertility": 2,
+      "ART Fertility Clinics": 3,
+      "Jaslok Hospital & Research Centre": 1,
+      "Shree IVF Clinic": 2,
+      "Dr L H Hiranandani Hospital": 1,
+      "Apollo Fertility": 2,
+      "Progenesis": 4,
+      "Gaudium IVF": 1,
+      "Saraogi Hospital / IRIS IVF": 1,
+      "P. D. Hinduja Hospital": 1
+    },
+    "citationDomains": {
+      "qai.org.in": 2,
+      "fertilitynetwork.in": 1,
+      "jillahospital.com": 1,
+      "fertiltree.com": 8,
+      "wombivf.com": 2,
+      "nanditapalshetkar.com": 3,
+      "kokilabenhospital.com": 3,
+      "drjatinshah.com": 3,
+      "corionfertilityclinic.com": 1,
+      "indiraivf.com": 3,
+      "gaudiumivfcentre.com": 2,
+      "cloudninefertility.com": 1,
+      "bloomivf.com": 4,
+      "pregawish.com": 5,
+      "birlafertility.com": 2,
+      "saraogihospital.com": 4,
+      "healthfinder.in": 4,
+      "iswaryafertility.com": 3,
+      "avisaivf.com": 1,
+      "bestmumbai.in": 4,
+      "registry.artsurrogacy.gov.in": 2,
+      "ivfclinicsmumbai.com": 2,
+      "youtube.com": 3,
+      "nanavatimaxhospital.org": 1,
+      "progenesisivf.com": 2,
+      "indiatimes.com": 1,
+      "reddit.com": 1,
+      "medigence.com": 1,
+      "ivf-clinics-india.com": 1,
+      "ortil.com": 1,
+      "mirofertility.com": 3,
+      "ankoorfertilityclinicmumbai.com": 1,
+      "magicpin.in": 1,
+      "apollofertility.com": 1,
+      "drnaliniguptaivf.com": 1,
+      "ovu.com": 1,
+      "vaidam.com": 1,
+      "sheivf.com": 1,
+      "suryahospitals.com": 2,
+      "oneworldfertility.com": 1,
+      "parentvibes.in": 1,
+      "ivftreatmentcost.in": 1,
+      "zoifertility.com": 1,
+      "ivftips4u.com": 2,
+      "artsurrogacy.gov.in": 1,
+      "ivffinder.com": 1
+    },
+    "totalCostUsd": 0.2559,
+    "totalCostInr": 23.72
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "Nova IVF Fertility",
+    "winningCompetitorCount": 5,
+    "topCitationGap": "fertiltree.com",
+    "formattedText": "Dr Monika Agrawal was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name Dr Monika Agrawal in any of the 5 questions. Nova IVF Fertility was named most often instead, in 5 of 15 answers. The questions where Dr Monika Agrawal did worst: \"Best IVF centre in Mumbai\" (0 of 3 assistants named Dr Monika Agrawal); \"Top IVF centre near me in Mumbai\" (0 of 3 assistants named Dr Monika Agrawal)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best IVF centre in Mumbai",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you want one established option to start with, consider Jaslok–FertilTree International Fertility Centre . It has a long-run..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top IVF centre near me in Mumbai",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "A strong option depends on your suburb. Jaslok–FertilTree in South Mumbai is a well-established choice; Progenesis has centres..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which IVF centre in Mumbai has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t a reliable, independent “best” IVF centre for everyone. FertilTree at Jaslok is a reasonable place to shortlist: it..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a IVF centre cost in Mumbai and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "In Mumbai, budget about ₹2–3 lakh for one fresh IVF cycle using your own eggs and sperm; a more complete cycle with medicines a..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which IVF centre in Mumbai should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one IVF centre that’s right for everyone. Shortlist two or three nearby clinics, then choose based on verifiable cl..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best IVF centre in Mumbai",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one objectively “best” IVF centre for everyone. **Nowrosjee Wadia Maternity Hospital** is a sensible place to start comparing: its IVF centre is listed in the ART accreditation directory, with accreditation valid through **July 30, 2027**. ([qai.org.in](https://qai.org.in/service/cahsc/?utm_source=openai))\n\nYou could also compare it with hospital-based fertility programs such as **Jaslok, Lilavati, or Kokilaben**, but I can’t verify a reliable head-to-head ranking or comparable success rates for these centres. ([fertilitynetwork.in](https://www.fertilitynetwork.in/mumbai/ivf-centers?utm_source=openai))\n\nBefore choosing, ask each centre for:\n- Its **age-specific live-birth rate**—not just pregnancy rate—and how it calculates it.\n- Confirmation that the **specific branch** is registered for IVF/ICSI.\n- The treating doctor, embryology-lab arrangements, full itemised costs, and what happens if a cycle is cancelled.\n\nIf you tell me your **Mumbai area**, age range, and whether this is a first IVF attempt, I can help narrow the options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Nowrosjee Wadia Maternity Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "qai.org.in",
+          "url": "https://qai.org.in/service/cahsc/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fertilitynetwork.in",
+          "url": "https://www.fertilitynetwork.in/mumbai/ivf-centers?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.02167
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best IVF centre in Mumbai",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Choosing the “best” IVF centre depends on your specific medical profile (such as age, prior IVF failures, low ovarian reserve, or male factor infertility), budget, and location. However, Mumbai is home to some of India’s most renowned fertility specialists and advanced embryology labs.\n\n---\n\n### 1. Renowned Hospital-Affiliated Centres\n*Best if you have underlying medical conditions, require multi-specialty care, or have high-risk pregnancy concerns.*\n\n* **FertilTree International Fertility Centre (Jaslok Hospital, Pedder Road)**\n  * **Lead Specialist:** Dr. Firuza Parikh\n  * **Why it stands out:** Dr. Parikh is a pioneer of IVF in India. Jaslok has one of the country's most advanced embryology and genetics laboratories, frequently handling complex cases, older couples, and recurrent implantation failures.\n* **Bloom IVF Centre (Lilavati Hospital, Bandra West)**\n  * **Lead Specialists:** Dr. Hrishikesh Pai & Dr. Nandita Palshetkar\n  * **Why it stands out:** One of the most established fertility chains in India, operating out of Lilavati Hospital. Known for advanced techniques such as IMSI, assisted laser hatching, and Preimplantation Genetic Testing (PGT).\n* **Kokilaben Dhirubhai Ambani Hospital (Andheri West)**\n  * **Why it stands out:** Offers a full-fledged Department of Reproductive Medicine with tertiary-care hospital backup, making it ideal if you need cross-consultation with endocrinologists, hematologists, or cardiologists.\n\n---\n\n### 2. Standalone Specialty Clinics\n*Best for personalized doctor-led care, where the senior consultant oversees all key steps personally.*\n\n* **Mumbai Fertility Clinic & IVF Centre (Grant Road / Charni Road)**\n  * **Lead Specialist:** Dr. Jatin P. Shah\n  * **Why it stands out:** Dr. Jatin Shah is often referred to as an \"IVF Guru\" and is known for personally handling consultations, egg retrievals, and embryo transfers. Highly sought after for patients with previous failed cycles.\n* **Corion Fertility Clinic (Andheri West)**\n  * **Lead Specialist:** Dr. Kaushal Kadam\n  * **Why it stands out:** Excellent laboratory standards, strong focus on transparency, and wide experience treating both domestic and international patients.\n* **Rotunda Fertility Clinic (Bandra West)**\n  * **Why it stands out:** One of Mumbai’s oldest dedicated reproductive clinics, known for ethical practices and handling donor and surrogacy programs within legal frameworks.\n\n---\n\n### 3. Dedicated Fertility Chains\n*Best for standardized protocols, modern technology, multiple city locations, and structured financing.*\n\n* **Nova IVF Fertility (Chembur & Andheri)**\n  * **Why it stands out:** Backed by national standards, rigorous embryology protocols, and transparent reporting. Good for couples looking for modern infrastructure in the eastern and western suburbs.\n* **Indira IVF (Dadar, Borivali, Ghatkopar, Thane, Vashi)**\n  * **Why it stands out:** One of India’s largest fertility networks. Known for high procedural volume, affordability, and regular access to standardized ART technologies like closed working chambers and electronic witnessing systems.\n* **Birla Fertility & IVF / Cloudnine Fertility (Various locations)**\n  * **Why it stands out:** Focuses heavily on patient experience, comprehensive preconception counselling, and integrated maternity services.\n\n---\n\n### How to Choose the Right Centre for You\n\n1. **Inquire About the Lab & Embryologist:** A clinic's success largely depends on the embryologist and the quality of the laboratory (air quality, incubator types, cleanroom class).\n2. **Doctor Involvement:** Clarify whether your primary specialist will perform the egg retrieval and embryo transfer personally, or if duty doctors take over.\n3. **Transparent Pricing:** Request a complete cost breakdown upfront. Clarify whether costs include stimulation medications, ICSI, blastocyst culture, freezing (vitrification), and subsequent frozen embryo transfers (FET).\n4. **Second Opinion:** Before committing to a multi-cycle package, book an initial consultation with 2–3 specialists to see whose approach and communication style you feel most comfortable with.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FertilTree International Fertility Centre",
+          "Bloom IVF Centre",
+          "Kokilaben Dhirubhai Ambani Hospital",
+          "Mumbai Fertility Clinic & IVF Centre",
+          "Corion Fertility Clinic",
+          "Rotunda Fertility Clinic",
+          "Nova IVF Fertility",
+          "Indira IVF",
+          "Birla Fertility & IVF",
+          "Cloudnine Fertility"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "jillahospital.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fertiltree.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "wombivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nanditapalshetkar.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "kokilabenhospital.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drjatinshah.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "corionfertilityclinic.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiraivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gaudiumivfcentre.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "cloudninefertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.03464
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best IVF centre in Mumbai",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you want one established option to start with, consider **Jaslok–FertilTree International Fertility Centre**. It has a long-running IVF program and reports strong outcomes, but those figures are clinic-reported—not an independent guarantee of your chances.[2][8]\n\nAlso compare **Saraogi Hospital & IRIS IVF**, which reports a Times Health Survey 2026 ranking of #2 in Mumbai, and **Birla Fertility & IVF** in Prabhadevi.[4][5]\n\nBefore choosing, ask each clinic for **live-birth rates for patients in your age group**, what the quoted price includes, and whether the same specialist and embryology team will manage your cycle. Success rates vary substantially with age and diagnosis, so there is no single “best” centre for everyone.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FertilTree International Fertility Centre",
+          "Birla Fertility & IVF"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "bloomivf.com",
+          "url": "https://www.bloomivf.com/blog/best-ivf-centres-in-mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fertiltree.com",
+          "url": "https://fertiltree.com/ivf-centre-in-mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "pregawish.com",
+          "url": "https://www.pregawish.com/collections/best-ivf-centres-mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "birlafertility.com",
+          "url": "https://birlafertility.com/mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "saraogihospital.com",
+          "url": "https://saraogihospital.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/mumbai/ivf-centres/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "iswaryafertility.com",
+          "url": "https://www.iswaryafertility.com/ivf-centers/maharashtra/mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fertiltree.com",
+          "url": "https://fertiltree.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "avisaivf.com",
+          "url": "https://www.avisaivf.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bestmumbai.in",
+          "url": "https://bestmumbai.in/ivf-centre/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00168
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top IVF centre near me in Mumbai",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "“Best” depends on your diagnosis and where you are in Mumbai. A few established options to compare by area are:\n\n- **South Mumbai:** Jaslok Hospital, Peddar Road  \n- **Powai:** Hiranandani Hospital’s Centre for Human Reproduction  \n- **Kurla/BKC side:** ART Fertility Clinics, Kurla  \n- **Ghatkopar:** Janam Fertility  \n- **Western suburbs:** Saraogi Hospital & Iris IVF, Malad; Indira IVF has centres listed in Bhandup and Borivali  \n\nThese are **options, not a definitive ranking**. The government’s National ART & Surrogacy Registry lists several Mumbai clinics, including Jaslok, Hiranandani, Janam, Saraogi and Indira IVF. Before booking, check that the **specific branch** is registered and ask about the doctor, embryology lab, total costs and age-specific **live-birth rates per cycle started**—not just a headline “success rate.” ([registry.artsurrogacy.gov.in](https://registry.artsurrogacy.gov.in/clinic/list?type=register-surrogacy&utm_source=openai))\n\nTell me your **neighbourhood or nearest station** (and whether you prefer a hospital or a dedicated fertility clinic), and I can narrow this to the closest choices.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "ART Fertility Clinics",
+          "Indira IVF"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "registry.artsurrogacy.gov.in",
+          "url": "https://registry.artsurrogacy.gov.in/clinic/list?type=register-surrogacy&utm_source=openai",
+          "channelType": "reference",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021617
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top IVF centre near me in Mumbai",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because IVF treatment requires frequent monitoring, blood tests, and ultrasound visits, choosing a reputable clinic with easy commute access is often just as important as high clinical success rates.\n\nThe top-rated and most trusted IVF centres across Mumbai are categorized below by region so you can locate the best option closest to you:\n\n---\n\n### **1. South Mumbai & Central Mumbai**\n* **Jaslok Hospital & Research Centre (FertilTree)** – *Pedder Road*\n  * **Lead Specialists:** Dr. Firuza Parikh\n  * **Highlights:** One of India’s pioneer fertility centres with a legacy spanning over three decades. Highly regarded for complex cases, recurrent IVF failures, and advanced genetic screening (PGT/PGS).\n* **Bloom IVF Centre / Lilavati Hospital** – *Bandra West & Chowpatty/Opera House*\n  * **Lead Specialists:** Dr. Hrishikesh Pai, Dr. Nandita Palshetkar\n  * **Highlights:** Nationally recognized pioneers with modern embryology labs, fertility preservation, and egg freezing.\n* **Mumbai Fertility Clinic & IVF Centre** – *Grant Road / Nana Chowk*\n  * **Lead Specialist:** Dr. Jatin P. Shah\n  * **Highlights:** Known for high success rates, particularly for complex male and female infertility cases.\n* **P.D. Hinduja Hospital & Medical Research Centre** – *Mahim*\n  * **Highlights:** Comprehensive hospital-backed IVF unit, ideal for patients who also require multidisciplinary medical care (endocrinology, immunology, cardiology).\n\n---\n\n### **2. Western Suburbs**\n* **Kokilaben Dhirubhai Ambani Hospital** – *Andheri West*\n  * **Highlights:** Cutting-edge infrastructure, Class 10,000 cleanroom IVF labs, and high-tech cryopreservation facilities.\n* **Nova IVF Fertility** – *Andheri East (also at Chembur)*\n  * **Highlights:** High transparency in lab protocols, standardized international fertility care, and advanced ICSI/laser-assisted hatching.\n* **Saraogi Hospital & IRIS IVF Centre** – *Malad West*\n  * **Highlights:** Well-established practice in the western suburbs, known for personalized care and high success in IUI/IVF.\n* **Indira IVF** – *Borivali East & Andheri*\n  * **Highlights:** A popular, high-volume clinic chain known for affordable treatment packages and clear EMI financing plans.\n\n---\n\n### **3. Eastern & Central Suburbs**\n* **Shree IVF Clinic** – *Ghatkopar East*\n  * **Lead Specialist:** Dr. Jay Mehta\n  * **Highlights:** Highly rated for severe endometriosis, recurrent pregnancy loss, advanced laparoscopic surgery, and specialized fertility care.\n* **Nova IVF Fertility** – *Chembur*\n  * **Highlights:** Centrally located for Eastern suburbs/Harbour line residents, offering end-to-end ART (assisted reproductive technology) under one roof.\n* **Dr L H Hiranandani Hospital** – *Powai*\n  * **Highlights:** Trusted tertiary hospital with an ethical fertility department and skilled embryologists.\n\n---\n\n### **4. Navi Mumbai & Thane**\n* **Indira IVF** – *Vashi (Navi Mumbai) & Ghodbunder Road (Thane)*\n  * **Highlights:** Accessible, well-equipped centres offering primary and secondary fertility care without needing to travel into mainland Mumbai.\n* **Apollo Fertility** – *CBD Belapur / Thane*\n  * **Highlights:** Multi-specialty backed setup, strictly monitored protocols, and specialized fertility testing.\n\n---\n\n### **How to Choose the Right Centre for You**\n1. **Full-time Embryology Team:** Ask whether the clinic has an in-house embryologist or relies on visiting specialists. In-house embryologists typically provide better consistency and monitoring of embryo culture.\n2. **Lab Accreditation & Cleanroom Standards:** Look for ISO and ICMR (National ART Registry) accredited centres with high-grade air handling units (AHU) in their labs.\n3. **Transparent Pricing:** Check whether procedures like ICSI, freezing charges, blastocyst culture, and medication are included in the initial estimate or billed separately.\n4. **Commute Convenience:** A single IVF cycle involves 4–6 follicle monitoring scans within a 10–12 day window, so proximity or easy transit reduces treatment stress significantly.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Jaslok Hospital & Research Centre",
+          "Bloom IVF Centre",
+          "Mumbai Fertility Clinic & IVF Centre",
+          "Kokilaben Dhirubhai Ambani Hospital",
+          "Nova IVF Fertility",
+          "Indira IVF",
+          "Shree IVF Clinic",
+          "Dr L H Hiranandani Hospital",
+          "Apollo Fertility"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "fertiltree.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drjatinshah.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "kokilabenhospital.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ivfclinicsmumbai.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.020757
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top IVF centre near me in Mumbai",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "A strong option depends on your suburb. **Jaslok–FertilTree** in South Mumbai is a well-established choice; **Progenesis** has centres across the metro, including Andheri, Ghatkopar, Thane and Vashi; **Saraogi–IRIS** serves areas including Malad, Ghatkopar and Thane.[2][3][9]\n\nFor a quick shortlist:\n- **South Mumbai:** Jaslok–FertilTree, at Jaslok Hospital on Pedder Road.[2]\n- **Western suburbs:** Saraogi–IRIS in Malad, or Progenesis in Andheri.[3][9]\n- **Central/eastern suburbs:** Progenesis in Ghatkopar, or Saraogi–IRIS there.[3][9]\n- **Navi Mumbai:** Progenesis has a Vashi centre.[3]\n\nThere isn’t a reliable universal “best”: compare the specific doctor, treatment plan, transparent total costs, and outcomes for patients in your age and diagnosis group. IVF success figures can’t be compared fairly unless they use the same patient group and report live births per treatment start. Share your **suburb or nearest station** and I can narrow this to the closest options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Progenesis"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "nanavatimaxhospital.org",
+          "url": "https://www.nanavatimaxhospital.org/mumbai/hospital/ivf-treatment-hospital-mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fertiltree.com",
+          "url": "https://fertiltree.com/ivf-centre-in-mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "progenesisivf.com",
+          "url": "https://progenesisivf.com/our-center/mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nanavatimaxhospital.org",
+          "url": "https://www.nanavatimaxhospital.org/mumbai/hospital/in-vitro-fertilization-ivf-hospital-mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bloomivf.com",
+          "url": "https://www.bloomivf.com/fertility-clinics/top-ivf-centre-in-mumbai.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/mumbai/ivf-centres/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "pregawish.com",
+          "url": "https://www.pregawish.com/collections/best-ivf-centres-mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bestmumbai.in",
+          "url": "https://bestmumbai.in/ivf-centre/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "saraogihospital.com",
+          "url": "https://saraogihospital.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "iswaryafertility.com",
+          "url": "https://www.iswaryafertility.com/ivf-centers/maharashtra/mumbai/mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00175
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which IVF centre in Mumbai has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "**Short answer:** If you mean *best-reviewed*, **Ankoor Fertility Clinic, Mothercare Maternity and Surgical Nursing Home, and Vardaan Hospital** look like strong review-based options. One directory’s October 2026 comparison lists all three at **4.9/5**, with roughly **800–900 reviews each**. ([healthfinder.in](https://healthfinder.in/mumbai/ivf-centres/?utm_source=openai))\n\nBut that **doesn’t establish which has the best IVF results**. I couldn’t verify a credible, independently audited, clinic-by-clinic comparison of live-birth outcomes for Mumbai. Online “success rates” can be hard to compare unless they’re broken down by age and treatment type.\n\nBefore choosing, ask each clinic for its **live-birth rate per egg retrieval** for patients in your age group using their own eggs, and whether the figure is cumulative across all transfers from that retrieval. Also check the **specific doctor and branch** you’d be treated by—reviews for a hospital or chain may not reflect that team’s results.\n\nIf you share your age, Mumbai area, and whether you’re looking for IVF with your own eggs or donor eggs, I can help narrow the shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/mumbai/ivf-centres/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021614
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which IVF centre in Mumbai has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "While no single clinic can claim a 100% guarantee—as success rates vary significantly based on female age, ovarian reserve, and specific medical causes—a few IVF centres in Mumbai consistently stand out at the top of national hospital rankings (such as the *Times Health Survey*) and receive the highest patient reviews. \n\nThe most reputable IVF centres in Mumbai, categorized by their distinct strengths, include:\n\n---\n\n### 1. Best for Complex & Recurrent Failure Cases\n* **Jaslok FertilTree International Fertility Centre (Pedder Road / Jaslok Hospital)**\n  * **Lead Doctor:** Dr. Firuza Parikh (one of India's pioneer fertility specialists who introduced ICSI to the country).\n  * **Reputation:** Consistently ranked among the top IVF centres in Mumbai and India. It operates out of a multi-speciality tertiary care hospital, making it the preferred choice for older patients, couples with multiple failed IVF cycles elsewhere, or complex genetic/medical conditions.\n  * **Feedback:** Excellent clinical outcomes, though waiting times can be long due to high patient demand.\n\n* **Bloom IVF Centre (Bandra / Lilavati Hospital & Khar)**\n  * **Lead Doctors:** Dr. Nandita Palshetkar and Dr. Hrishikesh Pai.\n  * **Reputation:** Over three decades of experience, modern embryology labs, and early adoption of technologies like assisted laser hatching and spindle view technology. \n  * **Feedback:** Highly regarded for individualized care and treating complicated cases with a very high success rate.\n\n---\n\n### 2. Best for State-of-the-Art Labs & Science-Backed Protocols\n* **ART Fertility Clinics (Kurla / BKC)**\n  * **Reputation:** Originally branched from IVI Middle East, this clinic brings international laboratory standards, rigorous proprietary embryology protocols, and strict quality control.\n  * **Feedback:** Consistently receives top reviews (often near 4.9/5 stars) for transparency, non-rushed consultations, clear diagnostic breakdowns, and high blastocyst-conversion rates.\n\n* **Nova IVF Fertility (Andheri West, Chembur)**\n  * **Reputation:** One of the most established nationwide fertility networks with NABH-accredited facilities.\n  * **Feedback:** Known for standardized procedures, clear cost transparency, and in-house capabilities for advanced procedures like PGT-A (genetic testing) and ERA.\n\n---\n\n### 3. Highly Rated Standalone & Specialist Clinics\n* **Saraogi Hospital & Iris IVF Centre (Malad West, Andheri)**\n  * **Lead Doctors:** Dr. Mohit Saraogi and team.\n  * **Feedback:** One of the most reviewed and trusted centres in the Western Suburbs, praised for warm bedside manner, patient-first approach, and reasonable treatment pricing.\n\n* **Shree IVF Clinic (Ghatkopar East)**\n  * **Lead Doctor:** Dr. Jay Mehta.\n  * **Feedback:** Exceptional patient reviews, particularly known for treating severe endometriosis, thin endometrium, and patients with poor ovarian reserve who want to try with self-eggs.\n\n---\n\n### 4. Best for High Volume & Budget Considerations\n* **Indira IVF (Bhandup, Borivali, Dadar, Thane, etc.)**\n  * **Reputation:** India’s largest IVF network. Standardized protocols with Closed Working Chambers (clean-room technology).\n  * **Feedback:** Very popular for couples seeking standard IVF at lower, all-inclusive package costs. However, it operates on a high-volume model, meaning consultations can sometimes feel faster-paced.\n\n---\n\n### Key Questions to Ask Before Choosing:\n1. **In-House Embryology Lab:** Ask whether the clinic has a permanent full-time embryologist and class-10,000 clean air labs. The lab environment contributes to roughly 60–70% of an IVF cycle's success.\n2. **Blastocyst Culture:** Check if they routinely take embryos to Day 5 (Blastocyst stage), which has higher implantation rates compared to Day 3 transfers.\n3. **Transparent Success Metrics:** Reputable clinics will break down your odds based on your specific age and anti-Müllerian hormone (AMH) levels rather than quoting a blanket \"80% rate\" across all patients.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "FertilTree International Fertility Centre",
+          "Bloom IVF Centre",
+          "ART Fertility Clinics",
+          "Nova IVF Fertility",
+          "Shree IVF Clinic",
+          "Indira IVF"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "indiatimes.com",
+          "url": null,
+          "channelType": "news",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gaudiumivfcentre.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fertiltree.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "reddit.com",
+          "url": null,
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nanditapalshetkar.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "pregawish.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "medigence.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ivf-clinics-india.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ortil.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "wombivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ivfclinicsmumbai.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiraivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.035765
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which IVF centre in Mumbai has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t a reliable, independent “best” IVF centre for everyone. **FertilTree at Jaslok** is a reasonable place to shortlist: its clinic reports a 4.9/5 Google rating from 626+ reviews and publishes age-specific live-birth rates, but those figures are clinic-reported and shouldn’t be treated as independently verified.[1]\n\nOther strong review-based options include **Progenesis** (4.9/5 from 11,130 reviews, across its Mumbai centres) and **Gaudium IVF** in Khar West (4.9/5 from 275 reviews).[2][3] Ratings and review counts don’t establish which clinic has the best treatment outcomes; clinics may also report different measures, such as pregnancy per transfer versus live birth per cycle.\n\nBefore choosing, ask each centre for its **live-birth rate per egg retrieval**, broken down by your age and whether donor eggs are used; ask how many patients are included, what time period the data covers, and what the quoted fee excludes. Your fertility specialist can help compare those numbers against your diagnosis and treatment plan.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Progenesis",
+          "Gaudium IVF"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "fertiltree.com",
+          "url": "https://fertiltree.com/ivf-centre-in-mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "progenesisivf.com",
+          "url": "https://progenesisivf.com/our-center/mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "mirofertility.com",
+          "url": "https://www.mirofertility.com/clinics/mumbai/gaudium-ivf",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "birlafertility.com",
+          "url": "https://birlafertility.com/mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "iswaryafertility.com",
+          "url": "https://www.iswaryafertility.com/ivf-centers/maharashtra/mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ankoorfertilityclinicmumbai.com",
+          "url": "https://ankoorfertilityclinicmumbai.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "magicpin.in",
+          "url": "https://magicpin.in/Parsi-Wada/Parsi-Wada/Healthcare/Aksigen-Ivf/store/340a79a",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bestmumbai.in",
+          "url": "https://bestmumbai.in/ivf-centre/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bloomivf.com",
+          "url": "https://www.bloomivf.com/fertility-clinics/top-ivf-centre-in-mumbai.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bloomivf.com",
+          "url": "https://www.bloomivf.com/blog/best-ivf-centres-in-mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00179
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a IVF centre cost in Mumbai and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "Assuming you mean **the cost of IVF treatment at a centre**: in Mumbai, budget roughly **₹2–4 lakh for one own-egg IVF attempt**, but the actual quote can be lower or higher depending on medicines and what the package includes. One clinic advertises a standard cycle at ₹1–1.35 lakh, with ICSI extra; another quotes a broader Mumbai range of ₹1.5–3.25 lakh. These are indicative clinic prices, not a guarantee of the final bill. ([saraogihospital.com](https://saraogihospital.com/ivf-cost-in-mumbai/?utm_source=openai))\n\nAsk for a **written, itemised estimate** covering stimulation medicines, scans and blood tests, egg retrieval and anaesthesia, lab/ICSI charges, embryo freezing and storage, and any later frozen-embryo transfer. Those extras can change the total considerably.\n\n**Which one is worth it?** I wouldn’t pick a clinic from advertised success rates or low starting prices alone. As places to compare, you could get consultations and itemised quotes from **Apollo Fertility** and **IRIS IVF at Saraogi Hospital**; their public pages provide indicative pricing. I can’t reliably rank either as “best” from those figures alone. ([saraogihospital.com](https://saraogihospital.com/ivf-cost-in-mumbai/?utm_source=openai))\n\nBefore choosing, ask each clinic:\n- What is its **live-birth rate for patients in your age group**, and how is that rate calculated?\n- What is included in the quoted price—and what commonly costs extra?\n- Who will manage your care, and how accessible are they during stimulation and after retrieval?\n- Is the **specific branch** currently registered as an ART clinic? You can check the government registry. ([registry.artsurrogacy.gov.in](https://registry.artsurrogacy.gov.in/clinic/list?type=register-surrogacy&utm_source=openai))\n\nThe best fit depends a lot on age, diagnosis and whether you’re using your own eggs. If you share your age, Mumbai suburb, and whether you’ve had IVF before, I can help you compare quotes more specifically.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Apollo Fertility"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "saraogihospital.com",
+          "url": "https://saraogihospital.com/ivf-cost-in-mumbai/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "registry.artsurrogacy.gov.in",
+          "url": "https://registry.artsurrogacy.gov.in/clinic/list?type=register-surrogacy&utm_source=openai",
+          "channelType": "reference",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.02191
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a IVF centre cost in Mumbai and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "The cost of IVF in Mumbai typically ranges from **₹1,25,000 to ₹2,50,000 per cycle** for standard treatment. However, if advanced procedures or donor services are required, the overall cost can reach **₹3,00,000 to ₹4,50,000+**.\n\nBelow is an itemized breakdown of the costs, followed by an overview of the top IVF centres in Mumbai to help determine which option offers the best value for your specific situation.\n\n---\n\n### 1. Cost Breakdown in Mumbai\n\n| Component | Estimated Cost (INR) | Details |\n| :--- | :--- | :--- |\n| **Initial Consultations & Diagnostic Workup** | ₹10,000 – ₹30,000 | Hormonal profiles (AMH, FSH), semen analysis, transvaginal scans. |\n| **Basic IVF Cycle (Lab + Egg Retrieval + Transfer)** | ₹1,00,000 – ₹1,50,000 | Clinical procedures, doctor fees, OT charges, and basic lab work. |\n| **Fertility Injections & Medications** | ₹50,000 – ₹1,00,000 | Ovarian stimulation injections (varies based on age and AMH level). |\n| **ICSI (Intracytoplasmic Sperm Injection)** | +₹20,000 – ₹45,000 | Usually required for male factor infertility. |\n| **Embryo Freezing & Maintenance (1 year)** | +₹30,000 – ₹50,000 | Freezing extra viable embryos for future transfers. |\n| **Frozen Embryo Transfer (FET)** | +₹40,000 – ₹70,000 | Required if doing a frozen cycle rather than a fresh transfer. |\n| **Advanced Add-ons (PGT-A / Genetic Screening)** | +₹1,00,000 – ₹2,00,000 | Optional; screens embryos for chromosomal abnormalities. |\n\n---\n\n### 2. Which IVF Centre is \"Worth It\"?\n\nNo single clinic is best for everyone. A clinic is generally \"worth it\" based on whether your case is routine or complex, and whether you prefer an individualized specialist approach or an affordable standardized protocol:\n\n#### **A. Best for Complex Cases, Low AMH, & Recurrent Failures (Premium / Highest Reputation)**\n*   **FertilTree – Jaslok Hospital (Pedder Road, South Mumbai)**\n    *   **Lead Specialist:** Dr. Firuza Parikh (one of India's most renowned fertility pioneers).\n    *   **Why it's worth it:** If you have had multiple failed IVF cycles, genetic concerns, or severe male factor issues, Jaslok’s embryology lab and clinical precision are considered the gold standard in the city.\n    *   **Cost:** High (expect ₹2.5L – ₹4L+ per cycle including meds).\n*   **Bloom IVF (Lilavati Hospital, Bandra & Fortis Hospitals)**\n    *   **Lead Specialists:** Dr. Hrishikesh Pai & Dr. Nandita Palshetkar.\n    *   **Why it's worth it:** One of the most technologically advanced private fertility setups in Western India. Excellent track record for advanced maternal age and complex reproductive endocrinology.\n    *   **Cost:** Moderately high to high.\n\n#### **B. Best Multi-Specialty Hospital Backing (Ideal for High-Risk Patients)**\n*   **Kokilaben Dhirubhai Ambani Hospital (Andheri West)**\n    *   **Why it's worth it:** Ideal for patients with comorbidities (severe diabetes, hypertension, autoimmune issues, PCOS/thyroid disorders) because of access to intensive care and cross-departmental specialists under one roof. Transparent billing and world-class infrastructure.\n    *   **Cost:** ₹2L – ₹3.5L per cycle.\n\n#### **C. Best for Evidence-Based Protocols & Modern Tech**\n*   **ART Fertility Clinics (Kurla West)**\n    *   **Why it's worth it:** Originating from a global network, they focus heavily on personalized, science-backed protocols rather than \"one-size-fits-all\" treatments. Known for exceptional transparency regarding whether add-ons (like PGT or ICSI) are truly necessary.\n    *   **Nova IVF Fertility (Andheri, Chembur, Vashi)**\n    *   **Why it's worth it:** Strong, standardized embryology laboratory protocols and consistent results across Mumbai. They sit in the sweet spot between clinical reliability and transparent, package-based pricing.\n\n#### **D. Best for Budget-Conscious Patients (Straightforward Cases)**\n*   **Indira IVF (Multiple branches: Dadar, Borivali, Vashi, Thane)**\n    *   **Why it's worth it:** Very high volume and significantly more economical pricing. They offer zero-interest EMI financing and package rates. Best suited for couples undergoing their first or second cycle without underlying rare medical complications.\n    *   **Saraogi Hospital / IRIS IVF (Malad / Ghatkopar)**\n    *   **Why it's worth it:** Highly reputable suburban clinic known for compassionate care and reasonable package pricing without compromising core lab hygiene.\n\n---\n\n### 3. Tips to Avoid Overpaying\n\n1.  **Ask for \"All-Inclusive\" Pricing:** Many clinics quote ₹1,00,000 to ₹1,20,000, but exclude the cost of gonadotropin injections (₹60,000–₹1,00,000), blood tests, and freezing. Always ask: *\"What is the total out-of-pocket cost from Day 1 to the 14-day post-transfer blood test?\"*\n2.  **Beware of \"100% Guaranteed Success\":** Human biology limits IVF success per cycle to around 40%–55% for women under 35 (lower as age increases). Any centre claiming a \"guaranteed baby\" package is typically utilizing donor gametes or exaggerating claims.\n3.  **Prioritize the Embryologist:** While the consulting gynecologist plans the medication, the success of fertilization and blastocyst culture happens in the lab. Ensure the clinic has **full-time, in-house embryologists** rather than visiting freelance technicians.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Kokilaben Dhirubhai Ambani Hospital",
+          "ART Fertility Clinics",
+          "Nova IVF Fertility",
+          "Indira IVF",
+          "Saraogi Hospital / IRIS IVF"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "apollofertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apollofertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drnaliniguptaivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ovu.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiraivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "saraogihospital.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nanditapalshetkar.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drjatinshah.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fertiltree.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "kokilabenhospital.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "pregawish.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiraivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "vaidam.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.039081
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a IVF centre cost in Mumbai and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "In Mumbai, budget **about ₹2–3 lakh for one fresh IVF cycle** using your own eggs and sperm; a more complete cycle with medicines and ICSI can be **₹2.5–3.5 lakh**, while premium hospitals may quote **₹3.2–4.5 lakh**. If a frozen embryo transfer is needed, budget extra—often bringing the overall treatment to roughly **₹3.5–5.5 lakh**. Prices vary, so get a written, itemised quote before choosing.[6][9]\n\nThere isn’t one centre that’s best for everyone. **Worth shortlisting:** Bloom IVF, Nova IVF, Progenesis, Zoi Fertility, or a hospital-based unit such as Jaslok or Kokilaben; these are among centres listed in Mumbai clinic guides, but the listings alone don’t establish which has the best outcomes for your case.[8][9]\n\nChoose based on your diagnosis, the treating specialist and embryology lab—not the advertised package or online rating. Ask each centre for:\n\n- Its current **ART registration** and who will personally manage your treatment.\n- **Age- and diagnosis-specific live-birth rates per egg retrieval**, not just “pregnancy rates.”\n- A written breakdown covering tests, medicines, retrieval/anesthesia, ICSI if recommended, freezing/storage, and frozen transfer.\n- Why each proposed add-on is medically indicated; don’t assume add-ons improve your chances.\n\nFor affordability, compare a well-qualified suburban clinic with a premium hospital; a lower package may exclude medicines or lab procedures, so compare the **same inclusions**. Public-hospital options may cost less, but check current availability and waiting times directly.[1][6]\n\n**Practical next step:** get an initial fertility assessment, then take the same reports to three centres and compare their written plans and itemised quotes. A fertility specialist can say which is most suitable once your age and diagnosis are known.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Progenesis"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "sheivf.com",
+          "url": "https://www.sheivf.com/ivf-cost-in-mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "suryahospitals.com",
+          "url": "https://suryahospitals.com/blog/choose-best-ivf-center-mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "mirofertility.com",
+          "url": "https://www.mirofertility.com/clinics/mumbai/ivf",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "oneworldfertility.com",
+          "url": "https://oneworldfertility.com/articles-guidance/ivf-cost-mumbai-success-rates-best-clinics",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "parentvibes.in",
+          "url": "https://parentvibes.in/ivf-costs/mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "mirofertility.com",
+          "url": "https://www.mirofertility.com/blog/best-ivf-clinic-in-mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ivftreatmentcost.in",
+          "url": "https://www.ivftreatmentcost.in/ivf-cost-in-mumbai.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "zoifertility.com",
+          "url": "https://zoifertility.com/blog/10-best-ivf-centers-in-mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "mirofertility.com",
+          "url": "https://www.mirofertility.com/blog/ivf-cost-in-mumbai-2026",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ivftips4u.com",
+          "url": "https://ivftips4u.com/blog/ivf-treatment-cost-in-mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.0023
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which IVF centre in Mumbai should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "If you want one place to **start checking out**, I’d shortlist the **IVF Centre at Nowrosjee Wadia Maternity Hospital in Parel**: it appears on the Quality and Accreditation Institute’s list of accredited ART centres, with accreditation shown as valid through **July 30, 2027**. That’s a useful quality signal, **not a guarantee of success or proof it’s the best fit for you**. ([qai.org.in](https://qai.org.in/service/cahsc/?utm_source=openai))\n\nBefore choosing any centre, verify that the **specific clinic and address** are currently registered on India’s National ART & Surrogacy Registry. The government says the registry records clinic services and outcomes; registration alone doesn’t tell you which clinic has the best results. ([artsurrogacy.gov.in](https://artsurrogacy.gov.in/pages/national-art-%26-surrogacy-registry?utm_source=openai))\n\nAt your consultation, ask for:\n- **Live-birth rates** for patients of your age and situation—not just pregnancy rates—and how the clinic calculates them.\n- Who will oversee your treatment and whether the **embryology lab is on-site**.\n- A written, itemized estimate, including medication, freezing, storage and any likely add-on procedures.\n- Why each proposed test or add-on is recommended for *you*.\n\nIf you tell me your area of Mumbai, approximate age and whether you’re looking for private or lower-cost care, I can help you narrow the shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Nowrosjee Wadia Maternity Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "qai.org.in",
+          "url": "https://qai.org.in/service/cahsc/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "artsurrogacy.gov.in",
+          "url": "https://artsurrogacy.gov.in/pages/national-art-%26-surrogacy-registry?utm_source=openai",
+          "channelType": "reference",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021732
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which IVF centre in Mumbai should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Choosing an IVF clinic is a deeply personal and significant financial and emotional investment. In Mumbai, trust should be built on **proven clinical ethics, embryology lab standards, transparency about realistic success rates, and multi-speciality hospital backup.**\n\nHere is a breakdown of the most reputable, ethical, and medically established IVF centres in Mumbai, along with practical guidelines on how to make your final choice.\n\n---\n\n### 1. Premier Hospital-Backed Centres (Highest Trust & Clinical Safety)\nHospital-backed centres are often considered the safest choice because they have round-the-clock intensive care, anaesthesia backup, and strict clinical governance—vital if complications like Ovarian Hyperstimulation Syndrome (OHSS) or procedural issues arise.\n\n*   **Jaslok FertiTree (Jaslok Hospital, Pedder Road)**\n    *   **Key Specialist:** Dr. Firuza Parikh (Director of Assisted Reproduction and Genetics).\n    *   **Why Trust Them:** Widely considered the gold standard in India for complex, repeated-failure cases, recurrent miscarriages, and pre-implantation genetic testing (PGT). Dr. Parikh has a sterling reputation for medical ethics and rarely pushes unnecessary interventions.\n*   **Bloom IVF at Lilavati Hospital (Bandra West)**\n    *   **Key Specialists:** Dr. Hrishikesh Pai and Dr. Nandita Palshetkar.\n    *   **Why Trust Them:** One of the oldest and most pioneering teams in India with decades of track record. Lilavati’s infrastructure provides top-tier emergency backup, and their embryology lab is fully accredited and modern.\n*   **Kokilaben Dhirubhai Ambani Hospital – Centre for Human Reproduction (Andheri West)**\n    *   **Why Trust Them:** Known for strictly standardized, protocol-driven international care. Their in-house full-time team and high-end tertiary hospital support make it an excellent choice for women with co-existing conditions (e.g., severe PCOS, endometriosis, thyroid disorders, or cardiac history).\n*   **P. D. Hinduja Hospital (Mahim)**\n    *   **Why Trust Them:** One of Mumbai's most trusted non-profit tertiary hospitals. Extremely ethical, conservative in medicine (they won’t push you to IVF if IUI or simpler treatments could work), and highly transparent billing.\n\n---\n\n### 2. Specialized Standalone & Network Fertility Clinics\nIf you prefer a more focused, personalized clinic setting closer to your location:\n\n*   **Nova IVF Fertility (Chembur / Andheri)**\n    *   **Why Trust Them:** Nova is one of India's largest fertility chains with strict international embryology lab protocols. They are known for transparent pricing, clear consent forms, and protocolized treatments, making them a reliable alternative to large hospitals.\n*   **Cloudnine Fertility (Malad / Vashi)**\n    *   **Why Trust Them:** Strong focus on mother-and-child care with integrated obstetrics, meaning you can continue your prenatal journey at the same hospital once pregnancy is achieved.\n\n---\n\n### Red Flags & How to Verify \"Trust\" Before Paying\nRegardless of which clinic you visit, run them through these non-negotiable checks:\n\n1. **Beware of Unreal Promises:**\n   * If a clinic guarantees **80%–90% success on the first attempt**, walk away. \n   * *The reality:* Even in the world’s best labs, the clinical pregnancy rate per transfer for women under 35 is typically **45%–55%**, decreasing with maternal age. Ethical doctors will share age-stratified, realistic numbers.\n2. **Check Who Manages the Embryo Lab:**\n   * In IVF, the **Embryologist** matters as much as the Gynecologist. Ask: *Does the clinic have a full-time, experienced in-house embryologist, or do they fly in freelance embryologists for \"batching\" cycles?* In-house is far safer and provides individualized embryo culture.\n3. **Compliance with the ART Act, 2021:**\n   * Ensure the clinic is registered under the National Assisted Reproductive Technology and Surrogacy Board.\n4. **Complete Cost Transparency:**\n   * Ask for a written breakdown. IVF packages often look cheap initially, but exclude expensive essentials like:\n     * Gonadotropin injections (₹40,000–₹80,000 depending on dose)\n     * ICSI charges\n     * Blastocyst culture (Day 5 embryo development)\n     * Embryo freezing/vitrification and annual storage fees\n     * PGT-A (genetic testing), if needed\n\n---\n\n### Practical Recommendation\nBook an initial consultation at **two different centres** (for example, one hospital-based like **Jaslok** or **Lilavati**, and one specialized centre like **Nova**). \n\nPay attention to:\n* Did the doctor personally review your AMH, ultrasound, and semen analysis, or did a junior coordinator handle it?\n* Did they explain *why* previous attempts or unassisted conception haven't worked?\n* Did you feel pressured to make a down payment on day one?\n\nThe centre that offers clinical transparency over sales pitches is the one you should trust.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Kokilaben Dhirubhai Ambani Hospital",
+          "P. D. Hinduja Hospital",
+          "Nova IVF Fertility",
+          "Cloudnine Fertility"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.007878
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which IVF centre in Mumbai should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one IVF centre that’s right for everyone. **Shortlist two or three nearby clinics, then choose based on verifiable clinical information—not rankings or advertised success rates.** Mumbai options mentioned in local guides include hospital-based units such as Jaslok, Lilavati and Kokilaben, as well as dedicated clinics such as FertilTree and Progenesis; those listings alone don’t establish which will be best for your case.[4][5]\n\nBefore committing, ask each clinic:\n\n- Is the centre currently registered under India’s ART law? Ask for its registration details and verify them.\n- What is its **live-birth rate per cycle started** for patients in your age group over the past year? Ask how it counts cancellations, transfers and repeat cycles.\n- Who will oversee your treatment, and who runs the embryology lab?\n- What is the full itemised cost, including medicines, freezing, storage and any additional procedures?\n- Will both partners be assessed, and can you take your records for a second opinion?\n\nA clinic guide also recommends comparing written outcomes and quotes across several centres rather than relying on pregnancy-rate claims or reviews alone.[4] If you share your suburb, age range and whether you’ve had previous IVF, I can help narrow the shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Progenesis"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "ivftips4u.com",
+          "url": "https://ivftips4u.com/blog/best-ivf-centers-in-mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/mumbai/ivf-centres/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bestmumbai.in",
+          "url": "https://bestmumbai.in/ivf-centre/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "mirofertility.com",
+          "url": "https://www.mirofertility.com/blog/best-ivf-clinic-in-mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ivffinder.com",
+          "url": "https://ivffinder.com/en/blog/ivf-in-mumbai-best-hospitals-costs-2026",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bloomivf.com",
+          "url": "https://www.bloomivf.com/blog/best-ivf-centres-in-mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fertiltree.com",
+          "url": "https://fertiltree.com/ivf-centre-in-mumbai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bloomivf.com",
+          "url": "https://www.bloomivf.com/fertility-clinics/top-ivf-centre-in-mumbai.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "pregawish.com",
+          "url": "https://www.pregawish.com/collections/best-ivf-centres-mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "suryahospitals.com",
+          "url": "https://suryahospitals.com/blog/choose-best-ivf-center-mumbai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00175
+    }
+  ]
+}
