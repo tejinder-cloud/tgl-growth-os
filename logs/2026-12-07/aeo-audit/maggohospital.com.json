@@ -1,0 +1,1142 @@
+{
+  "brand": {
+    "name": "Dr Poonam Maggo",
+    "primaryDomain": "maggohospital.com",
+    "domains": [
+      "maggohospital.com"
+    ],
+    "variants": [
+      "Dr Poonam Maggo",
+      "maggohospital"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-12-07T05:32:03.256Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "AIIMS": 6,
+      "Apollo Assisted Reproduction Unit": 2,
+      "Fortis Bloom IVF": 4,
+      "ART Fertility Clinics": 5,
+      "Sir Ganga Ram Hospital": 2,
+      "Max Healthcare": 4,
+      "Indraprastha Apollo Hospitals / Apollo Fertility": 1,
+      "Medanta – The Medicity": 3,
+      "Nova IVF Fertility": 5,
+      "Gaudium IVF": 2,
+      "Birla Fertility & IVF": 4,
+      "Cloudnine Fertility": 1,
+      "SCI IVF Hospital": 2,
+      "Zeeva Fertility": 2,
+      "Indira IVF": 7,
+      "Fortis La Femme/Bloom IVF": 2,
+      "Max Healthcare IVF": 1,
+      "Nova IVF": 6,
+      "Crysta IVF": 2,
+      "Ferticity IVF": 1,
+      "Fortis Bloom IVF Centre": 3,
+      "Apollo Fertility": 7,
+      "Max Healthcare Fertility Centre": 1,
+      "Bachan IVF": 1,
+      "One World Fertility": 1,
+      "Delhi IVF & Fertility Research Centre": 1,
+      "Seeds of Innocence": 1
+    },
+    "citationDomains": {
+      "registry.artsurrogacy.gov.in": 4,
+      "reddit.com": 2,
+      "worldfertilityservices.com": 2,
+      "indiraivf.com": 6,
+      "infertilitydost.com": 3,
+      "gaudiumivfcentre.com": 2,
+      "cloudninefertility.com": 2,
+      "sciivf.com": 2,
+      "zeevafertility.com": 4,
+      "sheivf.com": 2,
+      "crystaivf.com": 3,
+      "gunjanivfworld.com": 2,
+      "bloomivf.com": 3,
+      "drnaliniguptaivf.com": 4,
+      "tribuneindia.com": 1,
+      "nurtureivf.com": 1,
+      "novaivffertility.com": 1,
+      "benisonivf.com": 1,
+      "praviglobalivf.com": 1,
+      "apollofertility.com": 4,
+      "timesofindia.indiatimes.com": 1,
+      "hospidio.com": 2,
+      "vrindafertility.com": 2,
+      "babyjoyivf.com": 2,
+      "origynivf.com": 1,
+      "mirofertility.com": 3,
+      "drpayalbajaj.com": 1,
+      "ridgeivf.com": 1,
+      "medigence.com": 2,
+      "oneworldfertility.com": 1,
+      "bachanivf.com": 1,
+      "crystalfertility.com": 1,
+      "akankshaivfcentre.com": 1,
+      "motherdivinefertility.com": 1,
+      "miracleshealth.com": 2,
+      "ivftreatmentcost.in": 1,
+      "proivf.com": 2,
+      "ivffinder.com": 1,
+      "healthfinder.in": 1
+    },
+    "totalCostUsd": 0.2284,
+    "totalCostInr": 21.17
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "Indira IVF",
+    "winningCompetitorCount": 7,
+    "topCitationGap": "indiraivf.com",
+    "formattedText": "Dr Poonam Maggo was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name Dr Poonam Maggo in any of the 5 questions. Indira IVF was named most often instead, in 7 of 15 answers. The questions where Dr Poonam Maggo did worst: \"Best IVF centre in Delhi NCR\" (0 of 3 assistants named Dr Poonam Maggo); \"Top IVF centre near me in Delhi NCR\" (0 of 3 assistants named Dr Poonam Maggo)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best IVF centre in Delhi NCR",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There’s no reliable, independent ranking that establishes one best IVF centre across Delhi NCR. A practical shortlist to compar..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top IVF centre near me in Delhi NCR",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "“Near me” depends on your part of Delhi NCR. Apollo Fertility is one option with centres in Lajpat Nagar, Moti Nagar, Dwarka an..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which IVF centre in Delhi NCR has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t a reliable single “best” IVF centre for everyone: clinic success-rate claims aren’t directly comparable, and outcom..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a IVF centre cost in Delhi NCR and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "In Delhi NCR, budget roughly ₹1.5–3 lakh for one fresh IVF cycle ; premium clinics may charge ₹3–4.2 lakh . The advertised pack..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which IVF centre in Delhi NCR should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one IVF centre that’s best for everyone. A sensible shortlist to consult in Delhi NCR includes Apollo Fertility, No..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best IVF centre in Delhi NCR",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t a trustworthy public ranking that proves one Delhi-NCR IVF centre is “the best.” **A sensible shortlist to compare** is:\n\n- **AIIMS, New Delhi** — consider if you prefer a public teaching hospital.\n- **Apollo Assisted Reproduction Unit, Indraprastha Apollo, Sarita Vihar**\n- **Fortis Bloom IVF, Fortis La Femme, Greater Kailash II**\n- **ART Fertility Clinics, Defence Colony**\n\nThese centres appear in India’s National ART & Surrogacy Registry; that confirms a registry listing, **not** that one has better success rates than another. ([registry.artsurrogacy.gov.in](https://registry.artsurrogacy.gov.in/clinic/list?type=register-clinic&utm_source=openai))\n\nBefore choosing, ask each centre for its **live-birth rate per started cycle**, broken down by the age of the person providing the eggs and using their own eggs. Also get a written estimate covering medicines, embryo freezing/storage, and frozen transfers. Be wary of a headline “success rate” or a guarantee without those details.\n\nIf you share your **NCR area, age, and whether you’ve had previous IVF**, I can help narrow the shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "AIIMS",
+          "Apollo Assisted Reproduction Unit",
+          "Fortis Bloom IVF",
+          "ART Fertility Clinics"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "registry.artsurrogacy.gov.in",
+          "url": "https://registry.artsurrogacy.gov.in/clinic/list?type=register-clinic&utm_source=openai",
+          "channelType": "reference",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021726
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best IVF centre in Delhi NCR",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "There is no single \"best\" IVF centre for everyone, as the right clinic depends heavily on your specific medical profile (such as age, cause of infertility, or history of failed cycles), whether you need high-risk medical support, and geographic convenience for frequent monitoring scans. \n\nDelhi NCR is home to some of India’s top fertility specialists and embryology facilities. Below is a breakdown of the most reputable centres, categorized by hospital-based units and dedicated fertility clinics.\n\n---\n\n### 1. Premier Hospital-Based IVF Departments\n*Best suited for patients with underlying medical conditions (e.g., severe PCOS, thyroid disorders, autoimmune issues, cardiac history), maternal health risks, or those who prefer full NICU and ICU backup.*\n\n* **Sir Ganga Ram Hospital (Rajinder Nagar, New Delhi):** Home to one of India’s earliest and most academically grounded reproductive medicine departments, known for rigorous clinical protocols and handling complex, multi-attempt cases.\n* **Max Healthcare / Max Fertility (Saket & Panchsheel Park, South Delhi):** Features state-of-the-art infrastructure, comprehensive reproductive medicine teams, and strong integrated maternal-fetal medicine departments.\n* **Fortis Bloom IVF (Fortis La Femme, GK-II & FMRI, Gurugram):** A longstanding partnership between Bloom IVF and Fortis, led by highly experienced clinical embryologists and reproductive endocrinologists.\n* **Indraprastha Apollo Hospitals / Apollo Fertility (Sarita Vihar, South Delhi & Noida):** Provides high-standard advanced ART labs with full multi-specialty clinical support.\n* **Medanta – The Medicity (Gurugram):** Offers a comprehensive fertility unit with access to tertiary medical care and advanced genetic screening support.\n* **AIIMS (Ansari Nagar, New Delhi):** The premier public institution for reproductive medicine; offers top-tier evidence-based care at subsidized rates, though waiting periods can be long.\n\n---\n\n### 2. Leading Standalone & Chain Fertility Clinics\n*Best suited for couples looking for dedicated, high-volume fertility infrastructure, flexible scheduling, and specialized embryology facilities.*\n\n* **Nova IVF Fertility (Vasant Vihar, Rajouri Garden, Gurugram):** A well-regarded nationwide chain with standardized, internationally aligned embryology labs, capable of performing advanced techniques like PGT (Preimplantation Genetic Testing) and laser-assisted hatching.\n* **Gaudium IVF (Janakpuri & South Delhi):** Founded by Dr. Manika Khanna, this centre is known for treating complex female infertility and previous failed IVF cycles.\n* **Birla Fertility & IVF (Multiple branches in Delhi, Gurugram, and Noida):** Known for transparent clinical protocols, clinical governance, and comprehensive male and female fertility evaluations.\n* **Cloudnine Fertility (Gurugram, Noida, Punjabi Bagh):** Seamlessly bridges fertility treatments with dedicated maternity and pediatric care under one roof.\n* **SCI IVF Hospital (Greater Kailash, Gurugram, Noida):** Led by Dr. Shivani Sachdev Gour, with an established track record in IVF, ICSI, and surgical sperm retrieval.\n* **Zeeva Fertility (Noida):** Highly regarded in the Noida/East Delhi region for personalized care, fertility preservation, and minimally invasive reproductive surgery.\n* **Indira IVF (Extensive branches across Delhi, Noida, Ghaziabad, Gurugram):** The largest network by volume in India, widely chosen for affordability and standardized basic-to-intermediate ART protocols.\n\n---\n\n### How to Choose the Right Centre for You\n\nBefore committing to a cycle, schedule an initial consultation with 2 or 3 clinics and evaluate the following:\n\n1. **Embryology Lab Standards:** Roughly 60–70% of IVF success depends on the embryology lab. Ask whether the embryologists are full-time in-house staff or visiting consultants, and verify that the lab has Class 10,000 cleanroom air-handling units.\n2. **Doctor Continuity:** Confirm whether your primary fertility specialist will perform your follicular monitoring, egg retrieval, and embryo transfer, or if you will be handed off to rotating junior fellows.\n3. **Transparent Financial Breakdown:** Understand what is included in the quoted package. A standard quote often excludes gonadotropin injections, blastocyst culture, embryo freezing, and medication during the luteal phase.\n4. **Logistics & Location:** An IVF stimulation cycle involves ultrasound scans and blood tests every 2–3 days over a 10–12 day window. Choosing a clinic that is hours away in heavy traffic adds physical and emotional stress.\n5. **Regulatory Compliance:** Ensure the clinic is registered under the **Assisted Reproductive Technology (Regulation) Act, 2021** and follows Indian Council of Medical Research (ICMR) ethical guidelines.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Sir Ganga Ram Hospital",
+          "Max Healthcare",
+          "Fortis Bloom IVF",
+          "Indraprastha Apollo Hospitals / Apollo Fertility",
+          "Medanta – The Medicity",
+          "AIIMS",
+          "Nova IVF Fertility",
+          "Gaudium IVF",
+          "Birla Fertility & IVF",
+          "Cloudnine Fertility",
+          "SCI IVF Hospital",
+          "Zeeva Fertility",
+          "Indira IVF"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "reddit.com",
+          "url": null,
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "worldfertilityservices.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiraivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "infertilitydost.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gaudiumivfcentre.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "cloudninefertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "sciivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "zeevafertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.036141
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best IVF centre in Delhi NCR",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There’s no reliable, independent ranking that establishes one **best IVF centre** across Delhi NCR. A practical shortlist to compare is **Fortis La Femme/Bloom IVF**, **Max Healthcare IVF**, **Nova IVF**, **Indira IVF**, and **Crysta IVF**; they offer care at multiple Delhi-NCR locations, though quality and experience can vary by branch and treating doctor.[3][6][10]\n\nBefore choosing, meet with at least two clinics and ask for:\n- **Your age-specific live-birth rate per treatment started**—not just a broad “success rate.”\n- Who will lead your care, and how often that doctor is available.\n- A written, itemised estimate covering medicines, tests, freezing, and any add-ons.\n- The clinic’s ART registration and how its lab handles embryos and safety.\n\nSuccess rates depend heavily on age, diagnosis, and whether the figure means pregnancy or live birth; advertised clinic rates aren’t directly comparable. Choose based on your medical needs, transparent answers, and convenient follow-up—not rankings alone.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Fortis La Femme/Bloom IVF",
+          "Max Healthcare IVF",
+          "Nova IVF",
+          "Indira IVF",
+          "Crysta IVF"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "sheivf.com",
+          "url": "https://www.sheivf.com/ivf-procedure/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "crystaivf.com",
+          "url": "https://crystaivf.com/blogs/which-clinic-has-the-highest-success-rate-in-delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiraivf.com",
+          "url": "https://www.indiraivf.com/blog/10-best-ivf-centres-in-delhi-ncr",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gunjanivfworld.com",
+          "url": "https://www.gunjanivfworld.com/about",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "zeevafertility.com",
+          "url": "https://zeevafertility.com/top-10-best-ivf-centres-in-delhi-2026/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bloomivf.com",
+          "url": "https://www.bloomivf.com/blog/top-10-best-ivf-centres-in-delhi-2026/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drnaliniguptaivf.com",
+          "url": "https://drnaliniguptaivf.com/ivf-centre-in-delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tribuneindia.com",
+          "url": "https://www.tribuneindia.com/news/business/best-ivf-treatment-in-delhi-ncr/",
+          "channelType": "news",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nurtureivf.com",
+          "url": "https://www.nurtureivf.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "novaivffertility.com",
+          "url": "https://www.novaivffertility.com/ivf-centre/delhi-ncr",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00179
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top IVF centre near me in Delhi NCR",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "“Near me” depends on which part of NCR you’re in. As a **starting shortlist—not a ranking or endorsement**—these centres appear on India’s National ART & Surrogacy Registry:\n\n- **AIIMS** — New Delhi  \n- **Sir Ganga Ram Hospital** — Rajinder Nagar  \n- **Apollo Assisted Reproduction Unit** — Sarita Vihar  \n- **Advanced Fertility & Gynecology Centre** — Lajpat Nagar  \n- **Ferticity IVF** — Navjeevan Vihar  \n- **Nova IVF** — Rajouri Garden ([registry.artsurrogacy.gov.in](https://registry.artsurrogacy.gov.in/clinic/list?type=register-clinic&utm_source=openai))\n\nA registry listing is a useful check, but it doesn’t tell you which clinic is best for your situation or guarantee results. Before choosing, ask for the clinic’s **age-specific live-birth rates**, a written breakdown of the full cycle cost, and which doctor and embryology team would handle your care.\n\nTell me your area—**Gurugram, Noida, South Delhi, West Delhi, Faridabad, or Ghaziabad**—and I can narrow this to nearby options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "AIIMS",
+          "Sir Ganga Ram Hospital",
+          "Apollo Assisted Reproduction Unit",
+          "Ferticity IVF",
+          "Nova IVF"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "registry.artsurrogacy.gov.in",
+          "url": "https://registry.artsurrogacy.gov.in/clinic/list?type=register-clinic&utm_source=openai",
+          "channelType": "reference",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021715
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top IVF centre near me in Delhi NCR",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Delhi NCR has some of India’s most advanced fertility and IVF centres, featuring internationally accredited embryology labs and experienced reproductive endocrinologists. \n\nBecause IVF requires frequent hospital visits for blood tests and follicular monitoring scans, choosing a clinic that is **both reputable and geographically convenient** is essential. Below are the top IVF centres in Delhi NCR, categorized by region and type:\n\n---\n\n### 1. Premier Dedicated Fertility Chains & Clinics\n\n* **Nova IVF Fertility**\n  * **Locations:** Vasant Vihar (South Delhi), Sector 14 (Gurugram)\n  * **Highlights:** Advanced embryology labs, AI-assisted embryo selection, blastocyst culture, and strong success rates for recurrent implantation failures.\n* **Birla Fertility & IVF**\n  * **Locations:** Lajpat Nagar, Punjabi Bagh, Preet Vihar, Gurugram (Sector 51), Noida\n  * **Highlights:** Known for transparent, fixed-cost pricing packages and a patient-first holistic approach.\n* **Gaudium IVF**\n  * **Locations:** Janakpuri (West Delhi), Kailash Colony (South Delhi)\n  * **Highlights:** Founded by Dr. Manika Khanna; specialized in handling complex and previously failed IVF cases.\n* **Indira IVF**\n  * **Locations:** Dwarka, Patel Nagar, Lajpat Nagar, Noida (Sec 18), Gurugram\n  * **Highlights:** High patient volume, closed working chambers for embryo development, and relatively affordable treatment tiers.\n* **ART Fertility Clinics**\n  * **Locations:** Defence Colony (South Delhi), Golf Course Road (Gurugram)\n  * **Highlights:** State-of-the-art international protocols, highly specialized in personalized stimulation protocols and genetic testing (PGT-A/PGT-M).\n* **Seeds of Innocens**\n  * **Locations:** Malviya Nagar, Janakpuri, Noida\n  * **Highlights:** Founded by Dr. Gauri Agarwal; strong focus on fetal medicine and in-house genetic testing.\n\n---\n\n### 2. Top Hospital-Based Fertility Centres\n*(Recommended if you have underlying medical conditions like diabetes, autoimmune disorders, severe endometriosis, or require multi-specialty care)*\n\n* **Fortis Bloom IVF Centre**\n  * **Locations:** Fortis La Femme (Greater Kailash-II, New Delhi), FMRI (Gurugram)\n  * **Highlights:** One of the oldest and most established IVF networks in India (Dr. Hrishikesh Pai & Dr. Nandita Palshetkar).\n* **Indraprastha Apollo Hospital / Apollo Fertility**\n  * **Locations:** Sarita Vihar, Moti Nagar, Lajpat Nagar, Noida (Sector 62), Gurugram (Sector 14)\n  * **Highlights:** Full-scale tertiary hospital backup, dedicated fertility specialists, and comprehensive male infertility solutions.\n* **Max Healthcare (Max Multi Speciality / Max Smart)**\n  * **Locations:** Panchsheel Park, Saket, Vaishali (Ghaziabad), Gurugram\n  * **Highlights:** Experienced fertility panels, advanced reproductive surgeries (laparoscopy/hysteroscopy).\n* **Medanta – The Medicity**\n  * **Location:** Sector 38, Gurugram\n  * **Highlights:** Excellent multi-disciplinary support for patients with severe medical comorbidities.\n\n---\n\n### How to Pick the Right Centre for You\n\n1. **Travel Distance / Location:** In an active cycle, you may need to visit the clinic every 2–3 days for follicular monitoring scans and estradiol checks. Pick a clinic within a 30–45 minute commute.\n2. **In-House Lab Standards:** Ask whether the clinic has an **in-house embryology cleanroom lab** (with laminar airflow and VOC filters) rather than outsourcing embryo culture or testing.\n3. **Doctor vs. Clinic:** Confirm whether your primary consultation doctor will perform your egg retrieval and embryo transfer, or if procedures are rotated among on-duty staff.\n4. **Transparent Cost Breakdown:** Ensure you receive a written estimate detailing what is included:\n   * Doctor consultations & ultrasounds\n   * Hormonal injections & medications (often 30–40% of the total bill)\n   * Embryo freezing and annual maintenance charges\n   * Add-on procedures if needed (ICSI, PGT, blastocyst culture)",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Nova IVF Fertility",
+          "Birla Fertility & IVF",
+          "Gaudium IVF",
+          "Indira IVF",
+          "ART Fertility Clinics",
+          "Fortis Bloom IVF Centre",
+          "Apollo Fertility",
+          "Max Healthcare",
+          "Medanta – The Medicity"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "infertilitydost.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "benisonivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gaudiumivfcentre.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "reddit.com",
+          "url": null,
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiraivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "praviglobalivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021187
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top IVF centre near me in Delhi NCR",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "“Near me” depends on your part of Delhi NCR. **Apollo Fertility** is one option with centres in Lajpat Nagar, Moti Nagar, Dwarka and Rohini; other commonly listed options include **Nova IVF**, **Fortis Bloom IVF at La Femme (Greater Kailash II)** and **Indira IVF (Patel Nagar and other NCR locations)**.[1][2][4]\n\nShare your **locality or nearest metro station**—for example, Noida Sector 62, Dwarka or Gurugram—and I can narrow this to nearby centres.\n\nBefore choosing, ask each clinic for age-specific **live-birth rates per embryo transfer**, the full cycle cost including medicines and add-ons, and who will manage your treatment. Treat advertised success-rate figures cautiously: they may not be directly comparable between clinics.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Apollo Fertility",
+          "Nova IVF",
+          "Fortis Bloom IVF",
+          "Indira IVF"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "apollofertility.com",
+          "url": "https://www.apollofertility.com/blog/ivf/top-fertility-clinics-delhi-ncr",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bloomivf.com",
+          "url": "https://www.bloomivf.com/blog/top-10-best-ivf-centres-in-delhi-2026/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drnaliniguptaivf.com",
+          "url": "https://drnaliniguptaivf.com/ivf-centre-in-delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiraivf.com",
+          "url": "https://www.indiraivf.com/blog/10-best-ivf-centres-in-delhi-ncr",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/health-survey/ivf",
+          "channelType": "news",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "hospidio.com",
+          "url": "https://hospidio.com/medical-travel/top-7-ivf-clinics-in-new-delhi-ncr",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "vrindafertility.com",
+          "url": "https://vrindafertility.com/best-ivf-centre-in-delhi-2/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "babyjoyivf.com",
+          "url": "https://www.babyjoyivf.com/top-10-best-ivf-centres-in-delhi-with-highest-success-rate/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "sciivf.com",
+          "url": "https://www.sciivf.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "origynivf.com",
+          "url": "https://origynivf.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00189
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which IVF centre in Delhi NCR has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "**If you mean the strongest public review score I could find, Nova IVF’s Rajouri Garden centre is a reasonable first place to investigate:** a clinic listing shows **4.9/5 from about 1,019 Google reviews**. **ART Fertility Clinics in New Delhi** is another well-reviewed option, listed at **4.7/5 from about 484 reviews**. These are third-party snapshots, not a verified ranking, and ratings can change. ([mirofertility.com](https://www.mirofertility.com/clinics/delhi/nova-ivf-fertility-centre?utm_source=openai))\n\n**For treatment results, I can’t reliably name a single “best” centre from public figures.** For example, Indira IVF reports a **72%+ rate of positive pregnancy blood tests across its network** for the financial year ending March 31, 2025. That is a network-wide *pregnancy-test* measure—not a Delhi-specific live-birth rate—so it can’t be compared directly with another clinic’s success claim. ([indiraivf.com](https://www.indiraivf.com/best-ivf-center-in-delhi?utm_source=openai))\n\nBefore choosing, ask each centre for its **live-birth rate per egg retrieval or started cycle**, broken down by your age and using your own eggs; ask how it counts cancelled cycles and whether donor eggs are included. Those details matter more than a headline success percentage or star rating.\n\n**Bottom line:** I’d start by comparing **Nova IVF Rajouri Garden and ART Fertility Clinics**, then choose based on the specific doctor, clear written outcome data, and how transparent the clinic is about costs and treatment options—not reviews alone. If you share your NCR area and age range, I can help narrow the shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Nova IVF",
+          "ART Fertility Clinics",
+          "Indira IVF"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "mirofertility.com",
+          "url": "https://www.mirofertility.com/clinics/delhi/nova-ivf-fertility-centre?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiraivf.com",
+          "url": "https://www.indiraivf.com/best-ivf-center-in-delhi?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021773
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which IVF centre in Delhi NCR has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "When evaluating IVF centers in Delhi NCR for both **clinical results (take-home baby rate)** and **patient reviews**, there is no single clinic that fits every case. The ideal choice depends on whether you prefer a **multispecialty hospital setup** (advisable for women over 35 or those with pre-existing medical conditions like diabetes, thyroid issues, or heart conditions) or a **dedicated fertility chain** (often more streamlined and specialized in advanced embryology techniques).\n\nBelow are the most consistently top-rated IVF centers in Delhi NCR, categorized by their strengths:\n\n---\n\n### 1. Premier Dedicated Fertility Clinics (Known for Advanced Labs & High Success Rates)\n\n*   **ART Fertility Clinics (Defence Colony, South Delhi & Sector 14, Gurugram)**\n    *   **Why it stands out:** Widely regarded among reproductive specialists for having some of the most advanced embryology labs in the region. They focus heavily on personalized medicine, 3D/4D ultrasound imaging, and rigorous protocols for blastocyst culture.\n    *   **Patient Feedback:** Highly rated for transparent communication, root-cause diagnostics rather than rushing patients into immediate cycles, and avoiding unnecessary donor recommendations.\n*   **Nova IVF Fertility (Lajpat Nagar, Vasant Kunj & Gurugram)**\n    *   **Why it stands out:** One of India’s most established fertility chains with standardized European lab protocols. They have robust programs for Pre-implantation Genetic Testing (PGT-A) and recurrent implantation failure (RIF).\n    *   **Patient Feedback:** Praised for professional counseling, transparent pricing without hidden charges, and structured post-procedure follow-ups.\n*   **SCI IVF Hospital (Kailash Colony & Noida)**\n    *   **Lead Specialist:** Dr. Shivani Sachdev Gour\n    *   **Why it stands out:** One of the highest volumes of both domestic and international patients in Delhi. They handle severe male infertility, low ovarian reserve, and donor egg programs effectively.\n    *   **Patient Feedback:** Thousands of positive patient testimonials for empathetic staff and high success rates, though wait times can be long during peak hours.\n*   **Seeds of Innocens (Malviya Nagar & Noida)**\n    *   **Lead Specialist:** Dr. Gauri Agarwal\n    *   **Why it stands out:** Known for advanced genetic testing integration and offering relatively affordable IVF packages compared to other high-end private clinics.\n    *   **Patient Feedback:** High patient trust, especially for cases with history of repeated miscarriages or poor sperm quality.\n\n---\n\n### 2. Multispecialty Hospital-Backed IVF Units (Best for Complex Medical Profiles)\n\nIf you have underlying health issues (endometriosis, autoimmune conditions, uterine fibroids, or advanced maternal age), a hospital-backed IVF center is often safer because emergency and multi-disciplinary medical support is on-site:\n\n*   **Fortis Bloom IVF Centre (Fortis La Femme, Greater Kailash & FMRI Gurugram)**\n    *   **Lead Specialists:** Dr. Hrishikesh Pai & Dr. Nandita Palshetkar (Pioneers in Indian reproductive medicine)\n    *   **Why it stands out:** Decades of clinical experience, state-of-the-art cleanroom labs, and seamless access to Fortis’s surgical and obstetrics teams.\n    *   **Patient Feedback:** Excellent medical pedigree and trust, particularly for high-risk pregnancies.\n*   **Max Healthcare Fertility Centre (Max Multi Speciality, Panchsheel Park / Saket)**\n    *   **Lead Specialist:** Dr. Surveen Ghumman\n    *   **Why it stands out:** Recognized for rigorous clinical ethics and evidence-based protocols. They prioritize natural or mild-stimulation cycles where appropriate and maintain a very low incidence of Ovarian Hyperstimulation Syndrome (OHSS).\n    *   **Patient Feedback:** Highly rated for doctor transparency, individualized attention, and hospital cleanliness.\n*   **Apollo Fertility (Moti Nagar, Lajpat Nagar & Sector 62, Noida)**\n    *   **Why it stands out:** Strong clinical governance backed by the Apollo brand, equipped with laser-assisted hatching and ICSI facilities.\n    *   **Patient Feedback:** Appreciated for organized appointments and supportive nursing staff.\n\n---\n\n### How to Verify “Results” and Claims\n\nWhen clinics in Delhi advertise success rates of **70% to 80%**, this usually refers to **cumulative success rates over multiple cycles** or **donor egg cycles**. Realistic clinical benchmarks are:\n*   **Women under 35 (own eggs):** ~45% – 55% per embryo transfer.\n*   **Women aged 35–40 (own eggs):** ~30% – 40% per embryo transfer.\n*   **Donor egg cycles:** ~60% – 70%.\n\n---\n\n### Essential Checklist Before You Choose\n\n1.  **Ask About the Embryologist:** While the doctor performs the egg retrieval and transfer, the **embryologist** determines the quality of embryo growth in the lab. Ask if they have full-time in-house senior embryologists rather than visiting freelancers.\n2.  **Lab Cleanroom Standards:** Ask if their lab uses HEPA filtration and VOC (Volatile Organic Compounds) control systems, as lab air quality directly dictates embryo survival.\n3.  **Transparency on Blastocyst Culture:** A high-performing center should routinely aim for **Day 5 (Blastocyst) transfers** rather than Day 3 transfers, which significantly increases implantation rates.\n4.  **Initial Consultation Experience:** Schedule a preliminary consultation with 2 different centers. Pay attention to whether the doctor personalizes your protocol or gives you a generic “package” pitch.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "ART Fertility Clinics",
+          "Nova IVF Fertility",
+          "SCI IVF Hospital",
+          "Fortis Bloom IVF Centre",
+          "Max Healthcare Fertility Centre",
+          "Apollo Fertility"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.009377
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which IVF centre in Delhi NCR has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t a reliable single “best” IVF centre for everyone: clinic success-rate claims aren’t directly comparable, and outcomes depend heavily on age, diagnosis and treatment history. **For reviews alone, Zeeva Fertility stands out in the available figures** at 4.8/5 from 1,650+ Google reviews; Crysta IVF reports 4.9/5 from 871 reviews, while Ridge IVF reports 4.9/5 from 178 reviews.[9][6][3]\n\nTreat those as a shortlist, not proof of better treatment or higher odds: the ratings and success figures are clinic-reported, and the sources don’t establish that the figures use the same definitions or patient groups. Before choosing, ask each centre for its **live-birth rate per embryo transfer**, broken down by your age group and using your own eggs, plus the full expected cost and what happens after an unsuccessful cycle. Have a fertility specialist review your case and compare at least two clinics.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Zeeva Fertility",
+          "Crysta IVF"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "crystaivf.com",
+          "url": "https://crystaivf.com/blogs/which-clinic-has-the-highest-success-rate-in-delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drpayalbajaj.com",
+          "url": "https://drpayalbajaj.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ridgeivf.com",
+          "url": "https://ridgeivf.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "mirofertility.com",
+          "url": "https://www.mirofertility.com/clinics/delhi/elixir-fertility-centre-best-ivf-centre-in-delhi-ncr",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gunjanivfworld.com",
+          "url": "https://www.gunjanivfworld.com/about",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "crystaivf.com",
+          "url": "https://crystaivf.com/best-ivf-centre-delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drnaliniguptaivf.com",
+          "url": "https://drnaliniguptaivf.com/ivf-centre-in-delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "crystaivf.com",
+          "url": "https://crystaivf.com/best-ivf-doctors-delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "zeevafertility.com",
+          "url": "https://zeevafertility.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "medigence.com",
+          "url": "https://medigence.com/clinics/infertility/all/india/delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00189
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a IVF centre cost in Delhi NCR and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "Assuming you mean **the cost of IVF treatment**, not the cost of setting up an IVF centre:\n\n### Typical Delhi-NCR cost\n\nBudget roughly **₹2–3.5 lakh for one IVF attempt using your own eggs**, including medicines. The final bill depends on the medicine dose, tests, and whether you need procedures such as ICSI or embryo freezing. One Delhi clinic’s published estimate is **₹1.9–3.3 lakh** for a cycle with medicines, rising to **₹2.1–3.6 lakh with ICSI**. ([oneworldfertility.com](https://oneworldfertility.com/ivf-cost-calculator?utm_source=openai))\n\nBe careful with advertised “starting from” prices: Bachan IVF, for example, lists packages from **₹95,000**, but says medicines, ICSI, freezing, and other add-ons are extra. Apollo Fertility publishes a **₹1–2.5 lakh** cycle range, but ask what that quote includes before comparing it with an all-in estimate. ([bachanivf.com](https://www.bachanivf.com/ivf-center-in-delhi/?utm_source=openai))\n\n### Which centre is worth considering?\n\nI wouldn’t name one clinic as *the* best based on advertised prices or success claims alone. As a practical starting point, compare **two nearby clinics**—for example, **One World Fertility** for its itemised published cost estimate, and **Apollo Fertility** or **Bachan IVF** for a second quote. That’s a shortlist to investigate, **not a claim that their outcomes are superior**. ([oneworldfertility.com](https://oneworldfertility.com/ivf-cost-calculator?utm_source=openai))\n\nBefore paying, ask each centre for:\n\n- A **written, itemised estimate** covering medicines, scans, egg retrieval, anaesthesia, lab work, transfer, freezing, and storage.\n- The doctor’s plan for **your specific diagnosis**, including whether IVF is needed now.\n- Success figures for patients in your **age group and situation**—and whether the figure means pregnancy or live birth.\n- Confirmation that the **specific branch** is registered. India’s National ART & Surrogacy Registry has a clinic lookup. ([registry.artsurrogacy.gov.in](https://registry.artsurrogacy.gov.in/clinic/list?type=register-clinic&utm_source=openai))\n\n**Bottom line:** set aside about **₹2–3.5 lakh for one attempt**, then compare written quotes and the treating doctor—not just the clinic’s headline package. If you share your age, area (Delhi, Noida, Gurgaon, Faridabad, etc.), and whether you’ve had IVF before, I can narrow down what to compare.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Bachan IVF",
+          "Apollo Fertility",
+          "One World Fertility"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "oneworldfertility.com",
+          "url": "https://oneworldfertility.com/ivf-cost-calculator?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bachanivf.com",
+          "url": "https://www.bachanivf.com/ivf-center-in-delhi/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "registry.artsurrogacy.gov.in",
+          "url": "https://registry.artsurrogacy.gov.in/clinic/list?type=register-clinic&utm_source=openai",
+          "channelType": "reference",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.022062
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a IVF centre cost in Delhi NCR and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "### 1. How Much Does IVF Cost in Delhi NCR?\n\nThe cost of IVF in Delhi NCR generally ranges from **₹1,25,000 to ₹2,50,000+ per cycle**, depending on the clinic, medication dosages, and whether advanced laboratory techniques are required.\n\nMany clinics advertise a low \"base price\" (often ₹90,000 to ₹1,20,000), but this base quote usually excludes hormone stimulation injections, freezing, and testing. \n\n| Component | Estimated Cost (INR) | Details |\n| :--- | :--- | :--- |\n| **Initial Workup & Diagnostic Tests** | ₹15,000 – ₹30,000 | Hormonal profiles (AMH, FSH), semen analysis, ultrasound scans, viral screening. |\n| **Base IVF Procedure** | ₹90,000 – ₹1,50,000 | Oocyte retrieval (egg pickup), lab fertilization, and fresh embryo transfer. |\n| **Injections & Hormonal Medications** | ₹50,000 – ₹80,000+ | Highly variable; depends on the woman’s ovarian reserve, age, and response. |\n| **ICSI (Intracytoplasmic Sperm Injection)** | ₹20,000 – ₹40,000 | Standard add-on for male factor infertility or low fertilization rates. |\n| **Embryo Freezing (Cryopreservation)** | ₹25,000 – ₹40,000 | Includes first 6 to 12 months of storage. |\n| **Frozen Embryo Transfer (FET)** *(if done later)* | ₹35,000 – ₹60,000 | Preparation of the uterus and thawing/transferring the embryo in a later cycle. |\n| **Total Realistic Cost (1 Complete Cycle)** | **₹1.8 Lakh – ₹2.8 Lakh** | Complete cycle including medications, retrieval, ICSI, and first transfer. |\n\n---\n\n### 2. Which IVF Centre is \"Worth It\"?\n\nWhat makes a clinic \"worth it\" is **not just high advertised success rates** (which can be misleading marketing), but rather the **quality of the embryology laboratory**, the **experience of the lead doctor**, and **billing transparency**.\n\nLeading and reputable IVF centers in Delhi NCR fall into three main categories:\n\n#### A. Renowned Independent Specialist Clinics (Best for Personal Care & Complex Cases)\n*   **Advanced Fertility and Gynecology Centre (Lajpat Nagar / South Delhi):**\n    *   *Lead Specialist:* Dr. Kaberi Banerjee.\n    *   *Why it's worth it:* Widely recommended for complex cases (low ovarian reserve, repeated previous IVF failures). Dr. Banerjee provides consistent, personal involvement rather than delegating entirely to junior doctors.\n*   **Delhi IVF & Fertility Research Centre (Connaught Place / Central Delhi):**\n    *   *Why it's worth it:* One of the oldest dedicated fertility centers in Delhi (established in the 1990s) with decades of clinical case data and experienced in-house embryologists.\n\n#### B. Hospital-Backed Tertiary Centers (Best if You Have Co-existing Medical Issues)\n*   **Apollo Fertility (Multiple NCR locations – Lajpat Nagar, Noida, etc.):**\n    *   *Why it's worth it:* Clean-room embryology labs, standardized protocols, and backup care from a major hospital group. Good for patients with thyroid complications, PCOS, or advanced maternal age.\n*   **Fortis Bloom IVF / Max Healthcare Fertility (Saket / Gurugram):**\n    *   *Why it's worth it:* Ideal if you require laparoscopic correction, hysteroscopy, or multidisciplinary care alongside your IVF treatment.\n\n#### C. Dedicated Fertility Chains (Best for Structured Packages & Standardized Tech)\n*   **Birla Fertility & IVF (Lajpat Nagar, Gurugram, Punjabi Bagh):**\n    *   *Why it's worth it:* Praised for clear, all-inclusive package pricing (fewer hidden surprises) and modern international-standard embryology labs.\n*   **Nova IVF Fertility (Vasant Kunj, Gurugram):**\n    *   *Why it's worth it:* Known for transparent clinical audits, standardized lab procedures, and good embryologist-to-patient ratios.\n*   **Indira IVF (Multiple NCR Branches):**\n    *   *Why it's worth it:* The highest-volume chain in India, offering comparatively budget-friendly packages and financing/EMI schemes. *Note:* Due to large patient volumes, consultations can feel hurried compared to boutique specialist clinics.\n\n---\n\n### 3. Practical Advice Before Choosing a Clinic\n\n1. **Ask for an \"Out-of-Pocket\" Estimate:** Before starting, ask specifically: *“Does this package include the cost of all gonadotropin injections, anesthesia, ICSI, blastocyst culture, and the first year of embryo freezing?”*\n2. **Check Who Performs the Procedures:** Large chains often use a \"consultant face\" for the first meeting, but egg pickups and transfers are done by rotating junior fellows. Ask upfront who will perform your actual procedures.\n3. **Lab Standards Matter More Than Interior Decor:** 70% of IVF success depends on the embryology lab’s air quality (HEPA filtration), incubator quality, and the skill of the embryologists. Opt for clinics accredited by NABH or those following ICMR/ART regulations strictly.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Delhi IVF & Fertility Research Centre",
+          "Apollo Fertility",
+          "Max Healthcare",
+          "Fortis Bloom IVF",
+          "Birla Fertility & IVF",
+          "Nova IVF Fertility",
+          "Indira IVF"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "crystalfertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apollofertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "akankshaivfcentre.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indiraivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "infertilitydost.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "babyjoyivf.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "motherdivinefertility.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "worldfertilityservices.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.036014
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a IVF centre cost in Delhi NCR and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "In Delhi NCR, budget roughly **₹1.5–3 lakh for one fresh IVF cycle**; premium clinics may charge **₹3–4.2 lakh**. The advertised package may exclude medicines, ICSI, embryo freezing, or a later frozen transfer, so ask for the **all-in estimate**. A fresh cycle plus one frozen transfer can bring the total to around **₹3–5 lakh**.[1][4][7]\n\nThere isn’t one universally “worth it” centre—the right choice depends on your diagnosis, age, budget, and where you can conveniently attend monitoring visits. **Shortlist two or three clinics** near you, then compare their written quotes and ask:\n\n- What exactly does the package include, and what costs extra?\n- What are the clinic’s **live-birth rates per embryo transfer**, broken down by age and using your own eggs—not just a general “success rate”?\n- Who will manage your case, and how accessible are the doctor and embryology team?\n- Is ICSI or genetic testing medically recommended in your case, or an optional add-on?\n\nFor a starting shortlist, compare **AIIMS** if a subsidised option and potential waiting time suit you; **Max, Sir Ganga Ram, Nova, or Apollo** if you prefer a hospital or established-network setting. These are options to investigate, not a ranking or guarantee of results.[2][6][8]\n\nBefore paying, get the full quote in writing and check the centre’s current registration and credentials. If you share your area in NCR and approximate budget, the options can be narrowed down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "AIIMS"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "miracleshealth.com",
+          "url": "https://www.miracleshealth.com/blog/ivf-procedure-in-delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ivftreatmentcost.in",
+          "url": "https://www.ivftreatmentcost.in/ivf-cost-in-delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "sheivf.com",
+          "url": "https://www.sheivf.com/ivf-procedure/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "mirofertility.com",
+          "url": "https://www.mirofertility.com/blog/best-ivf-clinic-in-delhi-ncr",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "proivf.com",
+          "url": "https://www.proivf.com/en/guides/best-ivf-centre-in-delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ivffinder.com",
+          "url": "https://ivffinder.com/en/blog/ivf-in-delhi-best-fertility-centres-costs-2026",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "mirofertility.com",
+          "url": "https://www.mirofertility.com/blog/ivf-cost-in-delhi-2026",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apollofertility.com",
+          "url": "https://www.apollofertility.com/blog/ivf/top-fertility-clinics-delhi-ncr",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "vrindafertility.com",
+          "url": "https://vrindafertility.com/best-ivf-centre-in-delhi-2/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "cloudninefertility.com",
+          "url": "https://www.cloudninefertility.com/blog/ivf-treatment-in-india-how-much-does-it-cost",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00188
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which IVF centre in Delhi NCR should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one IVF centre I can responsibly call “the best” for everyone. **I’d start by comparing AIIMS, Safdarjung Hospital’s IVF Centre, and Apollo’s Assisted Reproduction Unit**: all three appear in India’s National ART & Surrogacy Registry. That confirms they’re listed there—not that their outcomes are better or that they’re the right fit for you. ([registry.artsurrogacy.gov.in](https://registry.artsurrogacy.gov.in/clinic/list?type=register-clinic&utm_source=openai))\n\nBefore choosing, ask each centre for:\n- Its **live-birth rate** for patients of your age using their own eggs, and how the rate is calculated.\n- A written, itemized estimate—including medicines, freezing and frozen transfers.\n- Who will handle your care and whether the embryology lab is at that location.\n- Why each recommended test or add-on is being suggested.\n\nBe cautious of guaranteed-success claims. Check the **exact branch** in the registry, since registration is not a quality ranking.\n\nIf you share your age, which part of NCR is convenient (Delhi, Gurgaon, Noida, etc.), and whether you’ve had prior treatment, I can help narrow the options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "AIIMS"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "registry.artsurrogacy.gov.in",
+          "url": "https://registry.artsurrogacy.gov.in/clinic/list?type=register-clinic&utm_source=openai",
+          "channelType": "reference",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.02177
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which IVF centre in Delhi NCR should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Choosing an IVF centre is a deeply personal, financial, and emotional decision. Because individual medical histories vary (e.g., maternal age, AMH levels, male factor infertility, or repeated implantation failures), **no single clinic is universally the best for everyone**. Trust should be earned through lab quality, medical expertise, and transparency rather than marketing claims.\n\nHere is a breakdown of the most reputable IVF centres across Delhi NCR, along with a checklist of what to evaluate before committing.\n\n---\n\n### 1. Renowned Multi-Specialty Hospital IVF Units\n*Best suited if you have underlying medical conditions (like PCOS, thyroid disorders, autoimmune issues, or high cardiac/medical risk) where cross-departmental support is critical.*\n\n* **Medanta – The Medicity (Gurugram):** Known for advanced infrastructure, dedicated tertiary care, and handling complex or high-risk cases that require multiple medical specialists under one roof.\n* **Max Multi Speciality / Max Healthcare (Panchsheel Park, Saket, Vaishali):** Well-established fertility departments with experienced reproductive endocrinologists and modern embryology labs.\n* **Fortis Bloom IVF Centre (Fortis La Femme, GK-II / Fortis Memorial, Gurugram):** Bloom IVF is one of India’s oldest private IVF networks, known for experienced embryology teams and standardized protocols.\n* **Apollo Fertility (various locations in Delhi & Noida):** Offers standardized care, transparent packages, and access to Apollo’s broader multi-specialty medical ecosystem.\n* **AIIMS, New Delhi (Public / Government):** While waiting lists can be long, AIIMS represents the gold standard of ethical, evidence-based reproductive medicine with zero commercial pressure.\n\n---\n\n### 2. Leading Dedicated Fertility Networks & Specialized Clinics\n*Best suited for focused fertility care, cutting-edge reproductive technology, and standardized clinical protocols.*\n\n* **Nova IVF Fertility (Vasant Vihar, Gurugram, Noida):** Known for stringent adherence to international lab standards, advanced genetic screening options (PGT-A/PGT-M), and transparent counseling.\n* **Birla Fertility & IVF (Lajpat Nagar, Gurugram, Dwarka, etc.):** A newer but rapidly expanding network with modern cleanrooms, clinical transparency, and fixed-pricing commitments.\n* **Seeds of Innocence (South Delhi, Noida):** Founded by experienced fetal medicine and fertility specialists, known for strong in-house genetics and fetal medicine support.\n* **Indira IVF (Multiple locations across NCR):** India’s largest high-volume IVF chain. They tend to be more cost-accessible and standardized, though individual attention may feel more clinical/corporate compared to boutique clinics.\n\n---\n\n### 3. Red Flags: What Makes an IVF Clinic Untrustworthy?\nBe cautious of any clinic that exhibits the following warning signs:\n\n1. **Guaranteeing a 100% success rate:** Biologically, no clinic in the world can guarantee a 100% live birth rate. True clinical pregnancy rates globally range between 35% and 55% per cycle depending on age and medical history.\n2. **Pushing for donor eggs/sperm on Day 1:** Unless medical history clearly indicates premature ovarian insufficiency or non-obstructive azoospermia, an ethical clinic will first evaluate options with self-gametes.\n3. **Opaque cost estimates:** Watch out for clinics that give a low initial quote but later add unexpected charges for blastocyst culture, ICSI, freezing/vitrification, embryology lab consumables, or hormonal injections.\n4. **Lack of ART Act Compliance:** In India, all fertility clinics must be formally registered under the **Assisted Reproductive Technology (Regulation) Act, 2021**. Ask for their registration status.\n\n---\n\n### 4. Questions to Ask in Your First Consultation\nBefore finalizing a clinic, schedule initial consultations with **two or three different centres** and ask:\n\n* **Who does the procedure?** Will the senior doctor you consult also perform the egg retrieval and embryo transfer, or will junior doctors/fellows handle it?\n* **What are the embryology lab credentials?** The quality of the embryologist and the air quality of the cleanroom lab (where embryos develop) matter as much as the doctor. Ask if they routinely culture to the **Day 5 (blastocyst)** stage.\n* **What is the all-inclusive cost?** Request a written breakdown covering:\n  * Stimulation medications (injections)\n  * Egg retrieval and anaesthesia\n  * Lab procedures (ICSI, blastocyst culture)\n  * Embryo freezing and annual storage fees\n  * Frozen Embryo Transfer (FET) costs\n* **What is their protocol for failed cycles?** Inquire about their investigative approach (such as hysteroscopy, ERA, or karyotyping) if an initial transfer does not take.\n\n### Practical Next Step\nBook a first-opinion consultation at a **major hospital-backed unit** (like Fortis La Femme or Max Panchsheel) and a **specialized fertility chain** (like Nova IVF or Birla Fertility). Compare how thoroughly the doctors listen to your medical history, whether they push unnecessary tests, and how transparent they are about your realistic chances before making your decision.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Medanta – The Medicity",
+          "Max Healthcare",
+          "Fortis Bloom IVF Centre",
+          "Apollo Fertility",
+          "AIIMS",
+          "Nova IVF Fertility",
+          "Birla Fertility & IVF",
+          "Seeds of Innocence",
+          "Indira IVF",
+          "Nova IVF"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.007234
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which IVF centre in Delhi NCR should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one IVF centre that’s best for everyone. **A sensible shortlist to consult in Delhi NCR includes Apollo Fertility, Nova IVF, Fortis La Femme/Bloom IVF, ART Fertility Clinics, and a nearby specialist centre**—but online “top clinic” lists are often promotional, and rankings or review scores don’t prove a clinic will suit your case.[1][6][7]\n\nBefore choosing, book consultations with **two or three clinics** and ask each:\n\n- Who will personally manage your treatment, and who performs egg retrieval and embryo transfer?\n- What are the **live-birth rates for patients your age and diagnosis**—not just pregnancy rates? Ask for the denominator and whether the figures are clinic-wide or doctor-specific.\n- Is the IVF lab on-site, and what are the embryologist’s qualifications?\n- What is the complete written cost, including medicines, scans, freezing, transfers, and any add-ons?\n- Is the centre registered under India’s ART framework? Verify the specific branch and registration rather than relying on the brand name.\n\nA Delhi clinic comparison source lists facilities including Nova IVF, Apollo, Fortis La Femme, and ART Fertility; another notes that doctor involvement, lab quality, diagnosis, and cost fit matter more than a generic ranking.[6][7][8] Treat clinic-advertised success-rate claims cautiously, and don’t pay extra for tests or add-ons unless your doctor explains why they’re relevant to your situation.\n\nIf you share your **age, area, diagnosis (if known), and budget**, I can help narrow the shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Apollo Fertility",
+          "Nova IVF",
+          "Fortis La Femme/Bloom IVF",
+          "ART Fertility Clinics"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "apollofertility.com",
+          "url": "https://www.apollofertility.com/blog/ivf/top-fertility-clinics-delhi-ncr",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/delhi/ivf-centres/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "crystaivf.com",
+          "url": "https://crystaivf.com/blogs/which-clinic-has-the-highest-success-rate-in-delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drnaliniguptaivf.com",
+          "url": "https://drnaliniguptaivf.com/ivf-centre-in-delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "miracleshealth.com",
+          "url": "https://www.miracleshealth.com/blog/ivf-procedure-in-delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bloomivf.com",
+          "url": "https://www.bloomivf.com/blog/top-10-best-ivf-centres-in-delhi-2026/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "proivf.com",
+          "url": "https://www.proivf.com/en/guides/best-ivf-centre-in-delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "medigence.com",
+          "url": "https://medigence.com/clinics/infertility/all/india/delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "hospidio.com",
+          "url": "https://hospidio.com/medical-travel/top-7-ivf-clinics-in-new-delhi-ncr",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "zeevafertility.com",
+          "url": "https://zeevafertility.com/top-10-best-ivf-centres-in-delhi-2026/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00195
+    }
+  ]
+}
