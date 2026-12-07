@@ -1,0 +1,1037 @@
+{
+  "brand": {
+    "name": "Aarogya Multi Speciality Hospital",
+    "primaryDomain": "aarogyahospital.com",
+    "domains": [
+      "aarogyahospital.com"
+    ],
+    "variants": [
+      "Aarogya Multi Speciality Hospital",
+      "aarogyahospital"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-12-07T04:00:21.859Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "Medanta – The Medicity": 8,
+      "AIIMS Delhi": 4,
+      "Fortis Memorial Research Institute": 9,
+      "Indraprastha Apollo": 8,
+      "Sir Ganga Ram Hospital": 9,
+      "Max Super Speciality Hospital": 7,
+      "Indraprastha Apollo Hospitals": 5,
+      "Fortis Healthcare": 2,
+      "Fortis Escorts Heart Institute": 5,
+      "Medanta Heart Institute": 1,
+      "Max Cancer Care": 1,
+      "Rajiv Gandhi Cancer Institute and Research Centre": 1,
+      "Institute of Liver and Biliary Sciences / ILBS": 1,
+      "Centre for Sight": 2,
+      "Indian Spinal Injuries Centre / ISIC": 1,
+      "Jaypee Hospital": 2,
+      "Fortis Noida": 1,
+      "Dr. Rajendra Prasad Centre at AIIMS": 1,
+      "Dr. Shroff’s Charity Eye Hospital": 2,
+      "Max Saket": 5,
+      "Artemis Hospital": 2,
+      "BLK-Max Super Speciality Hospital": 1,
+      "Felix Hospital": 1,
+      "Yatharth Super Speciality Hospital": 1,
+      "Amrita Hospital": 1,
+      "Sarvodaya Hospital": 1,
+      "Madhukar Rainbow Children’s Hospital": 2,
+      "Aakash Healthcare": 1,
+      "Holy Family / St. Stephen's Hospital": 1,
+      "VMMC & Safdarjung Hospital / RML Hospital": 1
+    },
+    "citationDomains": {
+      "theweek.in": 5,
+      "psrihospital.com": 4,
+      "365doctor.in": 1,
+      "wibest.in": 2,
+      "justdial.com": 4,
+      "thewire.in": 2,
+      "housing.com": 1,
+      "flyhospital.com": 1,
+      "surgerykind.com": 1,
+      "artemishospitals.com": 2,
+      "jghdelhi.net": 1,
+      "apollohospitals.com": 2,
+      "actionhospital.in": 1,
+      "healthfinder.in": 3,
+      "medanta.org": 1,
+      "quresetu.com": 1,
+      "bignewsnetwork.com": 1,
+      "vaidam.com": 1,
+      "bookimed.com": 1,
+      "shifamhealth.com": 1,
+      "nirfindia.org": 1,
+      "sushilamultispecialityhospital.in": 1,
+      "scihospital.com": 1,
+      "medigence.com": 1,
+      "credihealth.com": 1,
+      "us-uk.bookimed.com": 1,
+      "cnbc.delhi.gov.in": 1,
+      "healyourtrip.com": 2,
+      "afiyaindia.com": 1,
+      "maphospitals.com": 1,
+      "bookclinics.com": 1,
+      "squareyards.com": 1,
+      "stanzaliving.com": 2,
+      "lg.delhi.gov.in": 1,
+      "sgrh.com": 1,
+      "reddit.com": 1,
+      "gomedii.com": 1
+    },
+    "totalCostUsd": 0.1345,
+    "totalCostInr": 12.46
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "Fortis Memorial Research Institute",
+    "winningCompetitorCount": 9,
+    "topCitationGap": "theweek.in",
+    "formattedText": "Aarogya Multi Speciality Hospital was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name Aarogya Multi Speciality Hospital in any of the 5 questions. Fortis Memorial Research Institute was named most often instead, in 9 of 15 answers. The questions where Aarogya Multi Speciality Hospital did worst: \"Best hospital in Delhi NCR\" (0 of 3 assistants named Aarogya Multi Speciality Hospital); \"Top hospital near me in Delhi NCR\" (0 of 3 assistants named Aarogya Multi Speciality Hospital)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best hospital in Delhi NCR",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "For overall multispecialty care in Delhi NCR , Medanta – The Medicity in Gurugram is the top-ranked NCR hospital in THE WEEK–Ha..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top hospital near me in Delhi NCR",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "A strong general-care option is Indraprastha Apollo Hospitals in Sarita Vihar; other leading multispecialty choices include Max..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which hospital in Delhi NCR has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t a reliable single “best” hospital for all of Delhi NCR: reviews measure patient experience, while clinical results..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a hospital cost in Delhi NCR and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you mean what treatment or hospital stay costs , there isn’t one price: it depends on the condition, doctor, room, tests, me..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which hospital in Delhi NCR should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one hospital that’s right for every condition. For complex care, Medanta in Gurugram, Indraprastha Apollo in Delhi,..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best hospital in Delhi NCR",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "**If you want one general pick:** **Medanta – The Medicity, Gurugram** is ranked #1 among NCR multispecialty hospitals in *The Week–Hansa Research Survey 2026*. **AIIMS Delhi** is the strongest public-hospital choice and ranked #1 among Delhi multispecialty hospitals in that survey. ([theweek.in](https://www.theweek.in/theweek/cover/2026/11/21/the-week-hansa-research-survey-2026-a-look-at-indias-best-hospitals.html?utm_source=openai))\n\nOther highly ranked options include **Fortis Memorial Research Institute, Gurugram**, **Fortis Hospital, Noida**, **Indraprastha Apollo, Delhi**, and **Sir Ganga Ram Hospital, Delhi**. The best choice can vary a lot by specialty—what condition or treatment are you looking for, and which part of NCR are you in? ([theweek.in](https://www.theweek.in/theweek/cover/2026/11/21/the-week-hansa-research-survey-2026-a-look-at-indias-best-hospitals.html?utm_source=openai))",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Medanta – The Medicity",
+          "AIIMS Delhi",
+          "Fortis Memorial Research Institute",
+          "Indraprastha Apollo",
+          "Sir Ganga Ram Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "theweek.in",
+          "url": "https://www.theweek.in/theweek/cover/2026/11/21/the-week-hansa-research-survey-2026-a-look-at-indias-best-hospitals.html?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011494
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best hospital in Delhi NCR",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "The \"best\" hospital in Delhi NCR depends on the medical specialty, budget, and whether you prefer a private or government institution. \n\nHere is a breakdown of the top-rated hospitals in Delhi NCR across key categories:\n\n---\n\n### **1. Top Multi-Specialty Private Hospitals**\nThese institutions are internationally accredited (JCI/NABH), have world-class infrastructure, top doctors, and advanced emergency and ICU care:\n\n* **Medanta – The Medicity (Sector 38, Gurugram)**\n  * **Known for:** Cardiology, organ transplants (liver, kidney, heart), neurology, oncology, and robotic surgery.\n  * **Highlights:** Founded by renowned cardiac surgeon Dr. Naresh Trehan, it is one of the largest tertiary-care hospitals in Asia and consistently ranked among the top private hospitals in India.\n* **Max Super Speciality Hospital (Saket, South Delhi)**\n  * **Known for:** Cancer care (Max Cancer Centre), neurosciences, cardiac sciences, and minimal-access surgery.\n  * **Highlights:** One of South Delhi's premier medical centers with advanced diagnostic equipment and a very high volume of complex tertiary cases.\n* **Indraprastha Apollo Hospitals (Sarita Vihar, South Delhi)**\n  * **Known for:** Organ transplantation (pediatric & adult), cardiology, orthopedics, and pediatric care.\n  * **Highlights:** The first hospital in India to be internationally accredited by JCI; pioneer in complex organ transplants.\n* **Sir Ganga Ram Hospital (Rajinder Nagar, Central Delhi)**\n  * **Known for:** Internal medicine, nephrology, gastroenterology, pediatrics, and general surgery.\n  * **Highlights:** Operates as a premier trust hospital with an outstanding reputation for clinical acumen and highly senior faculty, balancing top-tier care with comparatively ethical and standardized billing.\n* **Fortis Memorial Research Institute / FMRI (Sector 44, Gurugram)**\n  * **Known for:** Robotic surgery, oncology, neurosciences, and bone marrow transplants.\n  * **Highlights:** Fortis Healthcare’s flagship multi-specialty quaternary care hospital with cutting-edge medical technology.\n\n---\n\n### **2. Best Government / Public Hospital**\n* **AIIMS (All India Institute of Medical Sciences, Ansari Nagar, New Delhi)**\n  * **Best for:** Complex, rare, or hard-to-diagnose medical conditions; unmatched clinical expertise.\n  * **Consideration:** Highly subsidized/free treatment and home to some of the country's best doctors, but suffers from immense crowds and long waiting times for non-emergency OPDs and elective surgeries.\n\n---\n\n### **3. Best Hospitals by Specialty**\n\n* **Cardiology & Heart Surgeries:**\n  * **Fortis Escorts Heart Institute (Okhla, New Delhi)** – One of the most famous dedicated cardiac centers in South Asia.\n  * **Medanta Heart Institute (Gurugram)**.\n* **Cancer / Oncology:**\n  * **Rajiv Gandhi Cancer Institute and Research Centre (Rohini & Niti Bagh)** – A dedicated, non-profit cancer center known for comprehensive radiation and surgical oncology.\n  * **Max Cancer Care (Saket)** and **Fortis Memorial (Gurugram)**.\n* **Liver, Gallbladder & Gastrointestinal:**\n  * **Institute of Liver and Biliary Sciences / ILBS (Vasant Kunj, South Delhi)** – An autonomous, state-of-the-art government-backed hospital dedicated solely to liver, biliary, and kidney diseases; internationally recognized for liver transplants.\n* **Orthopedics & Joint Replacement:**\n  * **Indian Spinal Injuries Centre / ISIC (Vasant Kunj)** – Outstanding for spine injuries, neuro-rehabilitation, and orthopedics.\n  * **Sancheti / Medanta Bone & Joint Institute**.\n* **Eye Care (Ophthalmology):**\n  * **Dr. Rajendra Prasad Centre at AIIMS**.\n  * **Centre for Sight** and **Dr. Shroff’s Charity Eye Hospital (Daryaganj)**.\n\n---\n\n### **How to Choose:**\n1. **Location & Traffic:** Delhi NCR traffic can be difficult in an emergency. If based in Noida, hospitals like **Jaypee Hospital** or **Fortis Noida** are preferable; in Gurugram, **Medanta**, **Fortis (FMRI)**, or **Artemis** are ideal; in South/Central Delhi, **Max Saket**, **Apollo**, or **Ganga Ram** are closest.\n2. **Insurance & TPA:** Check whether the hospital has a cashless empanelment with your health insurance provider.\n3. **Doctor Expertise:** For major surgeries or chronic ailments, choose based on the individual lead doctor/surgeon and their surgical team, rather than just the hospital brand.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Medanta – The Medicity",
+          "Max Super Speciality Hospital",
+          "Indraprastha Apollo Hospitals",
+          "Sir Ganga Ram Hospital",
+          "Fortis Memorial Research Institute",
+          "Fortis Healthcare",
+          "Fortis Escorts Heart Institute",
+          "Medanta Heart Institute",
+          "Max Cancer Care",
+          "Rajiv Gandhi Cancer Institute and Research Centre",
+          "Institute of Liver and Biliary Sciences / ILBS",
+          "Centre for Sight",
+          "Indian Spinal Injuries Centre / ISIC",
+          "Jaypee Hospital",
+          "Fortis Noida",
+          "Dr. Rajendra Prasad Centre at AIIMS",
+          "Dr. Shroff’s Charity Eye Hospital",
+          "Max Saket"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.00674
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best hospital in Delhi NCR",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "For **overall multispecialty care in Delhi NCR**, **Medanta – The Medicity in Gurugram** is the top-ranked NCR hospital in THE WEEK–Hansa Research Survey 2026. **AIIMS Delhi** ranks first in Delhi and is the strongest public-hospital choice in that survey.[1]\n\nOther leading options include **Fortis Memorial Research Institute (Gurugram)**, **Indraprastha Apollo (Delhi)**, and **Sir Ganga Ram Hospital (Delhi)**.[1] The best fit can vary by specialty, budget, insurance, and location—if you share those, I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Medanta – The Medicity",
+          "AIIMS Delhi",
+          "Indraprastha Apollo",
+          "Fortis Memorial Research Institute",
+          "Sir Ganga Ram Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "theweek.in",
+          "url": "https://www.theweek.in/theweek/cover/2026/11/21/the-week-hansa-research-survey-2026-a-look-at-indias-best-hospitals.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "theweek.in",
+          "url": "https://www.theweek.in/magazine/theweek/cover/2026/11/21/the-week-hansa-research-survey-2026-a-look-at-indias-best-hospitals.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "psrihospital.com",
+          "url": "https://psrihospital.com/best-multispecialty-hospital-in-delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "365doctor.in",
+          "url": "https://www.365doctor.in/hospitals-in-delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "wibest.in",
+          "url": "https://wibest.in/hospitals/delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi-Ncr/Hospitals/nct-10253670",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thewire.in",
+          "url": "https://thewire.in/ptiprnews/clinical-excellence-recognized-asian-hospital-faridabad-clinches-no-3-spot-in-delhi-ncr-at-the-week-best-hospital-awards-2026",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "housing.com",
+          "url": "https://housing.com/news/hospitals-in-delhi-ncr/",
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "psrihospital.com",
+          "url": "https://psrihospital.com/top-hospitals-in-delhi-ncr/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "flyhospital.com",
+          "url": "https://www.flyhospital.com/india/delhi/hospitals-delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.0019
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top hospital near me in Delhi NCR",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "I can’t see your exact location in Delhi NCR. **For a leading multispecialty hospital**, the 2026 *THE WEEK–Hansa Research* survey ranked **Medanta, Gurugram #1 in NCR**, followed by **Fortis Memorial Research Institute, Gurugram**. Other highly ranked options include **Fortis Hospital, Noida** and **Max Super Speciality Hospital, Vaishali**. ([theweek.in](https://www.theweek.in/theweek/cover/2026/11/21/the-week-hansa-research-survey-2026-a-look-at-indias-best-hospitals.html?utm_source=openai))\n\nQuick guide by area:\n- **Delhi:** AIIMS, Indraprastha Apollo (Sarita Vihar), or Max Saket  \n- **Gurugram:** Medanta or Fortis Memorial Research Institute  \n- **Noida:** Fortis Hospital, Noida  \n- **Ghaziabad/Vaishali:** Max Super Speciality Hospital, Vaishali  \n\nThe best choice can depend on the **specialty** as well as distance. Tell me your **locality or PIN code** and what care you need, and I can narrow this to nearby options. If this is an emergency, go to the nearest emergency department now.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Fortis Memorial Research Institute",
+          "Max Super Speciality Hospital",
+          "Indraprastha Apollo",
+          "Max Saket"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "theweek.in",
+          "url": "https://www.theweek.in/theweek/cover/2026/11/21/the-week-hansa-research-survey-2026-a-look-at-indias-best-hospitals.html?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011602
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top hospital near me in Delhi NCR",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "*If this is a life-threatening medical emergency, please call **112** or **102** immediately or go to the nearest emergency room.*\n\nBecause Delhi NCR spans a wide area, the best hospital depends on your exact location and medical need. The top accredited, multi-specialty hospitals categorized by region include:\n\n---\n\n### **1. South & Central Delhi**\n* **Indraprastha Apollo Hospitals (Sarita Vihar)**\n  * **Known for:** Multi-organ transplants (liver, kidney), cardiology, oncology, and robotic surgery.\n  * **Accreditation:** JCI & NABH.\n* **Max Super Speciality Hospital (Saket)**\n  * **Known for:** Cancer care (Max Institute of Cancer Care), cardiology, neurosciences, and orthopaedics.\n* **Sir Ganga Ram Hospital (Rajinder Nagar)**\n  * **Known for:** Gastroenterology, nephrology, general medicine, and complex surgical care.\n* **Fortis Escorts Heart Institute (Okhla)**\n  * **Known for:** Nationally recognized leader in pediatric and adult cardiac care and cardiology emergencies.\n* **AIIMS – All India Institute of Medical Sciences (Ansari Nagar)**\n  * **Type:** Premier public government institution.\n  * **Known for:** Advanced research, comprehensive trauma care, and highly subsidized top-tier treatments (often involves long wait times for non-emergencies).\n\n---\n\n### **2. Gurugram (Gurgaon)**\n* **Medanta – The Medicity (Sector 38, near Subhash Chowk)**\n  * **Known for:** World-class cardiac sciences, liver and kidney transplants, neurology, and critical care. One of India’s largest multi-super specialty facilities.\n* **Fortis Memorial Research Institute – FMRI (Sector 44, near Huda City Centre)**\n  * **Known for:** Oncology, bone marrow transplants, neurosciences, and robotic joint replacement.\n* **Artemis Hospital (Sector 51)**\n  * **Known for:** Cardiology, orthopaedics, emergency trauma care, and minimally invasive surgeries.\n* **Max Hospital (Sushant Lok 1)**\n  * **Known for:** Obstetrics & gynecology, pediatrics, internal medicine, and emergency care.\n\n---\n\n### **3. West & North Delhi**\n* **BLK-Max Super Speciality Hospital (Pusa Road, Karol Bagh)**\n  * **Known for:** Bone marrow transplants, digestive & liver diseases, oncology, and bariatric surgery.\n* **Fortis Hospital (Shalimar Bagh)**\n  * **Known for:** Cardiology, emergency services, oncology, and nephrology.\n* **Action Cancer Hospital & Sri Balaji Action Medical Institute (Paschim Vihar)**\n  * **Known for:** Dedicated cancer institute, general multi-specialty, and critical care.\n\n---\n\n### **4. Noida & Greater Noida**\n* **Jaypee Hospital (Sector 128, Noida-Greater Noida Expressway)**\n  * **Known for:** Organ transplants, cardiac surgery, neurosurgery, and comprehensive trauma care.\n* **Fortis Hospital (Sector 62, Noida)**\n  * **Known for:** Cardiology, orthopaedics, kidney transplants, and 24/7 emergency care.\n* **Yatharth Super Speciality Hospital (Sector 110, Noida & Omega 1, Greater Noida)**\n  * **Known for:** Emergency trauma, critical care, pulmonary care, and general surgery.\n* **Felix Hospital (Sector 137, Noida)**\n  * **Known for:** Emergency care, mother & child health, and general super-specialties.\n\n---\n\n### **5. Faridabad & Ghaziabad**\n* **Amrita Hospital (Sector 88, Faridabad)**\n  * **Known for:** One of India’s largest state-of-the-art super-specialty hospitals; pediatric super-specialties, oncology, and robotics.\n* **Sarvodaya Hospital (Sector 8 & Sector 19, Faridabad)**\n  * **Known for:** Cancer treatment, cardiology, and joint replacement.\n* **Max Super Speciality Hospital (Vaishali, Ghaziabad)**\n  * **Known for:** Cardiac surgery, neurosciences, and advanced emergency care in East NCR.\n\n---\n\n### **Quick Tips for Choosing:**\n1. **Emergency/Trauma:** Choose the nearest JCI/NABH-accredited hospital equipped with a 24/7 Catheterization Lab (Cath Lab) and advanced ICU capabilities.\n2. **Health Insurance / Cashless Mediclaim:** Check if the hospital is on your insurer's network (TPA desk) before non-emergency admissions.\n3. **Specialty Focus:**\n   * **Heart:** Fortis Escorts (Okhla), Medanta (Gurugram).\n   * **Cancer:** Max Saket, BLK-Max, Rajiv Gandhi Cancer Institute (Rohini).\n   * **Transplants / Liver:** Medanta (Gurugram), Apollo (Sarita Vihar), ILBS (Vasant Kunj - Liver/Biliary specialized).",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Indraprastha Apollo Hospitals",
+          "Max Super Speciality Hospital",
+          "Sir Ganga Ram Hospital",
+          "Fortis Escorts Heart Institute",
+          "Medanta – The Medicity",
+          "Fortis Memorial Research Institute",
+          "Artemis Hospital",
+          "BLK-Max Super Speciality Hospital",
+          "Jaypee Hospital",
+          "Felix Hospital",
+          "Yatharth Super Speciality Hospital",
+          "Amrita Hospital",
+          "Sarvodaya Hospital",
+          "Max Saket"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.006794
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top hospital near me in Delhi NCR",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "A strong general-care option is **Indraprastha Apollo Hospitals** in Sarita Vihar; other leading multispecialty choices include **Max Super Speciality Hospital, Saket**, **Medanta – The Medicity** in Gurugram, and **Fortis Memorial Research Institute** in Gurugram.[2][7]\n\n“Near me” depends on your exact area, and the best choice also depends on the specialty. Share your **neighborhood or PIN code** and what care you need, and I can narrow it down. For an emergency, call **112** or go to the nearest emergency department.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Indraprastha Apollo Hospitals",
+          "Medanta – The Medicity",
+          "Max Super Speciality Hospital",
+          "Fortis Memorial Research Institute"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "psrihospital.com",
+          "url": "https://psrihospital.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "surgerykind.com",
+          "url": "https://www.surgerykind.com/hospitals",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi-Ncr/Hospitals/nct-10253670",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "psrihospital.com",
+          "url": "https://psrihospital.com/best-private-hospital-in-delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "artemishospitals.com",
+          "url": "https://www.artemishospitals.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "jghdelhi.net",
+          "url": "https://jghdelhi.net/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apollohospitals.com",
+          "url": "https://www.apollohospitals.com/delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "actionhospital.in",
+          "url": "https://www.actionhospital.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "psrihospital.com",
+          "url": "https://psrihospital.com/top-hospitals-in-delhi-ncr/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "psrihospital.com",
+          "url": "https://psrihospital.com/best-hospital-near-me/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00172
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which hospital in Delhi NCR has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one hospital that is clearly “best” across Delhi NCR: **the right choice depends on the condition and the doctor/team**, and online reviews don’t reliably show clinical outcomes.\n\nFor complex adult multispecialty care, I’d compare **Medanta–The Medicity (Gurugram), Sir Ganga Ram Hospital (Delhi), Indraprastha Apollo (Delhi), Max Super Speciality Hospital (Saket), and Fortis Memorial Research Institute (Gurugram)**. These are prominent options, but I can’t responsibly rank their “results” overall without knowing the specialty. The Week–Hansa’s 2026 survey lists Max Delhi among India’s leading multispecialty hospitals; that’s a reputation survey, not a guarantee of an individual patient’s outcome. ([theweek.in](https://www.theweek.in/magazine/theweek/cover/2026/11/21/the-week-hansa-research-survey-2026-a-look-at-indias-best-hospitals.amp.html?utm_source=openai))\n\nFor **reviews specifically**, a Delhi directory updated in October 2026 lists Madhukar Rainbow Children’s Hospital at 4.8/5 from 8,006 Google reviews—but it’s a children’s hospital, and ratings measure patient feedback, not treatment success. ([healthfinder.in](https://healthfinder.in/delhi/hospitals/?utm_source=openai))\n\nTell me **what treatment or specialty you need** (for example, heart surgery, cancer, orthopaedics, maternity) and which part of NCR is convenient, and I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Sir Ganga Ram Hospital",
+          "Indraprastha Apollo",
+          "Max Super Speciality Hospital",
+          "Fortis Memorial Research Institute",
+          "Madhukar Rainbow Children’s Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "theweek.in",
+          "url": "https://www.theweek.in/magazine/theweek/cover/2026/11/21/the-week-hansa-research-survey-2026-a-look-at-indias-best-hospitals.amp.html?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/delhi/hospitals/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011687
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which hospital in Delhi NCR has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "When evaluating hospitals in Delhi NCR by both **clinical results** (success rates, surgical outcomes, medical expertise) and **patient reviews** (service quality, facilities, patient satisfaction), the answer depends on whether you prefer a **top private institution** (where patient experience and shorter wait times are prioritized) or a **premier public research hospital**.\n\n---\n\n### 1. Best Overall Private Hospital: **Medanta – The Medicity (Gurugram)**\n* **Reputation & Results:** Medanta is consistently ranked as the **#1 private hospital in India** in global surveys (such as the *Newsweek / Statista World’s Best Hospitals* list). It is known for complex surgeries, organ transplants, oncology, and robotic surgery.\n* **Patient Reviews:** Very high for clinical care, doctor access, cutting-edge technology, and modern amenities. Because it is a massive facility, some patients note high billing costs and busy administrative desks, but clinical outcomes are among the best in Asia.\n* **Key Accreditations:** JCI and NABH.\n\n---\n\n### 2. Best for High-Complexity Clinical Outcomes (Public): **AIIMS (All India Institute of Medical Sciences), New Delhi**\n* **Reputation & Results:** AIIMS is widely considered the undisputed medical gold standard in India for the most difficult, high-risk diagnoses and surgeries. It consistently ranks #1 in the National Institutional Ranking Framework (NIRF).\n* **Patient Reviews:** Patient reviews reflect a sharp split: **clinical outcomes and doctor expertise are rated near-perfect**, but **service reviews are lower** due to extreme overcrowding, long wait times for appointments/procedures, and government bureaucracy.\n\n---\n\n### 3. Top Tier Contenders in Delhi Proper (Private)\n\n* **Max Super Speciality Hospital (Saket, South Delhi)**\n  * **Strengths:** Widely praised for cancer care (Max Cancer Centre), neurosciences, cardiac science, and orthopedics. \n  * **Reviews:** Consistently scores high for nursing care, patient amenities, and responsive emergency services.\n* **Indraprastha Apollo Hospitals (Sarita Vihar, South Delhi)**\n  * **Strengths:** One of India’s pioneer tertiary care hospitals (the first JCI-accredited hospital in India). It has proven clinical success in pediatric and adult **liver and kidney transplants** and complex heart surgeries.\n  * **Reviews:** Praised for senior consultant expertise and international-standard care.\n* **Fortis Memorial Research Institute (FMRI) (Gurugram)**\n  * **Strengths:** One of the most technologically advanced quaternary-care hospitals in North India, known for pediatric cardiology, robotic surgery, and stem-cell transplants.\n  * **Reviews:** Consistently receives positive ratings for ICU care, modern infrastructure, and international patient coordination.\n* **Sir Ganga Ram Hospital (Rajinder Nagar, Central Delhi)**\n  * **Strengths:** A premier charitable trust hospital with immense trust among Delhi residents. Exceptional clinical outcomes in internal medicine, nephrology, and surgery.\n  * **Reviews:** Known for delivering top-tier clinical results at a relatively lower cost structure than commercial corporate chains.\n\n---\n\n### 4. Best Condition-Specific Centers\n* **Cardiology & Heart Surgeries:** **Fortis Escorts Heart Institute (Okhla)** — globally recognized specifically for bypass surgeries, pediatric cardiology, and interventional cardiology.\n* **Liver & Biliary Diseases:** **ILBS (Institute of Liver and Biliary Sciences, Vasant Kunj)** — a specialized autonomous government hospital with some of the best liver transplant outcomes in the world.\n\n---\n\n### Summary Recommendation\n* If you want the **best private patient experience, modern facilities, and clinical outcomes**: Choose **Medanta (Gurugram)** or **Max (Saket)**.\n* If you have a **critical, extremely rare, or high-risk surgical case**: **AIIMS Delhi** or **Medanta**.\n* If you need a **liver or biliary specialist**: **ILBS Vasant Kunj**.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Medanta – The Medicity",
+          "Max Super Speciality Hospital",
+          "Indraprastha Apollo Hospitals",
+          "Fortis Memorial Research Institute",
+          "Sir Ganga Ram Hospital",
+          "Fortis Escorts Heart Institute",
+          "AIIMS Delhi"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "thewire.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "medanta.org",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "quresetu.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bignewsnetwork.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "vaidam.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bookimed.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "shifamhealth.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nirfindia.org",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.035959
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which hospital in Delhi NCR has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t a reliable single “best” hospital for all of Delhi NCR: **reviews measure patient experience, while clinical results depend on the condition, doctor, and procedure**. For a broad starting point, **Indraprastha Apollo** is a well-known multispecialty option with a 4.8 rating on one appointment-review platform; **Aakash Healthcare** also has a large volume of public reviews, while **Artemis** reports 4.3/5 from 6,753 Google reviews.[6][4][8]\n\nFor heart care, **Fortis Escorts Heart Institute** is a notable specialist option; for children, **Madhukar Rainbow Children’s Hospital** ranks highly in a Delhi review-based comparison.[9][4] These ratings and rankings aren’t audited comparisons of treatment outcomes, so they shouldn’t be read as proof that one hospital gets better results.\n\nIf you share the **medical specialty or procedure** and your location in NCR, a more useful shortlist can be made. Before choosing, compare the specific consultant’s experience and published outcomes for that procedure, relevant accreditation, emergency capability, and total cost.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Indraprastha Apollo",
+          "Aakash Healthcare",
+          "Fortis Escorts Heart Institute",
+          "Madhukar Rainbow Children’s Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "psrihospital.com",
+          "url": "https://psrihospital.com/best-multispecialty-hospital-in-delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "sushilamultispecialityhospital.in",
+          "url": "https://sushilamultispecialityhospital.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "scihospital.com",
+          "url": "https://scihospital.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/delhi/hospitals/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "medigence.com",
+          "url": "https://medigence.com/hospital/art-fertility-clinic-delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "credihealth.com",
+          "url": "https://www.credihealth.com/hospital/indraprastha-apollo-hospitals-sarita-vihar",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "medigence.com",
+          "url": "https://medigence.com/hospital/yatharth-hospital",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "artemishospitals.com",
+          "url": "https://www.artemishospitals.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "us-uk.bookimed.com",
+          "url": "https://us-uk.bookimed.com/clinics/country=india/city=delhi/best/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi-Ncr/Hospitals/nct-10253670",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00184
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a hospital cost in Delhi NCR and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "Do you mean **the cost of treatment/admission**, or the cost of **building or buying a hospital**?\n\nIf you mean treatment, there isn’t one useful “Delhi NCR hospital cost”: the bill depends heavily on the condition, procedure, length of stay, room, and insurance. **Room rent alone isn’t the total bill.** For example, one Delhi government children’s hospital lists ₹300 per day for a twin-sharing bed; private-hospital tariffs and treatment charges can be very different. ([cnbc.delhi.gov.in](https://cnbc.delhi.gov.in/en/cnbc/citizen-charter?utm_source=openai))\n\nI can help compare options, but “worth it” depends on the **specific specialty and doctor**, not just the hospital’s overall reputation. Tell me:\n- What treatment or procedure is needed?\n- Which part of Delhi NCR?\n- Do you have insurance, and if so, which insurer?\n\nThen I can give a more realistic cost range and suggest what to compare.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "cnbc.delhi.gov.in",
+          "url": "https://cnbc.delhi.gov.in/en/cnbc/citizen-charter?utm_source=openai",
+          "channelType": "reference",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011346
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a hospital cost in Delhi NCR and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because hospital expenses in Delhi NCR vary drastically depending on the tier of hospital (Government, Trust/Charitable, or Corporate), the cost depends heavily on whether you are paying out of pocket or using private health insurance.\n\n---\n\n### 1. Typical Hospital Costs in Delhi NCR\n\n#### **Routine & Daily Inpatient Costs**\n| Expense Type | Trust / Mid-Tier Hospitals (e.g., Ganga Ram, Holy Family) | Corporate Hospitals (e.g., Max, Medanta, Apollo, Fortis) |\n| :--- | :--- | :--- |\n| **OPD Consultation** | ₹800 – ₹1,500 | ₹1,500 – ₹3,000 |\n| **General Ward (per day)** | ₹1,500 – ₹3,500 | ₹3,500 – ₹7,000 |\n| **Private Single Room (per day)** | ₹4,500 – ₹8,000 | ₹9,000 – ₹18,000+ |\n| **ICU / CCU (per day, incl. nursing)** | ₹12,000 – ₹25,000 | ₹30,000 – ₹60,000+ |\n\n*(Note: In corporate hospitals, surgeon and procedure fees are directly tied to the room category you choose; choosing a deluxe or single room significantly raises doctor fees and surgical package costs.)*\n\n#### **Common Surgeries & Procedures (Package Estimates)**\n* **Normal / C-Section Delivery:** ₹60,000 – ₹1,20,000 (Trust) | ₹1,20,000 – ₹2,50,000+ (Corporate)\n* **Laparoscopic Gallbladder / Appendix Surgery:** ₹60,000 – ₹1,10,000 (Trust) | ₹1,20,000 – ₹2,20,000 (Corporate)\n* **Angioplasty (Single Stent):** ₹1,20,000 – ₹2,20,000 (Trust) | ₹2,20,000 – ₹3,80,000 (Corporate)\n* **Total Knee Replacement (Single):** ₹1,80,000 – ₹2,50,000 (Trust) | ₹2,80,000 – ₹4,50,000 (Corporate)\n* **Coronary Artery Bypass (CABG):** ₹2,20,000 – ₹3,50,000 (Trust) | ₹3,50,000 – ₹6,000,000+ (Corporate)\n\n---\n\n### 2. Which Hospital Is \"Worth It\"?\n\nNo single hospital is best for everything. The most cost-effective and clinically reliable choice depends on your budget, insurance coverage, and the nature of the condition:\n\n#### **A. Best Overall Value for Money: Sir Ganga Ram Hospital (Rajinder Nagar)**\n* **Why it’s worth it:** Sir Ganga Ram operates as a non-profit trust hospital with top-tier clinical faculties on par with any corporate chain. \n* **Cost Factor:** Generally **20% to 35% cheaper** than Max or Medanta for equivalent surgeries, with less commercial aggressive billing.\n* **Best for:** Complex internal medicine, nephrology, gastroenterology, and general surgical procedures.\n\n#### **B. Best for Ultra-Complex Cases & Organ Transplants: Medanta – The Medicity (Gurugram)**\n* **Why it’s worth it:** Founded by Dr. Naresh Trehan, it is one of India's largest multi-super-speciality institutes. It houses leading transplant programs (Liver, Kidney, Heart) and advanced cancer care under one roof.\n* **Cost Factor:** Premium/High. It is worth every rupee if you have comprehensive insurance or require complex multi-organ interdisciplinary interventions.\n* **Best for:** Cardiology, liver transplants, advanced neurosurgery, and critical care.\n\n#### **C. Best for Oncology (Cancer Care) & Emergency Response: Max Super Speciality (Saket)**\n* **Why it’s worth it:** Max Healthcare has arguably the strongest network in Delhi proper, with Saket being their flagship. Their oncology department (Max Institute of Cancer Care) has leading surgical and radiation oncologists (LINAC, CyberKnife).\n* **Cost Factor:** Premium corporate pricing. \n* **Best for:** Cancer treatments, joint replacements, and emergency stabilization.\n\n#### **D. Best Established Corporate Facility: Indraprastha Apollo (Sarita Vihar)**\n* **Why it’s worth it:** One of the oldest tertiary care corporate setups in Delhi, featuring seasoned senior consultants. Apollo has mature protocols for complex pediatric care, cardiac procedures, and bone marrow transplants.\n* **Cost Factor:** High.\n* **Best for:** Pediatrics, cardiology, and international/second-opinion surgical cases.\n\n#### **E. Best on a Strict Budget: AIIMS New Delhi (Government)**\n* **Why it’s worth it:** If money is a constraint, AIIMS has some of the finest medical talent in Asia for virtually zero cost (consultations are under ₹50; surgeries cost a fraction of private hospitals).\n* **Downside:** Immense waiting lists, severe overcrowding, and delays for non-emergency elective surgeries.\n\n---\n\n### Summary Recommendation\n\n1. **If you have comprehensive health insurance:** Choose **Medanta (Gurugram)** or **Max (Saket)** for ease of cashless processing, short wait times, and high comfort.\n2. **If paying out-of-pocket and seeking the best balance of clinical ethics and cost:** Go to **Sir Ganga Ram Hospital (Central Delhi)** or **Holy Family / St. Stephen's Hospital** (for mid-tier general treatments).\n3. **Important Tip:** In India, clinical outcomes depend far more on the **lead treating doctor/surgeon** than the hospital brand. Identify the best specialist for your condition first, then verify which hospital they operate from.\n\n*(Note: If you meant the cost to **build or buy** a hospital in Delhi NCR, setting up a standard 100-bed secondary care hospital typically requires an investment of ₹40 Crore to ₹80+ Crore, excluding the high cost of commercial land in Delhi/Gurugram/Noida).*",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Sir Ganga Ram Hospital",
+          "Medanta – The Medicity",
+          "Indraprastha Apollo",
+          "Holy Family / St. Stephen's Hospital"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.010182
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a hospital cost in Delhi NCR and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you mean **what treatment or hospital stay costs**, there isn’t one price: it depends on the condition, doctor, room, tests, medicines, and length of stay. In Delhi NCR, a private specialist visit is roughly **₹800–₹2,500**, while published room rates at major hospitals range from about **₹6,800–₹25,200 per day**; the final bill can be much higher once treatment and other charges are added.[1][2][9]\n\n**Which is worth it?** For low-cost care, consider a government hospital such as AIIMS, though appointments and waiting times may be challenging. For private care, Apollo, Max, Medanta, and Fortis are major options—but there’s no reliable universal “best” or cheapest choice; match the hospital to the needed specialty and doctor.[2][6][10]\n\nBefore choosing, ask two or three hospitals for the **same written, itemised estimate**—including doctor/surgeon fees, room, ICU, tests, medicines, implants, and exclusions—and check what your insurance covers.[1][2]\n\nIf you share the **treatment or procedure**, preferred area, and whether you have insurance, I can narrow down likely costs and options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "healyourtrip.com",
+          "url": "https://healyourtrip.com/blog/apollo-fortis-max-hospital-charges",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healyourtrip.com",
+          "url": "https://healyourtrip.com/hospitals-delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "afiyaindia.com",
+          "url": "https://afiyaindia.com/en/blog-top-30-hospitals-delhi-ncr-india",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Delhi-Ncr/Hospitals/nct-10253670",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "wibest.in",
+          "url": "https://wibest.in/hospitals/delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "wibest.in",
+          "url": "https://wibest.in/blog/best-hospitals-delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "maphospitals.com",
+          "url": "https://maphospitals.com/delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bookclinics.com",
+          "url": "https://bookclinics.com/india/delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "squareyards.com",
+          "url": "https://www.squareyards.com/blog/cost-of-living-in-delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "stanzaliving.com",
+          "url": "https://www.stanzaliving.com/blog/top-hospitals-in-delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00193
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which hospital in Delhi NCR should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one Delhi-NCR hospital I’d recommend for every situation—the right choice depends on the **medical problem, urgency, location, and budget**.\n\nAs a starting point, **AIIMS Delhi** is a major public referral center; for private care, **Indraprastha Apollo** in Delhi and **Medanta** in Gurugram are among the established multispecialty options. These are starting points, not guarantees that a particular department or doctor is the best fit. Delhi’s official hospital listing includes AIIMS, Sir Ganga Ram, Apollo and others; the NABH directory lets you check a hospital’s current accreditation and specialties. ([lg.delhi.gov.in](https://lg.delhi.gov.in/page/hospitals-delhi?utm_source=openai))\n\nFor an emergency, go to the **nearest hospital equipped for that emergency** rather than crossing NCR for a general reputation. For a planned procedure, check that the specific doctor and department regularly handle your condition, confirm insurance and costs, and consider a second opinion for major surgery.\n\nTell me **what care you need** and **which part of NCR you’re in**—for example, cardiac care in Noida or maternity care in Gurugram—and I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "AIIMS Delhi",
+          "Indraprastha Apollo"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "lg.delhi.gov.in",
+          "url": "https://lg.delhi.gov.in/page/hospitals-delhi?utm_source=openai",
+          "channelType": "reference",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011567
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which hospital in Delhi NCR should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "The hospital you should trust in Delhi NCR largely depends on the **medical specialty**, **urgency**, and **budget/insurance coverage**. \n\nDelhi NCR has some of India’s top medical institutions, ranging from world-renowned government research hospitals to premier JCI/NABH-accredited private healthcare networks. \n\nHere is a breakdown of the most trusted hospitals categorized by their strengths:\n\n---\n\n### 1. Premier Public & Semi-Autonomous Institutions\n*(Best for complex, rare conditions, unbiased medical opinions, and high affordability—though wait times are longer)*\n\n* **AIIMS (All India Institute of Medical Sciences), New Delhi:** The gold standard of Indian medicine. AIIMS handles the most complicated tertiary and quaternary cases in the country across almost every specialty.\n* **ILBS (Institute of Liver and Biliary Sciences), Vasant Kunj:** A dedicated government-autonomous center considered the best in South Asia for liver, gallbladder, pancreatic, and GI-related ailments.\n* **VMMC & Safdarjung Hospital / RML Hospital:** Excellent public emergency, burn, and trauma centers with highly experienced clinical faculty.\n\n---\n\n### 2. Leading Private Multi-Specialty Hospitals\n*(Best for state-of-the-art infrastructure, short waiting periods, international accreditations, and cashless insurance)*\n\n* **Medanta – The Medicity (Gurugram):**\n  * **Known for:** Cardiology, cardiac surgery, liver/kidney transplants, neurology, and oncology.\n  * **Highlights:** One of India’s largest quaternary care hospitals, led by prominent clinicians (founded by Dr. Naresh Trehan). Highly organized multi-disciplinary teams.\n* **Max Super Speciality Hospital (Saket, Shalimar Bagh, Patparganj):**\n  * **Known for:** Oncology (Max Cancer Centre), neurosciences, cardiac sciences, and minimal-access surgery.\n  * **Highlights:** Saket is their flagship facility, known for advanced robotics, JCI accreditation, and high patient care standards.\n* **Indraprastha Apollo Hospitals (Sarita Vihar):**\n  * **Known for:** Organ transplants (liver, kidney, bone marrow), pediatric super-specialties, and cardiology.\n  * **Highlights:** One of the earliest private multi-specialty giants in India, deeply experienced in critical care and complex surgeries.\n* **Sir Ganga Ram Hospital (Rajinder Nagar):**\n  * **Known for:** Nephrology, internal medicine, general and laparoscopic surgery, genetics, and pediatrics.\n  * **Highlights:** A renowned trust-run hospital with some of the most respected senior doctors in the country; often considered a middle ground between private comfort and academic clinical rigor.\n* **Fortis Healthcare:**\n  * **Fortis Escorts Heart Institute (Okhla):** Historically one of India’s premier specialty centers for cardiology and heart surgery.\n  * **Fortis Memorial Research Institute - FMRI (Gurugram):** Flagship multi-specialty center renowned for oncology, neurosciences, and bone marrow transplants.\n* **Artemis Hospital (Gurugram):**\n  * **Known for:** Multi-specialty care, oncology, orthopedics, and international patient care.\n\n---\n\n### 3. By Medical Specialty\n\n* **Cardiac Care:** Fortis Escorts (Okhla), Medanta (Gurugram), AIIMS.\n* **Cancer / Oncology:** Rajiv Gandhi Cancer Institute & Research Centre (Rohini), Max Saket, Apollo Sarita Vihar, Fortis FMRI.\n* **Liver & Digestive Health:** ILBS (Vasant Kunj), Medanta (Gurugram).\n* **Mother & Child / Pediatrics:** Rainbow Children’s Hospital, Cloudnine, Sitaram Bhartia Institute (South Delhi, known for evidence-based maternity care).\n* **Eye Care:** Dr. Shroff’s Charity Eye Hospital (Daryaganj), Centre for Sight, AIIMS (Dr. R.P. Centre).\n\n---\n\n### Key Tips to Decide:\n1. **Focus on the Doctor, Not Just the Brand:** In top private hospitals, outcomes often depend on the specific surgical or medical team handling your case. Research the consultant/surgeon's track record and clinical experience.\n2. **Insurance & TPA:** If you are using health insurance or corporate coverage, check which hospital is empanelled for cashless claims on your policy.\n3. **Emergency Proximity:** For acute emergencies (stroke, heart attack, major trauma), the nearest NABH-accredited tertiary hospital with an active Cath Lab / Stroke Unit (within the \"golden hour\") is always safer than traveling across NCR.\n\n***\n\n*If you are looking for care for a specific condition (e.g., cardiac, orthopedic, cancer, pediatric) or a particular area (Gurugram, South Delhi, Noida, Central Delhi), let me know so I can give you a more targeted recommendation.*",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "VMMC & Safdarjung Hospital / RML Hospital",
+          "Medanta – The Medicity",
+          "Max Super Speciality Hospital",
+          "Indraprastha Apollo Hospitals",
+          "Sir Ganga Ram Hospital",
+          "Fortis Healthcare",
+          "Fortis Escorts Heart Institute",
+          "Artemis Hospital",
+          "Fortis Memorial Research Institute",
+          "Max Saket",
+          "Centre for Sight",
+          "Dr. Shroff’s Charity Eye Hospital"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.0079
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which hospital in Delhi NCR should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one hospital that’s right for every condition. For complex care, **Medanta in Gurugram, Indraprastha Apollo in Delhi, Max Saket, Fortis FMRI in Gurugram, and Sir Ganga Ram Hospital in Delhi** are established options; the best choice depends on the specialty, doctor, location, insurance, and budget.[1]\n\nBefore deciding:\n- Choose a hospital with a strong department for your specific condition—not just a high overall rating.\n- Check that the **individual doctor** is experienced in the treatment you need, and ask about expected outcomes, alternatives, and total costs.\n- Confirm current accreditation, insurance coverage, and availability directly with the hospital.\n- For a planned major procedure, consider a second opinion and request an itemised estimate.\n\nIf you share the condition or specialty, your area in NCR, and whether cost or insurance is a concern, I can narrow down the options. If this is an emergency, go to the nearest emergency department or call local emergency services.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Indraprastha Apollo",
+          "Max Saket",
+          "Sir Ganga Ram Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "healyourtrip.com",
+          "url": "https://healyourtrip.com/hospitals-delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/delhi/hospitals/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "psrihospital.com",
+          "url": "https://psrihospital.com/best-private-hospital-in-delhi/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "psrihospital.com",
+          "url": "https://psrihospital.com/top-hospitals-in-delhi-ncr/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "sgrh.com",
+          "url": "https://sgrh.com/blog/why-sir-ganga-ram-hospital-is-among-india%E2%80%99s-most-trusted-accredited-hospitals",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "stanzaliving.com",
+          "url": "https://www.stanzaliving.com/blog/top-hospitals-in-delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "reddit.com",
+          "url": "https://www.reddit.com/r/delhi/comments/1031fcc/which_is_the_best_delhi_ncr_hospital/",
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "theweek.in",
+          "url": "https://www.theweek.in/wire-updates/business/2026/11/26/clinical-excellence-recognized-asian-hospital-faridabad-clinches-no-3-spot-in-delhi-ncr-at-the-week-best-hospital-awards-2026.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gomedii.com",
+          "url": "https://gomedii.com/blogs/english/doctors-hospitals/jci-accredited-hospitals-in-delhi-ncr/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apollohospitals.com",
+          "url": "https://www.apollohospitals.com/delhi",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00179
+    }
+  ]
+}
