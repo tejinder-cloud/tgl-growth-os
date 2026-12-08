@@ -1,7 +1,7 @@
 {
   "8": {
     "channel": "C073SJJ22P9",
-    "ts": "1796614215.218759",
+    "ts": "1796700617.897059",
     "agent": "chief-of-staff",
     "door": "core",
     "title": "Plan Status Card — Build 14 of 22 work blocks done",
@@ -14,9 +14,10 @@
       "1796355015.873779",
       "1796441414.242009",
       "1796527818.077829",
-      "1796614215.218759"
+      "1796614215.218759",
+      "1796700617.897059"
     ],
-    "updatedAt": "2026-12-07T03:30:15.275Z"
+    "updatedAt": "2026-12-08T03:30:17.953Z"
   },
   "13": {
     "channel": "C073SJJ22P9",
@@ -834,5 +835,16 @@
     "door": "core",
     "title": "Plan Status Card — Build 14 of 22 work blocks done",
     "updatedAt": "2026-12-07T03:30:15.275Z"
+  },
+  "thread:1796700617.897059": {
+    "channel": "C073SJJ22P9",
+    "ts": "1796700617.897059",
+    "issueNumber": 8,
+    "linkedIssueNumber": 8,
+    "cardType": "plan",
+    "agent": "chief-of-staff",
+    "door": "core",
+    "title": "Plan Status Card — Build 14 of 22 work blocks done",
+    "updatedAt": "2026-12-08T03:30:17.953Z"
   }
 }
