@@ -9,8 +9,10 @@
     "totalCostUsd": 0.0173,
     "costLine": "Standup compilation: 2416 input, 667 output (claude-sonnet-5-5) · Cost: $0.0173 USD"
   },
-  "posted": false,
+  "posted": true,
   "source": "cron",
-  "standupTs": "1796646601.361229",
+  "postedAt": "2026-12-08T12:30:01.200Z",
+  "standupTs": "1796733000.765419",
+  "threadPromptTs": "1796733001.133219",
   "channel": "C0ASF13879Q"
 }
