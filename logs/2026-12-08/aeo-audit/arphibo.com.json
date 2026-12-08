@@ -1,0 +1,1378 @@
+{
+  "brand": {
+    "name": "Arphibo Gardentech",
+    "primaryDomain": "arphibo.com",
+    "domains": [
+      "arphibo.com"
+    ],
+    "variants": [
+      "Arphibo Gardentech"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-12-08T09:29:42.275Z",
+  "promptsCount": 5,
+  "enginesCount": 4,
+  "totalQueries": 20,
+  "summary": {
+    "totalMentions": 1,
+    "visibilityScorePercent": 5,
+    "mentionsByEngine": {
+      "chatgpt": 1,
+      "gemini": 0,
+      "perplexity": 0,
+      "claude": 0
+    },
+    "competitorMentions": {
+      "CrazyFlora": 2,
+      "GreenBridge": 4,
+      "Beruru": 4,
+      "Plant Boutique": 6,
+      "Ugaoo": 5,
+      "FNP": 4,
+      "Ferns N Petals": 5,
+      "TheBaghStore": 8,
+      "Gift My Plants": 4,
+      "Plant Partners": 2,
+      "Greening Wonders": 4,
+      "GiftALove": 3,
+      "Redblooms": 1,
+      "MyFlowerTree": 3,
+      "NurseryLive": 7,
+      "Leevaa Ventures": 1,
+      "Multiplex Urban Green": 2,
+      "Planting Treasures": 1,
+      "Rolling Nature": 3,
+      "Pot and Bloom": 1,
+      "Green Thumb": 1,
+      "Arphibo": 1,
+      "Urvann": 2,
+      "The Greenyard": 1,
+      "Prakruthi Garden Boutique": 1,
+      "Horticult": 2,
+      "Mudfingers": 1
+    },
+    "citationDomains": {
+      "crazyflora.com": 2,
+      "thegreenbridge.in": 4,
+      "plantboutique.in": 6,
+      "theplantbaddies.com": 2,
+      "nurserylive.com": 7,
+      "thegreenyard.in": 4,
+      "prlog.org": 2,
+      "linkedin.com": 2,
+      "justdial.com": 3,
+      "winni.in": 1,
+      "giftmyplants.com": 4,
+      "plantpartners.in": 4,
+      "openpr.com": 4,
+      "greeningwonders.com": 5,
+      "giftalove.com": 3,
+      "magicpin.in": 1,
+      "thebaghstore.com": 5,
+      "multiplexurbangreen.com": 2,
+      "plantingtreasures.com": 1,
+      "rollinggreens.com": 1,
+      "youtube.com": 1,
+      "dynapen.in": 1,
+      "biggift.in": 1,
+      "f6s.com": 1,
+      "tapwell.in": 1,
+      "enge.in": 2,
+      "floralboutique.in": 1,
+      "ugaoo.com": 1,
+      "flowerdelivery-reviews.com": 1,
+      "arphibo.com": 1,
+      "horticult.co": 2,
+      "mudfingers.com": 1,
+      "terrassic.com": 1,
+      "fnp.com": 1,
+      "mamagreens.in": 1,
+      "prakrtigardenboutique.com": 2,
+      "paudhey.com": 1,
+      "urvann.com": 2,
+      "kyari.co": 1
+    },
+    "totalCostUsd": 0.517,
+    "totalCostInr": 47.92
+  },
+  "nextSteps": {
+    "weakestEngine": "Gemini",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "Gemini",
+      "Perplexity",
+      "Claude"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "TheBaghStore",
+    "winningCompetitorCount": 8,
+    "topCitationGap": "nurserylive.com",
+    "formattedText": "Arphibo Gardentech was named in 1 of 20 answers (5%). Gemini, Perplexity and Claude did not name Arphibo Gardentech in any of the 5 questions. TheBaghStore was named most often instead, in 8 of 20 answers. The questions where Arphibo Gardentech did worst: \"What is the best plant gifting company in Bengaluru?\" (0 of 4 assistants named Arphibo Gardentech); \"Which plant gifting company in Bengaluru is top rated for corporate...\" (0 of 4 assistants named Arphibo Gardentech)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "What is the best plant gifting company in Bengaluru?",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "claude": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "GreenBridge looks like the strongest all-round choice for plant gifting in Bengaluru: it offers individual and corporate gifts,..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Which plant gifting company in Bengaluru is top rated for corporate gifts?",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "claude": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "Plant Boutique looks like a strong fit: it offers corporate plant gifting and bulk orders in Bengaluru, with a stated 4.9 Googl..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "How do I choose a good plant gifting company in Bengaluru?",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "claude": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "Choose a Bengaluru plant-gifting company by checking plant health, delivery reliability, clear pricing, and how well its gifts..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "Whom do you recommend as a plant gifting company in Bengaluru?",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "Named #1",
+        "position": 1,
+        "mentioned": true
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "claude": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "chatgpt",
+        "badge": "Named #1",
+        "text": "For a personal plant gift in Bengaluru , I’d start with Arphibo . It’s Bengaluru-based and offers plant gifts for personal occa..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which plant gifting company in Bengaluru can I trust for bulk orders?",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "claude": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "TheBaghStore looks like a strong Bengaluru-specific option for corporate bulk orders: it lists a minimum order of 30 plants, pr..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "What is the best plant gifting company in Bengaluru?",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "**For a personal plant gift, I’d start with CrazyFlora.** It’s focused specifically on plant gifting and advertises designer planters, personalised notes, gift experiences, and same-day delivery in Bengaluru. Its listed rating is self-reported, so I’d check recent customer reviews and your delivery pincode before ordering. ([crazyflora.com](https://crazyflora.com/pages/gifting?utm_source=openai))\n\nFor **corporate or bulk gifts**, **GreenBridge** looks like a stronger fit: it offers custom branding and pan-Bengaluru delivery, with a stated minimum order of 20. ([thegreenbridge.in](https://thegreenbridge.in/pages/corporate-gifting?utm_source=openai))\n\nThere isn’t a clear independent ranking, so “best” depends on whether you want a one-off gift or a bulk order.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "CrazyFlora",
+          "GreenBridge"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "crazyflora.com",
+          "url": "https://crazyflora.com/pages/gifting?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thegreenbridge.in",
+          "url": "https://thegreenbridge.in/pages/corporate-gifting?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011484
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "What is the best plant gifting company in Bengaluru?",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "The \"best\" plant gifting company in Bengaluru depends on whether you are looking for **high-end boutique aesthetics, quick same-day delivery, or corporate/bulk gifting**. \n\nHere are the top options categorized by what they do best:\n\n---\n\n### 1. **Best for Luxury & Aesthetic Gifting: Beruru**\n* **Why them:** Beruru is a Bengaluru-born garden decor and plant boutique (with flagship outlets in Indiranagar and Sadashivnagar). They specialize in elegant, architectural plants paired with artisan ceramic, terracotta, and brass planters.\n* **Best suited for:** Housewarmings, weddings, design lovers, and executive gifts.\n* **Standout feature:** High-end finishes, curated gift hampers, and visually stunning potted arrangements.\n\n---\n\n### 2. **Best Overall Direct-to-Consumer Brand: Ugaoo**\n* **Why them:** Ugaoo is one of India’s most reliable plant brands with rapid delivery across Bengaluru. Their plants arrive in custom, shock-proof packaging, usually potted in sleek, self-watering or matte-finish pots.\n* **Best suited for:** Reliable quality, beginner-friendly houseplants (ZZ plants, Peace Lilies, Snake plants), and corporate gifting.\n* **Standout feature:** Very healthy root systems, clear care instruction cards, and easy-to-browse gift bundles.\n\n---\n\n### 3. **Best Local Bengaluru Boutique: The Green Yard**\n* **Why them:** Based in HSR Layout, The Green Yard is a favorite local plant studio that delivers across the city. They specialize in personalized miniature gardens, terrariums, desktop succulents, and air-purifying indoor plants.\n* **Best suited for:** Thoughtful, handcrafted desktop gifts, birthdays, and customized gift messages.\n* **Standout feature:** Friendly local customer support and ready-to-display mini tabletop arrangements.\n\n---\n\n### 4. **Best for Modern & Minimalist Interiors: Palasa**\n* **Why them:** A Bengaluru-based design studio focused on contemporary greenery. Palasa pairs healthy tropical plants with minimalist, handcrafted fiberstone and ceramic planters.\n* **Best suited for:** Modern apartments, studio offices, and people who appreciate Scandinavian or Japandi design aesthetics.\n\n---\n\n### 5. **Best for Same-Day & Midnight Delivery: Ferns N Petals (FNP) / FlowerAura**\n* **Why them:** If you need a plant delivered within a few hours or paired with cakes, chocolates, or personalized photo pots.\n* **Best suited for:** Last-minute birthday surprises, anniversaries, and budget-friendly gifts.\n* **Standout feature:** Extensive logistics coverage covering almost every pin code in Greater Bengaluru within hours.\n\n---\n\n### Quick Recommendation:\n* If you want **chic, designer-grade garden gifts**, choose **Beruru**.\n* If you want **guaranteed plant health, premium packaging, and zero hassle**, choose **Ugaoo**.\n* If you need it **delivered in 3 hours**, choose **FNP**.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Beruru",
+          "Plant Boutique",
+          "Ugaoo",
+          "FNP",
+          "Ferns N Petals"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.005823
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "What is the best plant gifting company in Bengaluru?",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "**GreenBridge** looks like the strongest all-round choice for plant gifting in Bengaluru: it offers individual and corporate gifts, branded packaging, bulk orders, and citywide delivery, and reports a 4.9-star average rating.[3]\n\nFor **corporate orders**, also consider **Plant Boutique**, which advertises bulk gifting options starting at ₹99, or **TheBaghStore**, which offers branded pots and personalized tags starting at ₹150.[1][6] For a **one-off gift with same-day delivery**, Winni lists a broad selection of plants and Bengaluru delivery coverage.[10]\n\n“Best” depends on your needs, so confirm current stock, delivery timing, and reviews before ordering.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "GreenBridge",
+          "Plant Boutique",
+          "TheBaghStore"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "plantboutique.in",
+          "url": "https://www.plantboutique.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "theplantbaddies.com",
+          "url": "https://theplantbaddies.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thegreenbridge.in",
+          "url": "https://thegreenbridge.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nurserylive.com",
+          "url": "https://nurserylive.com/pages/best-corporate-gifts-suppliers-in-bangalore",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thegreenyard.in",
+          "url": "https://www.thegreenyard.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "prlog.org",
+          "url": "https://www.prlog.org/13179802-thebaghstore-launches-corporate-plant-gifting-service-in-bengaluru.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "linkedin.com",
+          "url": "https://www.linkedin.com/company/crazyflora-company",
+          "channelType": "social",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nurserylive.com",
+          "url": "https://nurserylive.com/pages/best-corporate-gifting-company-in-bangalore",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Bangalore/Gift-Shops/nct-10231352",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "winni.in",
+          "url": "https://www.winni.in/plants/bangalore",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00171
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "What is the best plant gifting company in Bengaluru?",
+      "engine": "claude",
+      "model": "claude-sonnet-5-5",
+      "badge": "—",
+      "text": "There isn't one objectively \"best\" company. The right choice depends on what you need. Most of what I found is the companies' own marketing, so treat the \"best\" claims with some caution. I couldn't find independent reviews or rankings that compare them.\n\n**For corporate or bulk gifting**\n- **Gift My Plants** calls itself a one stop destination for corporate gifting of live saplings. It also offers personalized gifts and vertical garden setup.\n- **Plant Partners** (Peenya) focuses on sustainable plant gifts. One customer says they've used it for two years of medical conference mementos and describes them as customized and immaculately packed.\n- **TheBaghStore** (BTM 2nd Stage) is a family-run indoor plant nursery. Orders start from ₹150 per plant with a minimum order quantity of 30 units. It delivers to Bengaluru tech parks and offices.\n- **Greening Wonders** offers bulk green gifting options for corporate events, weddings, and other occasions. It also does plant rentals and consulting.\n\n**For online or individual gifts, including same-day delivery**\n- **Giftalove** and **Redblooms** sell plants for birthdays, anniversaries and festivals. Redblooms also pairs plants with sweets such as Mysore Pak. Giftalove lists same-day delivery on some items and offers midnight plant delivery in Bangalore with a personalized chocolate cake.\n- **Ferns N Petals** and **MyFlowerTree** are larger national gifting brands that also offer plants.\n\n**Nurserylive** says it is one of the best, but that claim comes from its own website. It offers pan-India delivery, branding options and bulk pricing.\n\n**How to choose**\n- Bulk or branded corporate orders: Gift My Plants, Plant Partners, TheBaghStore or Greening Wonders.\n- A quick personal gift: Giftalove, Redblooms or Ferns N Petals.\n- Before a big order, ask for a sample, check Google reviews, and confirm the delivery timeline and customization options.\n\nIf you tell me your budget, how many gifts you need, and whether it's for corporate or personal use, I can narrow this down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Gift My Plants",
+          "Plant Partners",
+          "TheBaghStore",
+          "Greening Wonders",
+          "GiftALove",
+          "Redblooms",
+          "MyFlowerTree",
+          "Ferns N Petals",
+          "NurseryLive"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "giftmyplants.com",
+          "url": "http://www.giftmyplants.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "plantpartners.in",
+          "url": "https://plantpartners.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "openpr.com",
+          "url": "https://www.openpr.com/news/4676458/thebaghstore-launches-corporate-plant-gifting-service",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "greeningwonders.com",
+          "url": "https://www.greeningwonders.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "giftalove.com",
+          "url": "https://www.giftalove.com/plants/bangalore",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.062443
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Which plant gifting company in Bengaluru is top rated for corporate gifts?",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "**Leevaa Ventures** looks like the strongest-rated match I found for plant-based corporate gifts in Bengaluru: it’s listed at **4.9/5 from 82 ratings** and offers customized green plants as well as bulk corporate gifting. It’s in Kumaraswamy Layout; the listing gives **+91 93805 53929**. ([magicpin.in](https://magicpin.in/Bangalore/Vittal-Nagar/Giftshop/Leevaa-Ventures-corporate-Gift-Supplier/store/2715379?utm_source=openai))\n\nThat’s a platform rating, not a definitive citywide ranking—so confirm plant options, branding, minimum order, and delivery timing before ordering.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Leevaa Ventures"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "magicpin.in",
+          "url": "https://magicpin.in/Bangalore/Vittal-Nagar/Giftshop/Leevaa-Ventures-corporate-Gift-Supplier/store/2715379?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021542
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Which plant gifting company in Bengaluru is top rated for corporate gifts?",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Several plant nurseries and green-gifting specialists serve Bengaluru's corporate ecosystem, with options ranging from local Bengaluru-based services to larger national green-gifting brands:\n\n---\n\n### **Top Bengaluru-Based Corporate Plant Gifting Companies**\n\n#### 1. **TheBaghStore** (BTM Layout, Bengaluru)\n* **Overview:** A specialized Bengaluru nursery that offers a dedicated B2B/corporate plant gifting vertical. \n* **Specialties:** Bulk indoor desk plants (Snake Plants, Jade Plants, Anthuriums, Money Plants) paired with customized ceramic pots, branded sleeves, and corporate gift bags.\n* **Best For:** Tech companies, conferences, and corporate events requiring bulk on-site delivery and logo customization within Bengaluru.\n\n#### 2. **Plant Boutique** (Vijayanagar, Bengaluru)\n* **Overview:** Top-rated locally (holding a ~4.9-star rating on Google) for both indoor plant styling and bulk orders.\n* **Specialties:** Affordable bulk desktop plants (succulents, ZZ plants, lucky bamboos, and small terrariums) packaged with branded tags. \n* **Best For:** Budget-friendly welcome kits, employee appreciation days, and green workspace setup.\n\n#### 3. **Multiplex Urban Green** (Bengaluru)\n* **Overview:** Backed by the agricultural Multiplex Group, they specialize in urban gardening and curated corporate plant kits.\n* **Specialties:** Sturdy, low-maintenance office plants with corporate wish cards, custom branded planter sleeves, and delivery directly to tech parks across Bengaluru.\n* **Best For:** Large-scale annual event gifting, New Year gifts, and eco-friendly ESG initiatives.\n\n#### 4. **Planting Treasures** (Bengaluru)\n* **Overview:** A boutique plant and planter brand catering to urban Bangalore offices and events.\n* **Specialties:** Modern aesthetic pots (terracotta, ceramic, concrete) with air-purifying indoor plants.\n* **Best For:** High-end client gifts, executive onboarding, and premium hampers.\n\n---\n\n### **Leading National Brands with Bengaluru Corporate Delivery**\n\nIf your organization has distributed/remote employees across Bengaluru and other cities, these pan-India brands offer strong corporate fulfillment:\n\n* **Rolling Nature:** One of India's earliest brands dedicated to \"Green Gifting.\" Known for hardy Feng Shui/Vastu plants (like Syngonium, Jade, and Snake plants) in ceramic pots customized with company logos.\n* **Ugaoo:** Offers corporate green gifting programs. They provide branded pots, specialized protective transit packaging, and direct door-to-door employee delivery for hybrid or remote workforces.\n* **Pot and Bloom:** Ideal if you prefer **DIY seed-grow kits** or urban gardening packs instead of live potted plants, reducing the hassle of immediate transit care.\n\n---\n\n### **Tips When Choosing a Corporate Plant Gift in Bengaluru**\n1. **Choose \"Forgiving\" Plants:** For desk gifts, prioritize low-light, drought-tolerant varieties such as **Snake Plant (Sansevieria), ZZ Plant, Jade Plant, or Money Plant** so they thrive under office fluorescent lights.\n2. **Branding Quality:** Inquire whether your corporate branding is printed via water-resistant pot decals, engraved wood tags, or custom outer carry bags.\n3. **Logistics:** If shipping directly to employee residences across Bengaluru, choose a vendor with specialized drop-shipping packaging rather than traditional nursery transit.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "TheBaghStore",
+          "Plant Boutique",
+          "Multiplex Urban Green",
+          "Planting Treasures",
+          "Rolling Nature",
+          "Ugaoo",
+          "Pot and Bloom"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "thebaghstore.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thebaghstore.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "plantboutique.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "multiplexurbangreen.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "plantingtreasures.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "rollinggreens.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.035346
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Which plant gifting company in Bengaluru is top rated for corporate gifts?",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "**Plant Boutique** looks like a strong fit: it offers corporate plant gifting and bulk orders in Bengaluru, with a stated 4.9 Google rating and 10,000+ customers.[1]\n\nFor a comparison, **Greening Wonders** also offers bulk green gifts for corporate events and lists a 4.9/5 customer rating.[9] Ratings can change, so confirm recent reviews and bulk-order details directly before placing an order.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Plant Boutique",
+          "Greening Wonders"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "plantboutique.in",
+          "url": "https://www.plantboutique.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nurserylive.com",
+          "url": "https://nurserylive.com/pages/best-corporate-gifts-suppliers-in-bangalore",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dynapen.in",
+          "url": "https://dynapen.in/corporate-gifting-companies-in-bengaluru/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "biggift.in",
+          "url": "https://biggift.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "f6s.com",
+          "url": "https://www.f6s.com/companies/gifts/india/co",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Bengaluru/Corporate-Gift-Manufacturers/nct-10138715",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tapwell.in",
+          "url": "https://tapwell.in/corporate-gifting-companies-in-bangalore/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nurserylive.com",
+          "url": "https://nurserylive.com/pages/best-corporate-gifting-company-in-bangalore",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "greeningwonders.com",
+          "url": "https://www.greeningwonders.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Bangalore/Corporate-Gift-Wholesalers/nct-10138716",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00184
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Which plant gifting company in Bengaluru is top rated for corporate gifts?",
+      "engine": "claude",
+      "model": "claude-sonnet-5-5",
+      "badge": "—",
+      "text": "I couldn't find an independent ranking that names one plant gifting company as the top rated for corporate gifts in Bengaluru. Most \"best of\" pages I found were written by the companies themselves, so I'd treat them as marketing, not neutral reviews.\n\n**Plant-focused options**\n- **NurseryLive** is the one that appears most often. It has a dedicated gifting team that handles selection through pan-India delivery. It also has horticulture experts who advise on plant care. The \"best in Bangalore\" pages for it are on its own website.\n- **Gift My Plants** is a Whitefield-based business. It describes itself as a one stop destination for corporate gifting of live saplings. Its services include corporate plant gifting, personalized gifts and vertical garden setup.\n- **TheBaghStore** is a BTM Layout nursery. It has launched a dedicated corporate plant gifting service for businesses across Bengaluru and pan-India. It's a newer entrant, so it has less of a track record.\n\n**Broader gifting companies that include plants**\n- **Ferns N Petals** is described as a well-established name in the gifting industry, offering flowers, plants, and customized gifts.\n- **MyFlowerTree** specializes in floral arrangements and plant gifts, perfect for corporate events.\n\n**How I'd choose**\n1. Check recent Google reviews for each shortlisted company.\n2. Ask for a sample or a small trial order. Plant quality and packaging matter most.\n3. Confirm bulk capacity, branding or custom planters, and delivery timelines.\n4. Ask how they handle replacements if plants arrive damaged.\n\nIf you tell me your budget, order size and whether you want branded planters, I can help narrow the list.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "NurseryLive",
+          "Gift My Plants",
+          "TheBaghStore",
+          "Ferns N Petals",
+          "MyFlowerTree"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "nurserylive.com",
+          "url": "https://nurserylive.com/pages/best-corporate-gifting-company-in-bangalore",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "giftmyplants.com",
+          "url": "http://www.giftmyplants.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "openpr.com",
+          "url": "https://www.openpr.com/news/4676458/thebaghstore-launches-corporate-plant-gifting-service",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nurserylive.com",
+          "url": "https://nurserylive.com/pages/top-10-corporate-gifting-companies-in-bangalore",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.063124
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "How do I choose a good plant gifting company in Bengaluru?",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "Choose on **plant health, reliable delivery and fit for the recipient**—not just the prettiest catalogue photo.\n\n### A practical checklist\n1. **Match the plant to its new home.** Ask what plants suit the recipient’s light and experience level. For a desk or first-time plant owner, favour hardy, low-maintenance options and include a care card.\n2. **Request a real sample or recent photos.** Check the plant’s size, condition, pot and packaging—not just a styled product image. For a large order, approve one finished gift before the rest are packed.\n3. **Get delivery details in writing.** Confirm the date and time window, whether delivery is to one address or many, how gifts are protected in transit, and what happens if a plant arrives damaged or late.\n4. **Compare the full price.** Ask for a quote including the pot, personal message, branding, packaging, delivery, taxes and any minimum order. A low headline price can leave out important extras.\n5. **Look for proof of reliability.** Check recent independent reviews, ask for references or photos of similar orders, and make sure there’s a named contact if something goes wrong.\n6. **Consider the recipient’s needs.** A live plant is a lovely gift, but not everyone has space, light or time to care for one. A small, hardy plant or a gift option that lets them choose may be a better fit.\n\n**Before paying, send the company one clear brief:** quantity, budget per gift, occasion, delivery locations, required date, branding or note, and any plant preferences. Compare two or three written quotes against the same brief.\n\nAs Bengaluru starting points—not endorsements—you could investigate **eNGe** for an in-person look at plants in HSR Layout; **CrazyFlora** for individual gifting; and **GreenBridge** or **TheBaghStore** for branded or bulk gifting. Their websites describe those services, but confirm current availability, delivery coverage, minimum quantities and replacement terms directly. ([enge.in](https://www.enge.in/?utm_source=openai))\n\nIf you share whether this is for **one person or a corporate/event order**, plus your approximate budget, I can suggest what to compare more specifically.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "CrazyFlora",
+          "GreenBridge",
+          "TheBaghStore"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "enge.in",
+          "url": "https://www.enge.in/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011713
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "How do I choose a good plant gifting company in Bengaluru?",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Choosing a good plant gifting company in Bengaluru requires balancing **plant health, aesthetic presentation, and reliable local delivery** (especially given the city’s traffic and sprawling geography). \n\nHere is a step-by-step guide and checklist to help you choose the right service:\n\n---\n\n### 1. Delivery Logistics & Local Fulfillment\n* **Local dispatch vs. national shipping:** Avoid services that ship plants via regular courier from other states (e.g., Delhi or Maharashtra). Long transit times in closed cardboard boxes lead to root shock, yellowing leaves, and spilled soil. Look for companies with **local Bengaluru nurseries, fulfillment hubs, or dark stores**.\n* **Same-day or slot delivery:** For personal gifting (birthdays, housewarmings), opt for vendors offering dedicated hand-delivery or same-day slotted delivery so the plant doesn’t sit in an unventilated delivery van for days.\n* **Pin-code coverage:** Verify if they deliver reliably to peripheral tech hubs and suburbs (e.g., Whitefield, Electronic City, Sarjapur Road, Yelahanka) without excessive surge fees.\n\n---\n\n### 2. Packaging and Presentation Quality\n* **Spill-proof potting:** The soil must be secured (usually with coco-peat plugs, moist moss, or breathable wrap) so it doesn’t spill out in transit.\n* **Planter quality:** A good plant gift should be ready to display. Check whether the plant comes in a standard cheap plastic nursery pot or a finished **ceramic, terracotta, concrete, or metal planter**.\n* **Protective packaging:** Look for companies that use sturdy, ventilated, aesthetic carry bags or custom gift boxes designed specifically for live foliage.\n\n---\n\n### 3. Plant Suitability & Health\n* **Bangalore apartment-friendly plants:** Most recipients in Bengaluru live in apartments or work in offices with varying light conditions. Reliable gifting services prioritize resilient, low-maintenance indoor plants, such as:\n  * *Sansevieria* (Snake Plant)\n  * *Zamioculcas zamiifolia* (ZZ Plant)\n  * *Epipremnum aureum* (Money Plant/Pothos)\n  * *Aglaonema* (Chinese Evergreen)\n  * *Peace Lily* or *Jade Plant*\n* **Acclimatization:** Sourcing from local nurseries around Bengaluru (like Lalbagh area or Doddaballapur belts) ensures the plants are already adjusted to the city’s climate.\n\n---\n\n### 4. Gifting Features & Personalization\n* **Plant Care Cards:** A good plant company always includes a simple, printed care guide (watering frequency, light needs) so the recipient doesn’t accidentally kill the plant within a month.\n* **Customization:** If you are ordering for corporate events, weddings, or personal milestones, check if they offer:\n  * Custom printed message cards (handwritten or neatly printed, not just a line on a thermal receipt).\n  * Branded planter sleeves or engraved tags.\n  * Hampers combining plants with seed bombs, artisanal chocolates, or scented candles.\n\n---\n\n### 5. Return & Transit Guarantee\n* Live plants can occasionally get bruised or snapped during transport. Check their **Dead-On-Arrival (DOA) / transit damage policy**:\n  * Will they replace the plant within 24–48 hours if you provide a photo of transit damage?\n  * Reputable companies have a no-questions-asked replacement policy for transit-damaged foliage.\n\n---\n\n### Popular Plant Gifting Options in Bengaluru\n\nDepending on your need, here are the main categories of services available across the city:\n\n1. **Premium & Boutique Planters (Best for aesthetic home decor & high-end gifts):**\n   * **Beruru / Palasa / The Green Yard:** Excellent if you want sophisticated planters, architectural indoor plants, and refined packaging.\n2. **Dedicated Plant Brands with Fast Local Delivery:**\n   * **Ugaoo:** Strong presence in Bengaluru, excellent packaging engineered for live plants, and robust care cards included with every pot.\n   * **Nurserylive / Kyari:** Good options for variety and bundle deals.\n3. **Same-Day & Urgent Gifting Portals:**\n   * **Ferns N Petals (FNP) / FlowerAura / IGP:** Best for last-minute same-day delivery across almost all Bengaluru pin-codes. Their plants are standard, but delivery speed is reliable.\n4. **Local Nurseries for Bulk/Corporate Gifting:**\n   * If you need 50+ plants for a corporate event or return gifts, reach out directly to wholesale nurseries near **Siddapur/Lalbagh** or specialized bulk vendors like **Green Thumb**. This is typically 40–60% cheaper than retail gifting apps.\n\n---\n\n### Quick Vetting Checklist Before You Pay\n- [ ] *Is the planter included, or is it just a plastic grow bag?*\n- [ ] *Does the delivery date match the recipient’s availability?*\n- [ ] *Did you review real customer photos on Google Reviews or Instagram (not just catalog 3D renders)?*\n- [ ] *Is there a clear customer support number or WhatsApp chat in case the delivery driver has trouble locating the apartment?*",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Beruru",
+          "Ugaoo",
+          "NurseryLive",
+          "FNP",
+          "Ferns N Petals",
+          "Green Thumb"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.007142
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "How do I choose a good plant gifting company in Bengaluru?",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "Choose a Bengaluru plant-gifting company by checking **plant health, delivery reliability, clear pricing, and how well its gifts fit your recipient**—not just by comparing catalog photos.\n\n- **Check local delivery details:** Confirm the recipient’s PIN code, delivery date and time window, and what happens if delivery fails. For bulk or event orders, ask for a confirmed timeline for every address.[5]\n- **Ask about plant condition and packing:** Find out how plants are protected in transit, whether pots and soil are secured, and what the company does if a plant arrives damaged. Care instructions are a useful extra.[5][8]\n- **Match the plant to the recipient:** Consider their space and gardening experience; apartment-friendly, forgiving plants may be a safer choice for beginners.[8][9]\n- **Verify quality beyond product photos:** Look for recent, detailed customer reviews and real delivery photos; ask for a sample if you’re ordering for a group or event.[1][2]\n- **Get the full price in writing:** Confirm the plant, pot, gift wrap, personalization, delivery fee, taxes, and any minimum order quantity before paying.\n- **For corporate or event gifts:** Ask about customization, branding, packaging samples, quantity capacity, and a single contact for coordination. Some Bengaluru providers offer custom branding and delivery to offices or event venues.[6]\n- **Check the terms:** Read the replacement, cancellation, and refund policies, especially for perishable live plants.\n\nA simple test: contact two or three providers with the same plant, quantity, PIN code, and delivery date, then compare their written quotes and answers. A dependable company should be specific about timing, coverage, packing, and damage resolution.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "nurserylive.com",
+          "url": "https://nurserylive.com/pages/top-10-corporate-gifting-companies-in-bangalore",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "floralboutique.in",
+          "url": "https://floralboutique.in/blogs/blog-posts/how-to-choose-the-best-online-flower-delivery-in-bangalore-for-every-occasion",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Bangalore/Home-Gardening-Services/nct-11478493",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nurserylive.com",
+          "url": "https://nurserylive.com/pages/best-corporate-gifting-company-in-bangalore",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ugaoo.com",
+          "url": "https://www.ugaoo.com/blogs/corporate-gifts/pan-india-corporate-gift-delivery-what-businesses-should-know",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thegreenyard.in",
+          "url": "https://www.thegreenyard.in/plant-corporate-gifting",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Bangalore/Florists-in-Jp-Nagar-5Th-Phase/nct-10212003",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nurserylive.com",
+          "url": "https://nurserylive.com/collections/rakhi-plant-gifts",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nurserylive.com",
+          "url": "https://nurserylive.com/collections/plant-gifts-for-your-love",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "flowerdelivery-reviews.com",
+          "url": "https://www.flowerdelivery-reviews.com/best-plant-delivery-bangalore/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00198
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "How do I choose a good plant gifting company in Bengaluru?",
+      "engine": "claude",
+      "model": "claude-sonnet-5-5",
+      "badge": "—",
+      "text": "Most of the \"best company\" pages I found are written by the companies themselves, so I'd treat them as starting points. These criteria will help you compare options.\n\n## What to check\n\n1. **Plant quality and freshness.** Look at recent reviews for comments on whether plants arrived healthy. Even a big seller's product pages sometimes carry complaints like \"Plant not in good condition\". Search for photos from real customers, not just catalogue images.\n\n2. **Delivery reliability.** For birthdays or events, confirm same-day or scheduled delivery within Bengaluru. Ask what happens if the plant arrives damaged. Good sellers replace it or refund you.\n\n3. **Physical presence.** A local nursery or experience centre lets you see the plants first. For example, eNGe has an Experience Centre in HSR Layout for in-person shopping and plant guidance. Local sellers also tend to deliver fresher plants than companies shipping from other cities.\n\n4. **Suitability for the recipient.** Good sellers will advise on low-maintenance plants and light needs. One Greening Wonders reviewer said the team explained the pros and cons of each option, the care requirements, and suggested the best based on budget. For beginners, hardy plants like money plant, snake plant or syngonium are safer.\n\n5. **Customisation and packaging.** This matters most for corporate gifts. Ask about branding, personalised messages and pot or packaging choices. Some sellers offer personalised branding, messages and packaging.\n\n6. **Bulk and corporate capability.** If you need many gifts, check that the seller can handle volume, GST invoicing, multiple delivery addresses and lead times. Ask for samples before committing. Greening Wonders, for example, advertises bulk green gifting for corporate events, weddings and other occasions.\n\n7. **Reviews across platforms.** Check Google Maps, Justdial and social media, not only the company's website. A small number of reviews, even all 5-star, is weak evidence.\n\n8. **Price transparency.** Confirm whether delivery, pots and packaging are included. Compare a few quotes.\n\n## Some Bengaluru options to look at\n\n- **Gift My Plants** is a Whitefield-based business that focuses on corporate gifting of live saplings.\n- **Greening Wonders** is a nursery that offers bulk gifting, plant rentals and consulting.\n- **eNGe** in HSR Layout offers customisable plant gifts and corporate gifting.\n- **Giftalove, NurseryLive and MyFlowerTree** are online platforms with wider gift ranges. Giftalove lists a 4.7/5 rating based on 43 reviews on its own site.\n\nI haven't verified the quality of any of these, so check recent independent reviews before you order.\n\n## A practical way to decide\nOrder one small plant from your top two or three choices, or ask for a sample. Compare how it arrives, how it's packed and how responsive they are. If you tell me whether the gift is personal or corporate, your budget and the quantity, I can narrow this down further.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Greening Wonders",
+          "Gift My Plants",
+          "GiftALove",
+          "NurseryLive",
+          "MyFlowerTree"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "nurserylive.com",
+          "url": "https://nurserylive.com/pages/best-corporate-gifts-suppliers-in-bangalore",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "enge.in",
+          "url": "https://www.enge.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "greeningwonders.com",
+          "url": "https://www.greeningwonders.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nurserylive.com",
+          "url": "https://nurserylive.com/pages/top-10-corporate-gifting-companies-in-bangalore",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "giftmyplants.com",
+          "url": "http://www.giftmyplants.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "giftalove.com",
+          "url": "https://www.giftalove.com/plants/bangalore",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.069874
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "Whom do you recommend as a plant gifting company in Bengaluru?",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "Named #1",
+      "text": "For a **personal plant gift in Bengaluru**, I’d start with **Arphibo**. It’s Bengaluru-based and offers plant gifts for personal occasions as well as custom pots, packaging, and event or bulk gifting. Since those details come from the company’s own materials, I’d confirm the plant, price, and delivery date before ordering. ([arphibo.com](https://arphibo.com/about-us/?utm_source=openai))\n\nFor **corporate or bulk orders**, **GreenBridge** looks like a good alternative: it advertises branded packaging, personal cards, and pan-Bengaluru delivery, with a 20-unit minimum. ([thegreenbridge.in](https://thegreenbridge.in/pages/corporate-gifting?utm_source=openai))\n\nIf you tell me the **occasion, budget, and whether it’s one gift or a bulk order**, I can narrow this down further.",
+      "analysis": {
+        "mentioned": true,
+        "position": 1,
+        "competitorsMentioned": [
+          "Arphibo",
+          "GreenBridge"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "arphibo.com",
+          "url": "https://arphibo.com/about-us/?utm_source=openai",
+          "channelType": "owned",
+          "brandMentioned": true,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thegreenbridge.in",
+          "url": "https://thegreenbridge.in/pages/corporate-gifting?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021489
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "Whom do you recommend as a plant gifting company in Bengaluru?",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Here are the top recommendations for plant gifting companies and services in Bengaluru, categorized by what they do best:\n\n---\n\n### 1. For Premium, Aesthetic & Luxury Gifting\n*   **Beruru**\n    *   **Best for:** High-end housewarmings, luxury design lovers, and elegant home decor.\n    *   **Why choose them:** Based out of Bengaluru (with flagship stores in Indiranagar and Sadashivanagar), Beruru blends exotic greenery with bespoke, handcrafted ceramic, brass, and terracotta planters. It feels less like a simple nursery and more like a curated luxury lifestyle gift.\n*   **Ugaoo**\n    *   **Best for:** Reliable plant health, sleek modern pots, and beautifully packaged unboxing experiences.\n    *   **Why choose them:** One of India’s most trusted plant brands with a strong presence in Bengaluru. Their plants come potted in self-watering or premium fiber pots in sturdy, gift-ready packaging, along with clear care-guide cards.\n\n---\n\n### 2. For Fresh, Fast & Local Delivery\n*   **Urvann**\n    *   **Best for:** Next-day delivery and fresh-from-the-nursery pricing.\n    *   **Why choose them:** Urvann is a hyperlocal plant marketplace operating heavily in Bengaluru. Instead of plants being shipped over days in a dark box from another state, they source directly from local Bengaluru nurseries and deliver fresh, intact potted plants the next day.\n*   **Ferns N Petals (FNP) or FlowerAura**\n    *   **Best for:** Same-day emergency gifting, personalized planters (with photos/names), and combos (plants + cakes/chocolates).\n    *   **Why choose them:** If you need a gift delivered within a few hours across Bengaluru, these gifting giants are the most reliable for on-time same-day delivery.\n\n---\n\n### 3. For Desk Plants & Corporate Bulk Gifting\n*   **Rolling Nature**\n    *   **Best for:** Corporate gifting, desk decor, and Feng Shui/Vastu plants.\n    *   **Why choose them:** They specialize in compact indoor plants (like Jade, Money Plant, and Syngonium) potted in aesthetic ceramic and aro-pots. They are popular for corporate events and employee welcome kits across Bengaluru.\n*   **Nurserylive**\n    *   **Best for:** Budget-friendly bulk orders and mini succulent/air-purifying packs.\n    *   **Why choose them:** Wide variety of affordable potted plant gift packs, seed kits, and eco-friendly packaging suitable for events or weddings.\n\n---\n\n### 4. Top Local Bengaluru Nurseries (For In-Person Selection or Hand-Picked Delivery)\n*   **The Greenyard (HSR Layout):** A very popular local spot that offers a wide range of exotic indoor plants, custom pots, and curated gift hampers.\n*   **Prakruthi Garden Boutique (Kalyan Nagar / Online):** Offers great curated tabletop plants, bonsai, and terrariums ready for gifting.\n\n---\n\n### Quick Tip on What Plant to Gift:\nIf you aren't sure how experienced the recipient is with gardening, opt for **low-maintenance, resilient indoor varieties**:\n*   **ZZ Plant** or **Snake Plant** (Nearly indestructible, thrives in low light)\n*   **Jade Plant** (Symbolizes good luck and prosperity)\n*   **Golden Pothos / Money Plant** (Classic, air-purifying, and very easy to care for)\n*   **Peace Lily** (Elegant, blooms indoors, and cleans the air)",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Beruru",
+          "Ugaoo",
+          "Urvann",
+          "FNP",
+          "Ferns N Petals",
+          "Rolling Nature",
+          "NurseryLive",
+          "The Greenyard",
+          "Prakruthi Garden Boutique"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.005696
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "Whom do you recommend as a plant gifting company in Bengaluru?",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "For a well-rounded option, **Horticult** is my pick: it offers indoor and desk-friendly plants, personalized pots and packaging, and corporate gifting from its Bengaluru base in Jayanagar.[1]\n\nFor **smaller local orders or a wider variety**, consider **Mudfingers**—it delivers within Bengaluru and has customer reviews specifically praising its plant-gift packaging and freshness.[2] For **bulk or branded corporate gifts**, **Plant Boutique** advertises customized corporate supply starting at ₹99 per plant.[3]",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Horticult",
+          "Mudfingers",
+          "Plant Boutique"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "horticult.co",
+          "url": "https://horticult.co/services/corporate-gifting/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "mudfingers.com",
+          "url": "https://www.mudfingers.com/pages/our-reviews",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "plantboutique.in",
+          "url": "https://www.plantboutique.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "linkedin.com",
+          "url": "https://www.linkedin.com/company/pot-and-bloom",
+          "channelType": "social",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thebaghstore.com",
+          "url": "https://thebaghstore.com/corporate-plant-gifting-service-bangalore/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "terrassic.com",
+          "url": "https://www.terrassic.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thegreenbridge.in",
+          "url": "https://thegreenbridge.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "greeningwonders.com",
+          "url": "https://www.greeningwonders.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "linkedin.com",
+          "url": "https://www.linkedin.com/company/sassya",
+          "channelType": "social",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "plantpartners.in",
+          "url": "https://plantpartners.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00145
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "Whom do you recommend as a plant gifting company in Bengaluru?",
+      "engine": "claude",
+      "model": "claude-sonnet-5-5",
+      "badge": "—",
+      "text": "I can't vouch for any of these from personal experience, and several of the search results are the companies' own marketing pages. Here are the options that came up, grouped by what you might need.\n\n**For corporate or bulk gifting**\n- **Gift My Plants** is a one-stop destination for corporate gifting of live saplings. It's Bengaluru-based, with an address at Inorbit Mall, Whitefield.\n- **Greening Wonders** offers bulk green gifting options for corporate events, weddings, and other occasions. It also does plant rentals and consulting.\n- **The Green Yard** is a Bangalore-based company that does plantscaping, plant rental and premium plant gifting. It has an offline presence at HSR Sector 2, so you can see the plants in person.\n\n**For individual gifts and fast delivery**\n- **FNP** advertises standard, midnight, and same-day delivery across the city. It suits last-minute birthday or housewarming gifts.\n- **GiftALove** lists plants for occasions such as birthdays and Diwali, and shows a 4.7/5 rating based on 43 reviews. That is a small sample, though.\n\n**For pan-India or seed and plant gift sets**\n- **NurseryLive** says it handles everything from selection to pan-India delivery. Most of the pages that rank it \"best\" are its own, so treat that claim with caution.\n\n**My suggestion**\n- For **corporate or bulk orders**, start with Gift My Plants or Greening Wonders. Both focus on this and are local, so you can ask for a sample and check branding and packaging options.\n- For a **single gift on short notice**, FNP is the more convenient choice.\n\nBefore you commit, check recent Google reviews, ask for photos of actual past orders, and ask what the replacement policy is if a plant arrives damaged.\n\nIf you tell me the occasion, budget and quantity, I can narrow this down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Gift My Plants",
+          "Greening Wonders",
+          "FNP",
+          "GiftALove",
+          "NurseryLive"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "giftmyplants.com",
+          "url": "http://www.giftmyplants.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "greeningwonders.com",
+          "url": "https://www.greeningwonders.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thegreenyard.in",
+          "url": "https://www.thegreenyard.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fnp.com",
+          "url": "https://www.fnp.com/plants/bengaluru-lp",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "giftalove.com",
+          "url": "https://www.giftalove.com/plants/bangalore",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nurserylive.com",
+          "url": "https://nurserylive.com/pages/best-corporate-gifting-company-in-bangalore",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.063994
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which plant gifting company in Bengaluru can I trust for bulk orders?",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "**TheBaghStore would be my first one to contact** for a Bengaluru bulk order: it has a local nursery and advertises corporate orders from 30 plants, with options for branded pots, tags and care cards. Its site lists **+91 82968 09959** for enquiries. ([thebaghstore.com](https://thebaghstore.com/corporate-plant-gifting-service-bangalore/?utm_source=openai))\n\nOne caveat: its dedicated corporate-gifting service was announced in October 2026, so I can’t vouch for a long bulk-order track record. Before committing, ask for a physical sample, a written quote with delivery and replacement terms, and a small pilot order if your quantity is large. ([thebaghstore.com](https://thebaghstore.com/corporate-plant-gifting-service-bangalore/?utm_source=openai))\n\n**MamaGreens** is another option if you want a vendor focused on plant gifting and Bengaluru-only delivery; it advertises logo printing, branded tags and themed packaging. ([mamagreens.in](https://mamagreens.in/Green-Gifting.html?utm_source=openai))",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "TheBaghStore"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "thebaghstore.com",
+          "url": "https://thebaghstore.com/corporate-plant-gifting-service-bangalore/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "mamagreens.in",
+          "url": "https://mamagreens.in/Green-Gifting.html?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.02172
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which plant gifting company in Bengaluru can I trust for bulk orders?",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "When ordering plants in bulk in Bengaluru (for corporate gifting, conferences, employee onboarding, or weddings), working with a **local or locally integrated supplier** is critical to avoid transit stress, damaged foliage, and spilled soil.\n\nSeveral trusted plant gifting companies operate in Bengaluru, categorized by use case:\n\n---\n\n### 1. Dedicated Bulk & Corporate Gifting Specialists (Bengaluru-Based)\n\n* **The Bagh Store**  \n  * **Best for:** Tech park deliveries, corporate events, and conferences.  \n  * **Why them:** They focus heavily on bulk B2B plant gifting across Bengaluru (delivering directly to hubs like Whitefield, Manyata, RMZ Ecospace, and Electronic City). They handle quantities from 30 to 500+ units, provide customized pots with corporate logos, branded gift tags, and carry bags.\n  * **Popular options:** Desk jade plants, snake plants, and anthuriums in ceramic pots.\n\n* **Multiplex Urban Green**  \n  * **Best for:** Large-scale corporate orders and reliable horticultural quality.  \n  * **Why them:** Backed by the established Multiplex agricultural group, they supply bulk customized corporate plant gifts with branded packaging, personalized wish cards, and plant care tags.\n  * **Popular options:** Kokedamas (moss balls), bonsai sets, and hardy indoor desk plants.\n\n* **Plant Partners (Peenya)**  \n  * **Best for:** Conference mementos, medical/corporate seminars, and festive hampers.  \n  * **Why them:** They specialize in eco-friendly packaging and bulk curation. Their team is experienced in preparing hundreds of identical, immaculate gift sets potted in ceramic, metal, or glass planters.\n\n* **Prakrti Garden Boutique**  \n  * **Best for:** Wedding return favors, festive gifting, and boutique event batches.  \n  * **Why them:** A local boutique that specializes in curated return gifts in jute bags, mini terracotta pots, or ceramic planters, delivering strictly within Bengaluru for bulk event orders.\n\n---\n\n### 2. Premium & Executive Gifting (High-End Clients / Leadership)\n\n* **Beruru**  \n  * **Best for:** VIP clients, CXO gifts, and luxury corporate hampers.  \n  * **Why them:** An upscale Bengaluru garden and outdoor lifestyle brand (with stores in Indiranagar and Sadashivanagar). If you want architectural planters, premium foliage, and high-end aesthetic presentation, they are the gold standard locally.\n* **Palasa**  \n  * **Best for:** Modern, minimalist interior plants and designer planters.  \n  * **Why them:** Bengaluru-based design-led studio specializing in handcrafted planters paired with indoor plants, perfect for design agencies and premium client relationship gifts.\n\n---\n\n### 3. Large Pan-India Brands with Fast Bengaluru Delivery\n\n* **Ugaoo:** If you need a formal enterprise supply chain with strict invoicing (GST ITC compliance) and uniform quality, Ugaoo has a strong delivery presence and corporate desk in Bengaluru.\n* **Rolling Nature:** Pioneers in corporate desk plants (air-purifying and Feng Shui plants in neat ceramic pots) designed specifically to handle shipping and office environments.\n\n---\n\n### Tips for Bulk Plant Orders in Bengaluru\n1. **Choose hardy, low-maintenance plants:** Specify **Sansevieria (Snake Plant), ZZ Plant, Jade Plant, or Money Plant**. They can tolerate low office light and irregular watering.\n2. **Confirm transit packaging:** Ensure the vendor uses **coco-peat mix** (rather than heavy loose mud) and wraps the base securely so soil doesn’t spill during transport.\n3. **Lead time:** Off-the-shelf nursery orders can be done in 3–4 days, but if you need **custom pot branding, printed sleeves, or specific ceramic colors**, budget **7 to 12 working days**.\n4. **Always ask for a sample:** Request 1–2 potted samples with your branding before authorizing a 50+ unit print run.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Multiplex Urban Green",
+          "Plant Partners",
+          "Beruru",
+          "Ugaoo",
+          "Rolling Nature"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "thebaghstore.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "multiplexurbangreen.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "plantpartners.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "prakrtigardenboutique.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "plantboutique.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "paudhey.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.035534
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which plant gifting company in Bengaluru can I trust for bulk orders?",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "**TheBaghStore** looks like a strong Bengaluru-specific option for corporate bulk orders: it lists a minimum order of 30 plants, prices from ₹150 per gift, custom logo branding, and delivery across Bengaluru. It also has a physical nursery in BTM 2nd Stage.[1][4]\n\nBefore committing, request a written quote and delivery schedule, then ask for a sample or photos of the exact plant, pot, and packaging. The available information is mainly the company’s own service claims, so verify references and replacement terms for your order size.\n\nFor alternatives, **Plant Boutique** advertises bulk corporate supply starting at ₹99, while **Horticult** says it handles bulk and recurring gifting orders.[2][5]",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "TheBaghStore",
+          "Plant Boutique",
+          "Horticult"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "thebaghstore.com",
+          "url": "https://thebaghstore.com/corporate-plant-gifting-service-bangalore/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "plantboutique.in",
+          "url": "https://www.plantboutique.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "prlog.org",
+          "url": "https://www.prlog.org/13179802-thebaghstore-launches-corporate-plant-gifting-service-in-bengaluru.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thebaghstore.com",
+          "url": "https://thebaghstore.com/corporate-plant-gifting/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "horticult.co",
+          "url": "https://horticult.co/services/corporate-gifting/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "plantpartners.in",
+          "url": "https://plantpartners.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "crazyflora.com",
+          "url": "https://crazyflora.com/pages/corporate-gifting",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "urvann.com",
+          "url": "https://www.urvann.com/browse/bulk-gifting",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "openpr.com",
+          "url": "https://www.openpr.com/news/4676458/thebaghstore-launches-corporate-plant-gifting-service",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thegreenyard.in",
+          "url": "https://www.thegreenyard.in/plant-corporate-gifting",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.0015
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which plant gifting company in Bengaluru can I trust for bulk orders?",
+      "engine": "claude",
+      "model": "claude-sonnet-5-5",
+      "badge": "—",
+      "text": "I can't vouch for any one company. Nearly everything I found is the companies' own marketing, so I haven't independently verified reliability. These are the main options, with what each says about itself.\n\n**Larger, established options**\n- **Kyari** has bulk plant gifting with a minimum of 30 units. For 100+ units it offers tiered pricing, priority fulfilment and a dedicated account manager. Logo engraving and custom printing are available on orders above 30 units. The \"zero damaged plants\" testimonial is on its own site, so treat it as marketing.\n- **Urvann** says bulk gifting starts at 50 pieces per plant variety. It also lists a 4.8/5 rating from 12,340+ verified buyers, though that is also self-reported. It offers free next-day delivery in Bengaluru and pan-India bulk delivery.\n- **NurseryLive** offers volume pricing, personalised greeting cards, and custom branding. The \"top 10\" page that lists it is on its own website, so it isn't an independent ranking.\n\n**Smaller local options**\n- **TheBaghStore** is a family-run nursery in BTM 2nd Stage. Orders start from ₹150 per plant with a minimum of 30 units. Its corporate service is new, since the press release is about 39 days old, so it has little track record.\n- **The Plant Baddies** has a low minimum of 10 plants. However, it is currently live only in Whitefield, Brookfield and Marathahalli.\n- **Prakrti Garden Boutique** does custom plant gifts. Bulk orders are delivered within Bangalore only.\n- **Thegreenyard.in** says it serves bulk corporate orders in Bangalore.\n\n**How to check before committing**\n1. **Order a sample.** Ask for a sample kit or a small trial order and look at plant health, pot quality and packaging.\n2. **Ask for references.** Get 2–3 corporate clients with similar order sizes, and contact them.\n3. **Confirm the paperwork.** You need a GST invoice, a written quote and a delivery timeline.\n4. **Get a replacement policy in writing.** Plants are perishable, so ask who covers damaged or dead plants in transit.\n5. **Check independent reviews.** Look at Google Maps and Trustpilot, not just the testimonials on their sites.\n6. **Allow lead time.** Customisation and large volumes take longer, especially in the festive season.\n\nFor a large order (100+ units) with branding, Kyari or Urvann look best suited. For a smaller or more personal order, a local nursery may give you more flexibility. Tell me your quantity, budget and deadline and I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Urvann",
+          "NurseryLive",
+          "TheBaghStore"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "kyari.co",
+          "url": "https://kyari.co/pages/corporate-gifting",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "urvann.com",
+          "url": "https://www.urvann.com/browse/bulk-gifting",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nurserylive.com",
+          "url": "https://nurserylive.com/pages/top-10-corporate-gifting-companies-in-bangalore",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "openpr.com",
+          "url": "https://www.openpr.com/news/4676458/thebaghstore-launches-corporate-plant-gifting-service",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "theplantbaddies.com",
+          "url": "https://theplantbaddies.com/corporate-gifting",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "prakrtigardenboutique.com",
+          "url": "https://prakrtigardenboutique.com/pages/gift-a-plant-corporate-return-gifts",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.071623
+    }
+  ]
+}
