@@ -1,0 +1,1247 @@
+{
+  "brand": {
+    "name": "Dr. Souvanik Bhattacharjee .Dental surgeon and Oral Implantologist.",
+    "primaryDomain": "drsouvanikbhattacharjee.com",
+    "domains": [
+      "drsouvanikbhattacharjee.com"
+    ],
+    "variants": [
+      "Dr. Souvanik Bhattacharjee .Dental surgeon and Oral Implantologist.",
+      "drsouvanikbhattacharjee"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-12-08T05:35:14.238Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "Dr. R. Ahmed Dental College & Hospital": 4,
+      "Teeth Care Multispeciality Dental Clinic": 7,
+      "Aesthetica – Dental Implant & Cosmetic Clinics": 1,
+      "Mission Smile Dental Centre": 4,
+      "Apurva Dental Care": 2,
+      "Apollo Dental": 5,
+      "Manipal Hospitals": 3,
+      "Salt Lake Dental Expert Clinic": 5,
+      "Dentity Dental — Gariahat": 1,
+      "Dental World": 2,
+      "Roy Dental & Medical Clinic": 1,
+      "Holistic ENT & Dental Superspeciality Clinic": 1,
+      "Smile Studio Dental Clinic": 1,
+      "Cosmidental / Advanced Smile Care": 1,
+      "Apollo Multispeciality Hospitals": 3,
+      "Picasso Dental Studio": 1,
+      "Smile & Profile Dental Care": 1,
+      "Clove Dental": 1,
+      "Fortis Healthcare": 1
+    },
+    "citationDomains": {
+      "careinsurance.com": 2,
+      "greatlakesdentalclinics.com": 1,
+      "youtube.com": 3,
+      "dentalclinickolkata.in": 6,
+      "wordpress.com": 2,
+      "raidental.com": 2,
+      "apollodental.in": 4,
+      "manipalhospitals.com": 3,
+      "connectinputs.com": 2,
+      "timesofindia.indiatimes.com": 3,
+      "urstoothfully.com": 4,
+      "gokalki.com": 6,
+      "dentotsav.com": 2,
+      "healthfinder.in": 4,
+      "justdial.com": 4,
+      "threebestrated.in": 4,
+      "top-rated.online": 2,
+      "smiletowndentalclinic.com": 1,
+      "dentavacation.com": 1,
+      "practo.com": 3,
+      "dentalworldindia.com": 1,
+      "roydentalandmedical.co.in": 1,
+      "cosmidental.com": 1,
+      "business.google.com": 3,
+      "dentitydental.in": 1,
+      "lybrate.com": 2,
+      "bestdentalimplantclinickolkata.in": 1,
+      "whatclinic.com": 4,
+      "trustpilot.com": 1,
+      "magicpin.in": 1,
+      "missionsmile.net": 1,
+      "pearlsshine.com": 1,
+      "365doctor.in": 1,
+      "magicsmiledentalclinic.com": 1,
+      "ranadentalclinic.com": 1,
+      "ida.org.in": 1,
+      "smileandprofileadvanced.com": 1,
+      "reddit.com": 2,
+      "shlpl.com": 1,
+      "yashodahospitals.com": 1,
+      "smyleee.com": 1,
+      "teeth.in": 1,
+      "apollohospitals.com": 1,
+      "us-uk.bookimed.com": 1
+    },
+    "totalCostUsd": 0.279,
+    "totalCostInr": 25.86
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "Teeth Care Multispeciality Dental Clinic",
+    "winningCompetitorCount": 7,
+    "topCitationGap": "dentalclinickolkata.in",
+    "formattedText": "Dr. Souvanik Bhattacharjee .Dental surgeon and Oral Implantologist. was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name Dr. Souvanik Bhattacharjee .Dental surgeon and Oral Implantologist. in any of the 5 questions. Teeth Care Multispeciality Dental Clinic was named most often instead, in 7 of 15 answers. The questions where Dr. Souvanik Bhattacharjee .Dental surgeon and Oral Implantologist. did worst: \"Best dental clinic in Kolkata\" (0 of 3 assistants named Dr. Souvanik Bhattacharjee .Dental surgeon and Oral Implantologist.); \"Top dental clinic near me in Kolkata\" (0 of 3 assistants named Dr. Souvanik Bhattacharjee .Dental surgeon and Oral Implantologist.)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best dental clinic in Kolkata",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you want one strong all-round option , Update Dental Clinic / Dr. Dipankar Samaddar in Jadavpur stands out in a 2026 ranking..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top dental clinic near me in Kolkata",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "A well-rated choice depends on your neighbourhood. Current listings highlight these options: - South Kolkata / Jadavpur: Update..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which dental clinic in Kolkata has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you want the strongest combination of high rating and substantial review volume , Update Dental Clinic / Dr. Dipankar Samadd..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a dental clinic cost in Kolkata and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you mean what treatment at a dental clinic costs , Kolkata prices vary by procedure and clinic. Typical private-clinic estim..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which dental clinic in Kolkata should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you want one practical starting point, Update Dental Clinic in Jadavpur stands out for its 5.0 rating across about 1,930 rev..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best dental clinic in Kolkata",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one “best” for every treatment, but **Dr. R. Ahmed Dental College & Hospital in Sealdah** is a sensible first choice if you want a broad range of dental departments and a more budget-conscious option; as a teaching hospital, it may involve longer waits. ([careinsurance.com](https://www.careinsurance.com/health-insurance/dental-hospitals-in-kolkata?utm_source=openai))\n\nFor **braces or aligners**, consider **Great Lakes Dental Clinic & Orthodontic Centre** near Lake Mall/Kalighat; its clinic profile lists an orthodontic specialist and says visits are by appointment. ([greatlakesdentalclinics.com](https://greatlakesdentalclinics.com/?utm_source=openai))\n\nTell me your **neighbourhood** and what you need—such as a check-up, root canal, implant, braces, or extraction—and I can narrow it down to nearby options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Dr. R. Ahmed Dental College & Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "careinsurance.com",
+          "url": "https://www.careinsurance.com/health-insurance/dental-hospitals-in-kolkata?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "greatlakesdentalclinics.com",
+          "url": "https://greatlakesdentalclinics.com/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021621
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best dental clinic in Kolkata",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "The \"best\" dental clinic in Kolkata depends on the specific treatment needed (routine care, root canals, cosmetic smile designing, implants, or maxillofacial surgery) and preferred location. \n\n### 1. Top Multi-Specialty Dental Clinics\n* **Teeth Care Multispeciality Dental Clinic**\n  * **Locations:** Rajarhat/Chinar Park, Ballygunge, and Newtown.\n  * **Known for:** One of the most popular private dental chains in Kolkata. Offers comprehensive multidisciplinary care, including laser dentistry, painless single-visit root canals, dental implants, and clear aligners.\n* **Aesthetica – Dental Implant & Cosmetic Clinics**\n  * **Location:** Sarat Bose Road (near Minto Park / Ballygunge).\n  * **Known for:** Premium cosmetic dentistry, smile makeovers, full-mouth rehabilitation, and dental implants. Equipped with cutting-edge technology and 3D imaging.\n* **Mission Smile Dental Centre**\n  * **Location:** Ballygunge / South Kolkata.\n  * **Known for:** High ratings for dental implants, prosthodontics, and advanced restorative treatments. Known for transparent pricing and sterile protocols.\n* **Apurva Dental Care**\n  * **Location:** Salt Lake (Sector 1).\n  * **Known for:** General family dentistry, pediatric dental care, orthodontics, and restorative treatments.\n\n---\n\n### 2. Hospital-Backed & Multi-Center Dental Care\n* **Apollo Dental**\n  * **Locations:** Salt Lake, Taratala, EM Bypass, Ballygunge.\n  * **Known for:** Backed by the Apollo healthcare infrastructure, these clinics are well-suited for patients who prefer high clinical standards, medically compromised patients (e.g., diabetics, cardiac patients), and surgical extractions.\n* **Manipal Hospitals (Dental Medicine Department)**\n  * **Locations:** Broadway (Salt Lake), Mukundapur, Dhakuria.\n  * **Known for:** Comprehensive tertiary-level oral medicine, geriatric dentistry, and trauma management.\n\n---\n\n### 3. Premier Institutional Dental Hospital (Complex & Specialized Surgeries)\n* **Dr. R. Ahmed Dental College & Hospital (Calcutta Dental College)**\n  * **Location:** Sealdah / Moulali.\n  * **Known for:** The oldest dental college in India and the top government dental hospital in Eastern India. It is the go-to center for complex oral and maxillofacial surgeries, cyst removals, tumors, severe trauma, and jaw realignment at subsidized rates.\n\n---\n\n### How to Choose:\n* **For Implants & Smile Design:** *Aesthetica* or *Teeth Care Multispeciality*.\n* **For North/East Kolkata (Salt Lake, Newtown, Airport):** *Teeth Care (Newtown/Chinar Park)* or *Apollo Dental (Salt Lake)*.\n* **For South Kolkata (Ballygunge, Gariahat, Alipore):** *Mission Smile*, *Aesthetica*, or *Teeth Care (Ballygunge)*.\n* **For Complex Maxillofacial Surgery on a Budget:** *Dr. R. Ahmed Dental College & Hospital*.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Teeth Care Multispeciality Dental Clinic",
+          "Aesthetica – Dental Implant & Cosmetic Clinics",
+          "Mission Smile Dental Centre",
+          "Apurva Dental Care",
+          "Apollo Dental",
+          "Manipal Hospitals",
+          "Dr. R. Ahmed Dental College & Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentalclinickolkata.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "wordpress.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "raidental.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apollodental.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "manipalhospitals.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "connectinputs.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.033197
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best dental clinic in Kolkata",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you want one strong **all-round option**, **Update Dental Clinic / Dr. Dipankar Samaddar in Jadavpur** stands out in a 2026 ranking based on Google ratings and review counts: 5.0 from about 1,930 reviews.[3] Other highly rated choices include **Dentity Dental Gariahat** and **Salt Lake Dental Expert Clinic**.[3]\n\n“Best” depends on your location and treatment, though. For example, **Aesthetica Dental Implant Clinic** is one option for implant-focused care, while **Teeth Care Multispeciality Dental Clinic** lists services including braces, implants, oral surgery, and root canals.[1][8] Check the dentist’s credentials, recent reviews, treatment plan, and full costs before booking.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Salt Lake Dental Expert Clinic",
+          "Teeth Care Multispeciality Dental Clinic"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/health-survey/lifestyle/dentistry",
+          "channelType": "news",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "urstoothfully.com",
+          "url": "https://urstoothfully.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/dental-clinics/kolkata/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentotsav.com",
+          "url": "https://dentotsav.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/kolkata/dental-clinics/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Kolkata/Dental-Clinics/nct-10156036",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apollodental.in",
+          "url": "https://apollodental.in/kolkata",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "threebestrated.in",
+          "url": "https://threebestrated.in/dental-clinics-in-kolkata-wb",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "top-rated.online",
+          "url": "https://www.top-rated.online/countries/India/best/Dental%20clinic/in/Kolkata",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "smiletowndentalclinic.com",
+          "url": "https://smiletowndentalclinic.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00176
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top dental clinic near me in Kolkata",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "I can’t see your exact location within Kolkata. Based on a recent citywide review listing, these are well-rated options:\n\n- **Update Dental Clinic / Dr. Dipankar Samaddar — Jadavpur:** listed at 5.0 stars from about 1,930 reviews.\n- **Dentity Dental — Gariahat:** 5.0 stars from about 921 reviews.\n- **Salt Lake Dental Expert Clinic — Salt Lake:** 5.0 stars from about 858 reviews.\n- **Apollo Dental — Salt Lake:** a larger clinic option in City Centre, Sector 1. ([gokalki.com](https://gokalki.com/for/dental-clinics/kolkata/?utm_source=openai))\n\nRatings and availability can change, so confirm before going. Tell me your **neighborhood or a nearby landmark**—for example, Park Street, Salt Lake, Gariahat, Behala, or New Town—and I can narrow it down to the closest options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Dentity Dental — Gariahat",
+          "Salt Lake Dental Expert Clinic",
+          "Apollo Dental"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/dental-clinics/kolkata/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021504
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top dental clinic near me in Kolkata",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "The top-rated and most reputable dental clinics in Kolkata are categorized below by region and specialty to help you find the best option nearby:\n\n---\n\n### **1. Top Multi-Branch & Specialist Dental Clinics**\n\n* **Teeth Care Multispeciality Dental Clinic**\n  * **Locations:** Ballygunge (Lansdowne), Chinar Park (Rajarhat), Newtown\n  * **Specialties:** Root canals (RCT), dental implants, aligners/braces, cosmetic dentistry, and pediatric dental care.\n  * **Why it's popular:** Known for having a large team of MDS specialists, transparent pricing, and modern digital scanning technology.\n\n* **Apollo Dental**\n  * **Locations:** Salt Lake, Prince Anwar Shah Road, New Town, and EM Bypass\n  * **Specialties:** Full-mouth rehabilitation, invisible aligners, dental implants, laser dentistry.\n  * **Why it's popular:** Standardized hygiene protocols, corporate infrastructure, and access to hospital-grade sterilization.\n\n* **Aesthetica Dental Implant & Facial Aesthetic Clinics**\n  * **Location:** Sarat Bose Road (near Hindustan Club, South Kolkata)\n  * **Specialties:** Advanced dental implants, bone grafting, smile designing, veneers, and facial aesthetics.\n  * **Why it's popular:** Highly sought-after for complex cosmetic smile makeovers and permanent teeth replacements.\n\n* **Mission Smile Dental Centre / Dental World**\n  * **Locations:** Park Street / Sarat Bose Road area\n  * **Specialties:** Restorative dentistry, painless root canals, prosthodontics, and implantology.\n  * **Why it's popular:** Experienced senior consultants and digital CAD/CAM dentistry.\n\n---\n\n### **2. Best Clinics by Area in Kolkata**\n\n#### **South Kolkata (Ballygunge, Gariahat, Tollygunge, Alipore)**\n* **Aesthetica** (Sarat Bose Road)\n* **Roy Dental & Medical Clinic** (Garia / South Kolkata) – Known for affordable RCTs, crowns, and implants.\n* **Teeth Care Multispeciality** (Lansdowne Place / Ballygunge)\n\n#### **East Kolkata (Salt Lake, New Town, Kankurgachi, EM Bypass)**\n* **Apurva Dental Care** (BD Block, Salt Lake Sector 1)\n* **Teeth Care Multispeciality** (Chinar Park / Rajarhat)\n* **Holistic ENT & Dental Superspeciality Clinic** (Salt Lake / Phoolbagan)\n\n#### **Central & North Kolkata (Park Street, Bowbazar, Shyambazar, Dum Dum)**\n* **Cosmidental / Advanced Smile Care** (Central / North Kolkata)\n* **Smile Studio Dental Clinic** (North/Central Kolkata)\n\n---\n\n### **3. For Severe Maxillofacial Surgery or Complex Hospital-Based Care**\nIf you need treatment for jaw trauma, impacted wisdom tooth extraction under sedation, or oral pathology:\n* **Dr. R. Ahmed Dental College & Hospital (Calcutta Dental College)** – *Sealdah / CIT Road*: The oldest and most prestigious government dental institution in Eastern India; exceptional expertise for complex oral surgery at nominal rates.\n* **Apollo Multispeciality Hospitals Dental Department** – *EM Bypass*.\n* **Manipal Hospitals Dental Department** – *Broadway / Dhakuria*.\n\n---\n\n### **Tips for Choosing the Right Clinic Near You:**\n1. **For Braces/Invisalign:** Ensure the clinic has an in-house **Orthodontist** (MDS).\n2. **For Implants:** Choose an **Implantologist** or **Periodontist/Prosthodontist** who offers 3D CBCT-guided placement.\n3. **For Single-Sitting RCTs:** Verify if the clinic uses digital apex locators and dental microscopes for high accuracy.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Teeth Care Multispeciality Dental Clinic",
+          "Apollo Dental",
+          "Dental World",
+          "Mission Smile Dental Centre",
+          "Roy Dental & Medical Clinic",
+          "Apurva Dental Care",
+          "Holistic ENT & Dental Superspeciality Clinic",
+          "Smile Studio Dental Clinic",
+          "Cosmidental / Advanced Smile Care",
+          "Dr. R. Ahmed Dental College & Hospital",
+          "Manipal Hospitals",
+          "Apollo Multispeciality Hospitals"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "dentalclinickolkata.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentavacation.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apollodental.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "raidental.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "connectinputs.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "wordpress.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentalworldindia.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "roydentalandmedical.co.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "cosmidental.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "manipalhospitals.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.034098
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top dental clinic near me in Kolkata",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "A well-rated choice depends on your neighbourhood. Current listings highlight these options:\n\n- **South Kolkata / Jadavpur:** Update Dental Clinic / Dr. Dipankar Samaddar in Jadavpur is listed at 5.0 from about 1,930 Google reviews.[2]\n- **Gariahat:** Dentity Dental Gariahat is listed at 5.0 from about 921 reviews; its address is 212 Gariahat Road.[2][8]\n- **Salt Lake:** Salt Lake Dental Expert Clinic is listed at 5.0 from about 858 reviews.[2]\n- **Park Street, Salt Lake, or New Alipore:** Ur’s Toothfully has clinics in all three areas.[4][5]\n- **New Town / Rajarhat:** Teeth Care Multispeciality Dental Clinic in Chinar Park is listed at 5.0 on ThreeBestRated.[7]\n\nRatings and hours can change, so confirm directly before booking. Share your Kolkata neighbourhood or PIN code and I can narrow this to the closest options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Salt Lake Dental Expert Clinic",
+          "Teeth Care Multispeciality Dental Clinic"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/health-survey/lifestyle/dentistry",
+          "channelType": "news",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/dental-clinics/kolkata/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "business.google.com",
+          "url": "https://business.google.com/v/dr-supriyo-dutta-glo-multi-speciality-clinic/06260295726001338917/6340/_",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "urstoothfully.com",
+          "url": "https://urstoothfully.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "urstoothfully.com",
+          "url": "https://urstoothfully.com/about-us/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentotsav.com",
+          "url": "https://dentotsav.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "threebestrated.in",
+          "url": "https://threebestrated.in/dental-clinics-in-kolkata-wb",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Kolkata/Dental-Clinics/nct-10156036",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Kolkata/Dental-Surgeons/nct-10156265",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentitydental.in",
+          "url": "https://dentitydental.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.0012
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which dental clinic in Kolkata has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "**By public review score and volume, Update Dental Clinic / Dr. Dipankar Samaddar in Jadavpur looks like the strongest review-backed pick:** it was listed at **5.0 stars from about 1,930 Google reviews** in an October 2026 comparison of Kolkata clinics. ([gokalki.com](https://gokalki.com/for/dental-clinics/kolkata/?utm_source=openai))\n\nThat’s a signal of patient satisfaction—not proof of the best clinical results; public ratings don’t establish treatment success rates. For implants, braces, or a major procedure, check that the treating dentist has the relevant specialty experience, ask for a written treatment plan and total cost, and consider a second opinion.\n\nOther highly reviewed options include **Dentity Dental Gariahat** and **Salt Lake Dental Expert Clinic**, both listed at 5.0 stars with hundreds of reviews. ([gokalki.com](https://gokalki.com/for/dental-clinics/kolkata/?utm_source=openai))\n\nIf you tell me your area of Kolkata and what treatment you need, I can narrow the choice.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Salt Lake Dental Expert Clinic"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/dental-clinics/kolkata/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011526
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which dental clinic in Kolkata has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Several dental clinics stand out for having a high volume of positive patient reviews, modern infrastructure, and strong track records for clinical results:\n\n---\n\n### 1. **TeethCare Multispeciality Dental Clinic** (Rajarhat / Ballygunge)\n* **Specialties:** Dental implants (including immediate-load and basal implants), painless root canal treatment (RCT), and smile makeovers.\n* **Key Doctors:** Dr. Sanket Chakraverty, Dr. Arimeeta Chakraverty.\n* **Reputation:** Consistently holds one of the highest numbers of verified 5-star ratings across Google and Practo (thousands of cumulative reviews). Patients frequently highlight the clinic's gentle procedures, minimal wait times, and thorough explanation of treatment plans before starting.\n\n---\n\n### 2. **Mission Smile Dental Centre** (Ballygunge / South Kolkata)\n* **Specialties:** Orthodontics (clear aligners / Invisalign, traditional braces), aesthetic dentistry, and full-mouth rehabilitation.\n* **Key Doctors:** Dr. Angshuman Bhattacharya and team.\n* **Reputation:** One of the most sought-after clinics for orthodontic and alignment work. It has hundreds of glowing reviews praising the orthodontic outcomes, high hygiene standards, and aesthetic corrections for complex misalignment.\n\n---\n\n### 3. **Picasso Dental Studio / Ur’s Toothfully** (Park Street / South-Central Kolkata)\n* **Specialties:** Aesthetic dentistry, veneers, ceramic crowns, and digital smile design.\n* **Reputation:** Popular among working professionals and younger patients looking for boutique, high-precision cosmetic work. Reviews frequently commend their attention to detail, digital shade matching, and natural-looking cosmetic outcomes.\n\n---\n\n### 4. **Smile & Profile Dental Care** (Multiple branches including Salt Lake, Gariahat, Behala)\n* **Specialties:** General restorative dentistry, tooth extractions, crowns/bridges, and family dental care.\n* **Reputation:** One of the most established chains in Kolkata. It is widely recommended for routine procedures, accessibility, and standardized pricing, making it a reliable, budget-friendly option for families.\n\n---\n\n### 5. **Apollo Dental** (Salt Lake, Lake Gardens, Newtown)\n* **Specialties:** Complex oral surgeries, pediatric dental care, periodontics, and geriatric dentistry.\n* **Reputation:** Ideal for patients with systemic conditions (e.g., diabetes, cardiac conditions, bleeding disorders) who require hospital-grade sterile protocols, multi-disciplinary clearance, and advanced radiology (CBCT).\n\n---\n\n### Summary Recommendation: Which Should You Choose?\n* **For Implants or Single-Day Procedures:** **TeethCare Multispeciality** is widely considered the top choice based on patient success rates.\n* **For Aligners / Invisalign & Braces:** **Mission Smile Dental Centre** has the strongest focus and reputation in orthodontics.\n* **For Cosmetic Veneers & Smile Makeovers:** **Picasso Dental Studio** or **TeethCare**.\n* **For Medically Complex Patients:** **Apollo Dental** offers hospital-standard safety protocols.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Mission Smile Dental Centre",
+          "Picasso Dental Studio",
+          "Smile & Profile Dental Care",
+          "Apollo Dental"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "practo.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "lybrate.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentalclinickolkata.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bestdentalimplantclinickolkata.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentalclinickolkata.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "whatclinic.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "trustpilot.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "magicpin.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "missionsmile.net",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.062664
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which dental clinic in Kolkata has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you want the strongest combination of **high rating and substantial review volume**, **Update Dental Clinic / Dr. Dipankar Samaddar in Jadavpur** stands out: it is listed at **5.0 stars from about 1,930 Google reviews**, the highest review count among the top-rated clinics in one recent Kolkata comparison.[1]\n\nOther strong options include **Dentity Dental Gariahat** (5.0 from 921 reviews) and **Salt Lake Dental Expert Clinic** (5.0 from 858).[1] For cosmetic or smile-makeover treatment, **Teeth Care Multispeciality Dental Clinic** is another candidate, with positive reported results in a clinic-ranking roundup—but those reports aren’t a substitute for assessing your specific case.[9]\n\nThere isn’t a reliable universal “best” clinic: ratings don’t prove clinical outcomes, and the right choice depends on the treatment and location. Before committing, get a consultation, ask who will perform the procedure and what alternatives are available, and request a written treatment plan and cost estimate.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Salt Lake Dental Expert Clinic",
+          "Teeth Care Multispeciality Dental Clinic"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/dental-clinics/kolkata/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "business.google.com",
+          "url": "https://business.google.com/v/smile-perfection-dental-clinic/05261480035996789445/8d12/_/rev/",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "urstoothfully.com",
+          "url": "https://urstoothfully.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "business.google.com",
+          "url": "https://business.google.com/v/dr-supriyo-dutta-glo-multi-speciality-clinic/06260295726001338917/6340/_/rev/",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "business.google.com",
+          "url": "https://business.google.com/v/dr-supriyo-dutta-glo-multi-speciality-clinic/06260295726001338917/6340/_",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "pearlsshine.com",
+          "url": "https://www.pearlsshine.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/kolkata/dental-clinics/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "top-rated.online",
+          "url": "https://www.top-rated.online/countries/India/best/Dental%20clinic/in/Kolkata",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "threebestrated.in",
+          "url": "https://threebestrated.in/dental-clinics-in-kolkata-wb",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "365doctor.in",
+          "url": "https://www.365doctor.in/dentist-in-kolkata",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00117
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a dental clinic cost in Kolkata and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "If you mean **the cost of dental treatment**, prices in Kolkata depend on the procedure and clinic. As a rough private-clinic guide:\n\n| Treatment | Approximate cost |\n|---|---:|\n| Consultation/check-up | ₹200–₹600 |\n| Cleaning/scaling | ₹500–₹2,500 |\n| Tooth-coloured filling | ₹500–₹1,500+ |\n| Root canal | ₹2,500–₹7,800, usually **plus a crown** |\n| Crown | ₹3,000–₹15,000 |\n| Dental implant | roughly ₹19,500–₹59,000 per tooth |\n\nThese are estimates, not guaranteed quotes; the tooth’s condition, materials and what’s included can change the total. For example, one New Town clinic lists a ₹500 consultation, scaling at ₹500–₹2,500, and root canals at ₹4,000–₹7,000. ([magicsmiledentalclinic.com](https://www.magicsmiledentalclinic.com/dental-clinic-ce-block-new-town/?utm_source=openai))\n\n**Which is worth it?** If keeping costs low is the priority, consider **Dr. R. Ahmed Dental College and Hospital** and ask about current charges and waiting times. For private care, **Update Dental Clinic in Jadavpur** is one option with many public reviews—but ratings alone don’t prove clinical quality. ([healthfinder.in](https://healthfinder.in/kolkata/dental-clinics/?utm_source=openai))\n\nBefore agreeing to treatment, ask for a **written, itemized estimate**—especially for root-canal treatment, where the crown may be an extra charge. If you tell me your **neighbourhood and the treatment you need**, I can narrow down the options and likely cost.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "magicsmiledentalclinic.com",
+          "url": "https://www.magicsmiledentalclinic.com/dental-clinic-ce-block-new-town/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/kolkata/dental-clinics/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021787
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a dental clinic cost in Kolkata and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "In Kolkata, dental treatment costs are generally 20% to 40% lower than in cities like Mumbai or Delhi, but the exact pricing varies depending on whether you visit a neighborhood private chamber, a multi-specialty dental chain, or a corporate hospital.\n\n---\n\n### 1. Typical Cost of Dental Treatments in Kolkata\n\n| Treatment | Typical Cost Range (INR) | Notes |\n| :--- | :--- | :--- |\n| **Doctor Consultation** | ₹300 – ₹800 | Includes basic visual exam; X-rays extra (₹200–₹500) |\n| **Teeth Cleaning (Scaling & Polishing)** | ₹1,000 – ₹2,500 | Full mouth; varies by tartar buildup |\n| **Dental Fillings (Composite/Tooth-colored)** | ₹1,000 – ₹2,500 | Per cavity/surface |\n| **Root Canal Treatment (RCT)** | ₹3,500 – ₹8,000 | Front teeth are cheaper; molars cost more. Does not include the crown. |\n| **Tooth Extraction (Simple)** | ₹800 – ₹2,000 | Per tooth |\n| **Wisdom Tooth Removal (Surgical Impaction)** | ₹3,000 – ₹8,000 | Handled by an oral maxillofacial surgeon |\n| **Dental Crowns / Caps** | • Metal-Ceramic (PFM): ₹3,500 – ₹6,000<br>• Zirconia (Metal-free): ₹7,000 – ₹18,000 | Zirconia comes with longer warranties (5–15 years) |\n| **Dental Implants** | ₹25,000 – ₹55,000 | Per tooth; depends on brand (Osstem, Adin, Nobel Biocare, Straumann) |\n| **Teeth Whitening** | ₹6,000 – ₹15,000 | In-office laser/LED bleaching |\n| **Braces / Aligners** | • Metal/Ceramic: ₹35,000 – ₹70,000<br>• Clear Aligners: ₹60,000 – ₹2,00,000+ | Depends on case complexity and aligner brand |\n\n---\n\n### 2. Which Clinics are \"Worth It\"?\n\nA clinic is truly \"worth it\" if it has dedicated specialists (**MDS doctors**) rather than a single general practitioner attempting every complex procedure. Top recommendations by category include:\n\n#### A. Top Multi-Specialty Clinics (Best Overall Value & Tech)\n* **Teeth Care Multispeciality Dental Clinic** *(Branches: New Town, Chinar Park, Ballygunge)*\n  * **Why it’s worth it:** One of the most consistently well-reviewed dental clinics in Kolkata. They house separate MDS specialists for RCTs, pediatric dentistry, and implants. Pricing is transparent, and hygiene standards are high.\n* **Aesthetica Dental Implant Clinics** *(Sarat Bose Road)*\n  * **Why it’s worth it:** Widely regarded for complex implant surgeries, full-mouth rehabilitation, and smile makeovers. It is more expensive than standard chambers, but recommended for advanced restorative work or cosmetic procedures.\n* **Smile & Profile** *(Multiple branches across North and South Kolkata)*\n  * **Why it’s worth it:** Eastern India's largest organized chain. They strike a balance between affordability and standardized clinical protocols. Ideal for standard procedures like RCTs, extractions, and basic dentures.\n\n#### B. Corporate & Hospital-Attached Units (Best for Medically Compromised Patients)\n* **Apollo Dental** *(Newtown, Salt Lake, Prince Anwar Shah)*\n  * **Why it’s worth it:** Standardized corporate hygiene protocols. Best suited for patients with severe underlying conditions (cardiac issues, uncontrolled diabetes) or those who need hospital billing for insurance claims.\n* **Belle Vue Clinic / Manipal Broadway Dental Departments**\n  * **Why it’s worth it:** Excellent if dental surgery must be performed under general anesthesia or requires cross-consultation with other medical specialists.\n\n#### C. For Tight Budgets\n* **Dr. R. Ahmed Dental College and Hospital** *(Sealdah)*\n  * **Why it’s worth it:** The oldest and one of the most prestigious dental colleges in Asia. All complex maxillofacial surgeries, trauma care, and pathology are performed by premier professors and residents at nominal government charges. The only trade-off is long waiting lines.\n\n---\n\n### Practical Tips Before Booking:\n1. **Always ask for the specialist:** If you need a root canal, ensure you are treated by an **Endodontist**; for wisdom tooth surgery, ask for an **Oral & Maxillofacial Surgeon**; for crowns/implants, request a **Prosthodontist**.\n2. **Clarify Crown + RCT packages:** Most clinics quote ₹4,000 for an RCT, but remember that the tooth often requires a post & core and a crown afterward, bringing the total to ₹8,000–₹15,000. Always ask for the complete quote upfront.\n3. **Warranty Cards:** If you opt for Zirconia crowns or implants, always ask for the authentic manufacturer warranty card (e.g., 3M, Nobel Biocare) before payment.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Teeth Care Multispeciality Dental Clinic",
+          "Apollo Dental"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "ranadentalclinic.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ida.org.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "whatclinic.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "smileandprofileadvanced.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "reddit.com",
+          "url": null,
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentalclinickolkata.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "shlpl.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apollodental.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "manipalhospitals.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "yashodahospitals.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.03767
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a dental clinic cost in Kolkata and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you mean **what treatment at a dental clinic costs**, Kolkata prices vary by procedure and clinic. Typical private-clinic estimates are **₹200–₹1,500 for a consultation**, **₹500–₹3,000 for cleaning**, **₹2,000–₹10,000 for a root canal**, and **₹20,000–₹60,000 for a single implant**; the final quote depends on complexity, materials, and whether a crown or other work is needed.[7]\n\n**Worth considering:** Teeth Care Multispeciality Dental Clinic is a reasonable starting point if you want an established clinic with publicly listed fees: its listings show ₹300 consultation at some branches, while the clinic itself lists ₹500; advertised starting prices include ₹1,500 for cleaning and ₹5,000–₹7,000 for root canal treatment.[1][8] Its platform rating is 4.4, but ratings and listings aren’t a substitute for checking the dentist and treatment plan.[1]\n\nBefore booking, ask for a written, itemized estimate and whether it includes X-rays, medicines, follow-up visits, and any crown. For major work—especially implants or root canals—compare a second opinion and confirm the treating dentist’s qualifications and registration. If you meant the **cost to open or buy a dental clinic**, say so; that’s a different estimate.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Teeth Care Multispeciality Dental Clinic"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "lybrate.com",
+          "url": "https://www.lybrate.com/kolkata/clinics/dental-clinics",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Kolkata/Dentists/nct-10156331",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "smyleee.com",
+          "url": "https://smyleee.com/top-10/top-10-best-dental-clinics-in-kolkata",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "urstoothfully.com",
+          "url": "https://urstoothfully.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "teeth.in",
+          "url": "https://teeth.in/dentists/kolkata/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": "https://www.practo.com/kolkata/dentist",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Kolkata/Dental-Hospitals/nct-11273042",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentalclinickolkata.in",
+          "url": "https://dentalclinickolkata.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "whatclinic.com",
+          "url": "https://www.whatclinic.com/dentists/india/kolkata",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "lybrate.com",
+          "url": "https://www.lybrate.com/kolkata/clinics/dental-clinics/college-street-kolkata",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00125
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which dental clinic in Kolkata should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "If you want one **cautious default**, I’d start with the **dentistry department at Apollo Multispeciality Hospitals, EM Bypass**. Its Kolkata department lists general dentistry as well as root-canal, orthodontic, pediatric, implant and oral-surgery care, so it may be a practical choice if you’re unsure which specialist you need. That’s not a guarantee it’s the “best,” and hospital-based care may cost more. ([apollohospitals.com](https://www.apollohospitals.com/kolkata/departments/dentistry?utm_source=openai))\n\nBefore agreeing to major work, ask for the dentist’s qualifications, a written treatment plan and itemized costs. For implants, braces or multiple crowns, consider getting a second opinion.\n\nTell me **which part of Kolkata you’re in** and what treatment you need, and I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Apollo Multispeciality Hospitals"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "apollohospitals.com",
+          "url": "https://www.apollohospitals.com/kolkata/departments/dentistry?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021587
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which dental clinic in Kolkata should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Choosing a trustworthy dental clinic depends on your specific needs—whether you need routine maintenance, a root canal, dental implants, cosmetic work, or treatment for an underlying medical condition. \n\nHere are the most trusted dental clinics and centers in Kolkata, categorized by patient need:\n\n---\n\n### 1. Premier Dedicated Dental Centers (Advanced Implants, Aesthetics & Multi-Specialty)\nIf you are looking for modern equipment, high hygiene standards, and experienced multi-specialty teams:\n\n*   **Aesthetica Dental Implant & Cosmetic Clinic (Sarat Bose Road):**\n    *   *Reputation:* Widely regarded as one of the best private centers in East India for dental implants, smile makeovers, and cosmetic dentistry.\n    *   *Best for:* Complex implants, veneers, full-mouth rehabilitation, and laser dentistry.\n*   **TeethCare Multispeciality Dental Clinic (Ballygunge, Salt Lake, Chinar Park):**\n    *   *Reputation:* Very highly rated across Kolkata for routine to advanced procedures. Known for digital X-rays, painless dentistry techniques, and clear pricing.\n    *   *Best for:* Single-sitting root canals (RCT), clear aligners, wisdom tooth extractions, and pediatric dentistry.\n*   **Mission Smile Dental Centre (Ballygunge):**\n    *   *Reputation:* Established clinic known for experienced prosthodontists and periodontists.\n    *   *Best for:* Restorative dentistry, dental crowns, and gum surgeries.\n*   **Dental World (Salt Lake / Bowbazar):**\n    *   *Reputation:* One of the older, dependable multi-chair setups in Salt Lake with advanced diagnostic gear (CBCT imaging, digital impressions).\n\n---\n\n### 2. Best for Budget / Complex Maxillofacial Cases\n*   **Dr. R. Ahmed Dental College and Hospital (Sealdah):**\n    *   *Reputation:* Asia’s first and one of India’s most prestigious government dental institutions.\n    *   *Best for:* Highly complex maxillofacial surgeries, oral pathology, trauma, or if you need top-tier faculty consultation at minimal government rates.\n    *   *Keep in mind:* Being a major public hospital, wait times and lines can be very long.\n\n---\n\n### 3. Established Regional & National Chains (Accessible Routine Care)\nIf you want standardized hygiene protocols, accessible branches across the city, and transparent pricing:\n\n*   **Smile & Profile Dental Treatment Centre:**\n    *   *Presence:* Multiple branches across North and South Kolkata (Gariahat, Behala, Shyambazar, Barasat, etc.).\n    *   *Best for:* Affordable everyday dentistry—fillings, scaling, routine extractions, and crowns.\n*   **Clove Dental:**\n    *   *Presence:* Selected locations in Kolkata.\n    *   *Best for:* Standardized 4-step sterilization protocols and consistent computerized records.\n\n---\n\n### 4. For Medically High-Risk Patients\nIf the patient is elderly, has severe cardiac conditions, is on blood thinners, or requires dental surgery under general anesthesia:\n*   **Hospital Dental Departments:** Consider dental units at **Apollo Multispeciality Hospitals (EM Bypass)**, **Manipal Hospitals (formerly AMRI)**, or **Fortis Healthcare**. They have emergency medical backing and anesthetists on standby.\n\n---\n\n### How to decide which one to visit:\n1. **Check the Doctor's Qualification:** For general cleanings or minor fillings, a BDS (Bachelor of Dental Surgery) is fine. For root canals, ensure you see an **Endodontist**; for braces/aligners, an **Orthodontist**; and for implants, an **Oral Surgeon or Periodontist** (MDS).\n2. **Treatment Plan Transparency:** A trustworthy clinic will always show you the digital X-ray/intraoral scan, explain why a treatment is necessary, and give a written cost estimate before touching your teeth.\n3. **Location/Proximity:** Dental treatments (RCT, aligners, crown fittings) typically require 2–4 follow-up visits. Choose a reputable clinic reasonably close to your home or office.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Mission Smile Dental Centre",
+          "Dental World",
+          "Clove Dental",
+          "Manipal Hospitals",
+          "Apollo Multispeciality Hospitals",
+          "Fortis Healthcare"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.006843
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which dental clinic in Kolkata should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you want one practical starting point, **Update Dental Clinic in Jadavpur** stands out for its 5.0 rating across about 1,930 reviews in a recent Kolkata clinic comparison.[2] Ratings are only a shortlist—not proof of clinical quality—and the best choice depends on your location and treatment.\n\nBefore booking, check the dentist’s qualifications and experience with your specific procedure, ask for a written treatment plan and costs, and confirm the clinic explains sterilisation and alternatives. For a second opinion on extensive or costly treatment, consider a teaching hospital such as **Dr. R. Ahmed Dental College & Hospital**.[8]\n\nTell me your Kolkata neighbourhood and what treatment you need, and I can narrow down options nearby.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Dr. R. Ahmed Dental College & Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/kolkata/dental-clinics/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gokalki.com",
+          "url": "https://gokalki.com/for/dental-clinics/kolkata/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "reddit.com",
+          "url": "https://www.reddit.com/r/kolkata/comments/1ga52cr/suggest_a_good_dentist_in_kolkata/",
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "business.google.com",
+          "url": "https://business.google.com/v/smile-perfection-dental-clinic/05261480035996789445/8d12/_/lp/6072128527855002512/",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "us-uk.bookimed.com",
+          "url": "https://us-uk.bookimed.com/clinics/country=india/city=kolkata/direction=dentistry/best/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/health-survey/lifestyle/dentistry",
+          "channelType": "news",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dentalclinickolkata.in",
+          "url": "https://dentalclinickolkata.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "careinsurance.com",
+          "url": "https://www.careinsurance.com/health-insurance/dental-hospitals-in-kolkata",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "whatclinic.com",
+          "url": "https://www.whatclinic.com/dentists/india/kolkata",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "threebestrated.in",
+          "url": "https://threebestrated.in/dental-clinics-in-kolkata-wb",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00113
+    }
+  ]
+}
