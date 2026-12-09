@@ -117,8 +117,9 @@ async function gmailCall(token: string, path: string, fetchImpl: typeof fetch, i
   return body;
 }
 
-export async function sendRaw(token: string, raw: string, fetchImpl: typeof fetch = fetch): Promise<{ id: string; threadId: string }> {
-  const body = await gmailCall(token, "/messages/send", fetchImpl, { method: "POST", body: { raw: toBase64Url(raw) } });
+/** Sends a raw message. With threadId, Gmail files it in that existing thread (follow-ups). */
+export async function sendRaw(token: string, raw: string, fetchImpl: typeof fetch = fetch, threadId?: string): Promise<{ id: string; threadId: string }> {
+  const body = await gmailCall(token, "/messages/send", fetchImpl, { method: "POST", body: threadId ? { raw: toBase64Url(raw), threadId } : { raw: toBase64Url(raw) } });
   if (!body.id) throw new Error("Gmail send returned no message id");
   return { id: String(body.id), threadId: String(body.threadId || "") };
 }
