@@ -1,0 +1,1046 @@
+{
+  "brand": {
+    "name": "Jeevan Rekha Superspeciality Hospital",
+    "primaryDomain": "jrsh.co.in",
+    "domains": [
+      "jrsh.co.in"
+    ],
+    "variants": [
+      "Jeevan Rekha Superspeciality Hospital",
+      "jrsh"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-12-09T04:03:27.070Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "Manipal Hospital": 10,
+      "Narayana Multispeciality Hospital": 10,
+      "Eternal Hospital": 6,
+      "Fortis Escorts Hospital": 7,
+      "Santokba Durlabhji Memorial Hospital": 5,
+      "ASG Eye Hospital": 1,
+      "Cocoon Hospital": 1,
+      "Surya Hospital": 1,
+      "HCG Cancer Centre": 2,
+      "Jaipur Hospital": 3,
+      "Rukmani Birla Hospital": 2,
+      "Shalby Multi-Specialty Hospital": 1,
+      "Mahatma Gandhi Medical College & Hospital": 2,
+      "Bhagwan Mahaveer Cancer Hospital & Research Centre": 2,
+      "Sawai Man Singh Hospital": 1,
+      "CK Birla Hospitals": 1
+    },
+    "citationDomains": {
+      "images.assettype.com": 1,
+      "365doctor.in": 1,
+      "medijourney.co.in": 3,
+      "adotrip.com": 1,
+      "wibest.in": 3,
+      "impactguru.com": 2,
+      "jrsh.co.in": 2,
+      "starhealth.in": 3,
+      "qurovo.com": 1,
+      "hexahealth.com": 4,
+      "mgmch.org": 2,
+      "fortishealthcare.com": 4,
+      "narayanahealth.org": 2,
+      "portal.nabh.co": 2,
+      "vaidam.com": 1,
+      "ckbirlahospitals.com": 2,
+      "local18.in": 1,
+      "jaipurvatikahospital.com": 1,
+      "justdial.com": 4,
+      "clinicspots.com": 2,
+      "top-rated.online": 1,
+      "jaipurmetroroutes.com": 1,
+      "stanzaliving.com": 1,
+      "google.com": 1,
+      "reddit.com": 2,
+      "mouthshut.com": 1,
+      "practo.com": 2,
+      "suvirahospital.com": 2,
+      "chauhanhospital.in": 1,
+      "wanderlog.com": 1,
+      "us-uk.bookimed.com": 1,
+      "toptenatlas.com": 1,
+      "jaipurhospital.co.in": 1,
+      "bombayhospitalsjaipur.com": 1,
+      "jaipurhospital.in": 1,
+      "solosquare.app": 1,
+      "maphospitals.com": 1,
+      "ckshospitals.com": 2,
+      "squareyards.com": 1,
+      "hospi.info": 1
+    },
+    "totalCostUsd": 0.1966,
+    "totalCostInr": 18.23
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "Manipal Hospital",
+    "winningCompetitorCount": 10,
+    "topCitationGap": "hexahealth.com",
+    "formattedText": "Jeevan Rekha Superspeciality Hospital was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name Jeevan Rekha Superspeciality Hospital in any of the 5 questions. Manipal Hospital was named most often instead, in 10 of 15 answers. The questions where Jeevan Rekha Superspeciality Hospital did worst: \"Best hospital in Jaipur\" (0 of 3 assistants named Jeevan Rekha Superspeciality Hospital); \"Top hospital near me in Jaipur\" (0 of 3 assistants named Jeevan Rekha Superspeciality Hospital)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best hospital in Jaipur",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one “best” hospital for every need. For broad multispecialty care, Fortis Escorts, Manipal Hospital, Narayana Multi..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top hospital near me in Jaipur",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "A strong general-purpose option is Fortis Escorts Hospital , on Jawaharlal Nehru Marg in Malviya Nagar; it’s a multispecialty h..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which hospital in Jaipur has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t a reliable single “best” hospital for both reviews and clinical results—results depend on the condition and special..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a hospital cost in Jaipur and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you mean medical treatment , there’s no single “hospital price”—it depends on the doctor, tests, room, and procedure. In Jai..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which hospital in Jaipur should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one best hospital for every condition. For general multispecialty care , consider SMS Hospital (a major public tert..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best hospital in Jaipur",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one “best” for every condition. **For a general multispecialty hospital, Manipal Hospital Jaipur is a reasonable first choice**—it was tied for the top spot in Outlook Health’s 2026 Jaipur multispecialty ranking. Narayana Multispeciality Hospital is another strong option and says it is NABH-accredited. ([images.assettype.com](https://images.assettype.com/outlookindia/2026-06-19/a1388inr/HR_2026.pdf?utm_source=openai#page=20))\n\nFor **government care**, consider **Sawai Man Singh (SMS) Hospital**; for a particular specialty, the best choice may differ. Tell me the **medical issue or department** and your **area of Jaipur**, and I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Manipal Hospital",
+          "Narayana Multispeciality Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "images.assettype.com",
+          "url": "https://images.assettype.com/outlookindia/2026-06-19/a1388inr/HR_2026.pdf?utm_source=openai#page=20",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011438
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best hospital in Jaipur",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Jaipur is home to several premier hospitals offering world-class medical facilities, experienced doctors, and advanced technology. The \"best\" hospital depends on whether you are seeking private tertiary care, specialized treatment (like oncology or cardiology), or government-subsidized care.\n\nHere is a breakdown of the top hospitals in Jaipur:\n\n---\n\n### **1. Top Private Multi-Specialty Hospitals**\n\n*   **Eternal Hospital (EHCC - Eternal Heart Care Centre), Jawahar Circle**\n    *   **Best for:** Cardiology, Cardiothoracic Surgery, Multi-Organ Transplants, Critical Care, and Oncology.\n    *   **Highlights:** One of the most technologically advanced hospitals in Rajasthan, affiliated with Mount Sinai Hospital (New York). Known for excellent clinical outcomes and state-of-the-art infrastructure.\n*   **Fortis Escorts Hospital, Malviya Nagar**\n    *   **Best for:** Interventional Cardiology, Neurosciences, Joint Replacements, and Pulmonology.\n    *   **Highlights:** A nationally recognized healthcare brand with JCI and NABH accreditations, offering high-level critical care and 24/7 emergency services.\n*   **Narayana Multispeciality Hospital, Pratap Nagar**\n    *   **Best for:** Cardiac Surgery, Nephrology, Urology, Gastroenterology, and Transplants.\n    *   **Highlights:** Part of the renowned Narayana Health group. It combines modern medical technology with comparatively structured, value-driven pricing.\n*   **Manipal Hospital, Vidhyadhar Nagar**\n    *   **Best for:** Oncology, Orthopedics, Pediatrics, Laparoscopic Surgery, and General Medicine.\n    *   **Highlights:** A premier hospital serving north and central Jaipur, recognized for quality patient care and comprehensive diagnostic services.\n*   **Santokba Durlabhji Memorial Hospital (SDMH), Bapu Nagar**\n    *   **Best for:** General Medicine, Pediatrics, Dialysis, and General Surgery.\n    *   **Highlights:** One of Jaipur’s oldest, most trusted non-profit private trust hospitals. It is famous for ethical medical practices, experienced senior clinicians, and affordable rates.\n\n---\n\n### **2. Best Government / Public Tertiary Care**\n\n*   **Sawai Man Singh (SMS) Hospital, Tonk Road**\n    *   **Best for:** Complex surgeries, rare medical conditions, polytrauma, and low-cost/free care.\n    *   **Highlights:** The premier government medical college hospital in Rajasthan and one of the largest in India. It has some of the region's most skilled super-specialists and deals with the highest volume of critical and high-complexity cases.\n\n---\n\n### **3. Best Dedicated Specialty Hospitals**\n\n*   **Cancer Care:** **Bhagwan Mahaveer Cancer Hospital and Research Centre (BMCHRC), JLN Marg**\n    *   Dedicated comprehensive cancer center with advanced radiation therapy (LINAC/TrueBeam), surgical oncology, and bone marrow transplants.\n*   **Eye Care:** **ASG Eye Hospital** (multiple branches across Jaipur)\n    *   Leading specialty center for cataract, retina, cornea, and refractive eye procedures.\n*   **Women & Child:** **Cocoon Hospital (Airport Road)** and **Surya Hospital (Malviya Nagar)**\n    *   Specialized facilities for high-risk obstetrics, NICU care, and pediatrics.\n\n---\n\n### **Summary Recommendation**\n*   **For premium private care & cardiology:** Go to **Eternal Hospital (EHCC)** or **Fortis Escorts**.\n*   **For high quality at moderate/trust rates:** Choose **Santokba Durlabhji (SDMH)** or **Narayana Multispeciality**.\n*   **For cancer treatment:** Go to **BMCHRC** or the oncology wing of **EHCC**.\n*   **For complex cases under government schemes (RGHS, Chiranjeevi/Ayushman Bharat):** Most private hospitals above accept RGHS/cashless insurance, while **SMS Hospital** provides nearly free comprehensive care.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Eternal Hospital",
+          "Fortis Escorts Hospital",
+          "Narayana Multispeciality Hospital",
+          "Manipal Hospital",
+          "Santokba Durlabhji Memorial Hospital",
+          "ASG Eye Hospital",
+          "Cocoon Hospital",
+          "Surya Hospital"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.005366
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best hospital in Jaipur",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one “best” hospital for every need. **For broad multispecialty care, Fortis Escorts, Manipal Hospital, Narayana Multispeciality, and CK Birla Hospital are among Jaipur’s prominent options**; rankings vary by source and specialty.[2][3][5]\n\nFor a quick starting point:\n- **Heart care:** Fortis Escorts or Eternal Hospital.[4][5]\n- **Cancer care:** Bhagwan Mahaveer Cancer Hospital or HCG Cancer Centre.[2][3]\n- **General or complex multispecialty care:** Manipal, Narayana, or CK Birla.[2][3][5]\n\nIf you share the treatment needed, preferred area, or whether affordability matters, I can narrow it down. For an emergency, go to the nearest emergency department or call local emergency services.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Manipal Hospital",
+          "Eternal Hospital",
+          "HCG Cancer Centre"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "365doctor.in",
+          "url": "https://www.365doctor.in/hospitals-in-jaipur",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "medijourney.co.in",
+          "url": "https://www.medijourney.co.in/hospitals/india/jaipur",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "adotrip.com",
+          "url": "https://www.adotrip.com/medical-tourism/surgery/best-hospitals-in-jaipur",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "wibest.in",
+          "url": "https://wibest.in/blog/best-hospitals-jaipur/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "impactguru.com",
+          "url": "https://www.impactguru.com/info/top-10-hospitals-in-jaipur/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "jrsh.co.in",
+          "url": "https://www.jrsh.co.in/home/",
+          "channelType": "owned",
+          "brandMentioned": true,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "starhealth.in",
+          "url": "https://www.starhealth.in/hospitals-info/best-hospitals-in-jaipur/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "qurovo.com",
+          "url": "https://www.qurovo.com/hospitals/jaipur",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "hexahealth.com",
+          "url": "https://www.hexahealth.com/jaipur/hospitals",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "mgmch.org",
+          "url": "https://www.mgmch.org/blog/jci-accredited-hospital-india",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00172
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top hospital near me in Jaipur",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "For a **general multispecialty hospital in Jaipur**, consider:\n\n- **Fortis Escorts Hospital** — multispecialty care, with emergency and trauma services. ([fortishealthcare.com](https://www.fortishealthcare.com/international-patients/services/fortis-hospital-jaipur?utm_source=openai))\n- **Narayana Multispeciality Hospital** — in **Pratap Nagar**, in southern Jaipur. ([narayanahealth.org](https://www.narayanahealth.org/hospitals-clinics/jaipur/narayana-multispeciality-hospital-jaipur?utm_source=openai))\n- **Jaipur Hospital** — **Tonk Road / Mahaveer Nagar**; its NABH listing includes a range of specialties. ([portal.nabh.co](https://portal.nabh.co/frmViewCGHSRecommend.aspx?Type=Hospitals&cityID=20&utm_source=openai))\n\n“Best” depends on the treatment needed and your location. **What Jaipur neighborhood or landmark are you near—and what specialty do you need?** I can narrow this to the closest suitable option.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Fortis Escorts Hospital",
+          "Narayana Multispeciality Hospital",
+          "Jaipur Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "fortishealthcare.com",
+          "url": "https://www.fortishealthcare.com/international-patients/services/fortis-hospital-jaipur?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "narayanahealth.org",
+          "url": "https://www.narayanahealth.org/hospitals-clinics/jaipur/narayana-multispeciality-hospital-jaipur?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "portal.nabh.co",
+          "url": "https://portal.nabh.co/frmViewCGHSRecommend.aspx?Type=Hospitals&cityID=20&utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021534
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top hospital near me in Jaipur",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "The top hospitals in Jaipur are organized below by locality and specialty so you can quickly find the best facility closest to you:\n\n---\n\n### **1. Malviya Nagar & Jawahar Circle (South-East Jaipur)**\n* **Fortis Escorts Hospital**\n  * **Location:** Malviya Nagar (Jawaharlal Nehru Marg)\n  * **Specialties:** Cardiology, Cardiac Surgery, Orthopedics, Neurosciences, Emergency & Critical Care. NABH-accredited tertiary care.\n* **Eternal Hospital (EHCC)**\n  * **Location:** Jawahar Circle, Malviya Nagar\n  * **Specialties:** Renowned especially for Cardiology and Cardiac Surgeries, Multi-organ Transplant, Oncology, and Critical Care.\n* **Apex Hospitals**\n  * **Location:** Malviya Nagar (also branches in Mansarovar & Jhalamand)\n  * **Specialties:** Trauma, Critical Care, Cardiology, and Orthopedics.\n\n---\n\n### **2. Mansarovar, Gopalpura & Vaishali Nagar (South-West Jaipur)**\n* **Rukmani Birla Hospital (RBH - CK Birla Group)**\n  * **Location:** Gopalpura Bypass, Shanti Nagar\n  * **Specialties:** Multispecialty hospital known for Gastroenterology, Orthopedics, Oncology, and Nephrology.\n* **Manipal Hospital (Mansarovar Branch)**\n  * **Location:** Sector 5, Mansarovar\n  * **Specialties:** 24/7 Emergency, Cardiology, Joint Replacement, Neurology, and Pediatrics.\n* **Shalby Multi-Specialty Hospital**\n  * **Location:** Sector 3, Chitrakoot, Vaishali Nagar\n  * **Specialties:** Joint Replacements/Orthopedics, Cardiology, and General Surgery.\n\n---\n\n### **3. Pratap Nagar & Sitapura (Near Airport / Tonk Road)**\n* **Narayana Multispeciality Hospital**\n  * **Location:** Kumbha Marg, Pratap Nagar\n  * **Specialties:** Complex Cardiac Care, Nephrology, Oncology, and Organ Transplants.\n* **Mahatma Gandhi Medical College & Hospital (MGMCH)**\n  * **Location:** Sitapura Industrial Area\n  * **Specialties:** One of the largest multispecialty and tertiary care medical college campuses in Rajasthan (Liver/Kidney Transplants, Advanced Trauma).\n\n---\n\n### **4. Central Jaipur & Bapu Nagar**\n* **Santokba Durlabhji Memorial Hospital (SDMH)**\n  * **Location:** Bhawani Singh Road, Bapu Nagar\n  * **Specialties:** One of Jaipur’s oldest, most trusted non-profit multispecialty institutions; known for general medicine, surgery, and pediatrics.\n* **Sawai Man Singh (SMS) Hospital** *(Government)*\n  * **Location:** JLN Marg, Ashok Nagar\n  * **Specialties:** The premier government tertiary referral hospital and teaching institute in Rajasthan with a dedicated super-specialty block and trauma center.\n\n---\n\n### **5. Vidhyadhar Nagar & Sikar Road (North Jaipur)**\n* **Manipal Hospital**\n  * **Location:** Sector 5, Main Sikar Road, Vidhyadhar Nagar\n  * **Specialties:** Advanced Multispecialty, Oncology, Neurosurgery, High-risk Obstetrics, and 24/7 Emergency.\n\n---\n\n### **6. Top Dedicated Specialized Center**\n* **Bhagwan Mahaveer Cancer Hospital & Research Centre (BMCHRC)**\n  * **Location:** JLN Marg, Bajaj Nagar\n  * **Specialties:** Comprehensive Cancer Care (Surgical, Medical, and Radiation Oncology).\n\n---\n\n### **Quick Emergency Numbers:**\n* **General Medical Emergency / Ambulance:** **108**\n* **National Emergency:** **112**\n\n*(If you can share your current colony/area or the medical department you require, a more direct recommendation can be provided.)*",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Fortis Escorts Hospital",
+          "Eternal Hospital",
+          "Rukmani Birla Hospital",
+          "Manipal Hospital",
+          "Shalby Multi-Specialty Hospital",
+          "Narayana Multispeciality Hospital",
+          "Mahatma Gandhi Medical College & Hospital",
+          "Santokba Durlabhji Memorial Hospital",
+          "Bhagwan Mahaveer Cancer Hospital & Research Centre"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "vaidam.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ckbirlahospitals.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "mgmch.org",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.020623
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top hospital near me in Jaipur",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "A strong general-purpose option is **Fortis Escorts Hospital**, on Jawaharlal Nehru Marg in Malviya Nagar; it’s a multispecialty hospital with emergency services and was ranked Rajasthan’s best multispecialty hospital in Outlook’s 2023 ranking.[1][2]\n\nOther highly rated choices include **Manipal Hospital** in Vidhyadhar Nagar and **Rukmani Birla Hospital** on Gopalpura Bypass.[3][4] For cancer care, consider **Bhagwan Mahaveer Cancer Hospital** or **HCG Cancer Centre**.[1][5]\n\n“Near me” depends on your location in Jaipur. Share your neighborhood or postal code—and the specialty you need—for a closer recommendation. For a medical emergency, call **112** or go to the nearest emergency department.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Fortis Escorts Hospital",
+          "Manipal Hospital",
+          "Rukmani Birla Hospital",
+          "HCG Cancer Centre"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "local18.in",
+          "url": "https://www.local18.in/jaipur/hospitals/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "hexahealth.com",
+          "url": "https://www.hexahealth.com/jaipur/hospitals",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "jaipurvatikahospital.com",
+          "url": "https://jaipurvatikahospital.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fortishealthcare.com",
+          "url": "https://www.fortishealthcare.com/location/fortis-escorts-hospital-jaipur",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "medijourney.co.in",
+          "url": "https://www.medijourney.co.in/hospitals/india/jaipur",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Jaipur/Hospitals/nct-10253670",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "jrsh.co.in",
+          "url": "https://www.jrsh.co.in/",
+          "channelType": "owned",
+          "brandMentioned": true,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ckbirlahospitals.com",
+          "url": "https://ckbirlahospitals.com/rbh",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "clinicspots.com",
+          "url": "https://www.clinicspots.com/hospitals/jaipur",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Jaipur/Super-Speciality-Hospitals/nct-11237831",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00193
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which hospital in Jaipur has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t a reliable single “best” hospital for every illness, and online ratings don’t establish which hospital gets the best medical outcomes.\n\n**If you mean general reputation and reviews, Narayana Multispeciality Hospital is one reasonable place to start:** one review aggregator lists it at **4.8/5 from about 21,400 reviews**. That reflects patient ratings, not independently compared treatment results. ([top-rated.online](https://www.top-rated.online/cities/Jaipur%2BMunicipal%2BCorporation/place/p/4749865/Narayana%2BHospital%2C%2BJaipur?utm_source=openai)) Other Jaipur listings also put **Santokba Durlabhji Memorial Hospital, CK Birla/Rukmani Birla, Manipal, Fortis and Eternal (EHCC)** among the prominent options, with rankings varying by source. ([jaipurmetroroutes.com](https://www.jaipurmetroroutes.com/explore/hospitals?utm_source=openai))\n\nFor **results**, the right choice depends heavily on the condition and the specific specialist; I can’t verify a public, apples-to-apples outcomes ranking for Jaipur hospitals. Tell me the **condition or specialty** (for example, heart, cancer, childbirth, orthopaedics, or emergency care), and I can narrow the options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Narayana Multispeciality Hospital",
+          "Santokba Durlabhji Memorial Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "top-rated.online",
+          "url": "https://www.top-rated.online/cities/Jaipur%2BMunicipal%2BCorporation/place/p/4749865/Narayana%2BHospital%2C%2BJaipur?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "jaipurmetroroutes.com",
+          "url": "https://www.jaipurmetroroutes.com/explore/hospitals?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021564
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which hospital in Jaipur has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "When evaluating patient reviews, clinical outcomes, and accreditation, the \"best\" hospital in Jaipur depends somewhat on the specialty, but **Fortis Escorts Hospital** and **Eternal Hospital (EHCC)** consistently rank highest for overall patient satisfaction and clinical results in the private sector.\n\n---\n\n### 1. Top Overall Private Hospital: **Fortis Escorts Hospital (Malviya Nagar / JLN Marg)**\n* **Why it ranks highest:** Frequently ranked as the top private multispecialty hospital in Rajasthan by national healthcare surveys (Outlook, The Week). It holds high review scores (4.2–4.6/5 across major aggregators) backed by NABH and NABL accreditations.\n* **Best known for:** Complex cardiac surgery, interventional cardiology, organ transplants (kidney and liver), neurosurgery, robotic joint replacement, and critical care.\n* **Patient feedback:** Highly praised for experienced senior consultants, well-managed emergency response, and modern infrastructure. (Typical complaints mostly relate to private-sector billing and peak OPD wait times).\n\n---\n\n### 2. Best for Cardiac Care & Interventions: **Eternal Hospital / EHCC (Jawahar Circle, Malviya Nagar)**\n* **Why it stands out:** Established under the guidance of Dr. Samin K. Sharma (renowned interventional cardiologist at Mount Sinai, New York). It is widely considered the premier center in Rajasthan for heart issues.\n* **Best known for:** Structural heart interventions, bypass surgeries (CABG), angioplasty, neurosciences, and nephrology.\n* **Patient feedback:** Excellent clinical outcomes, world-class catheterization labs, clean premises, and very strong doctor reputation.\n\n---\n\n### 3. Best for Cancer Treatment: **Bhagwan Mahaveer Cancer Hospital & Research Centre (BMCHRC - JLN Marg)**\n* **Why it stands out:** If the requirement is **oncology**, BMCHRC is widely recognized as the gold standard in Rajasthan.\n* **Best known for:** Medical oncology, surgical oncology, radiation oncology (advanced linear accelerators), and bone marrow transplants.\n* **Patient feedback:** Highly trusted for clinical accuracy, dedicated cancer nursing, and ethical treatment protocols.\n\n---\n\n### 4. Other Leading Multispecialty Contenders\n* **Manipal Hospital (Vidhyadhar Nagar):** The top-rated private multispecialty hospital for North/West Jaipur. Excellent ratings for patient care, emergency medicine, general surgery, and gastrointestinal care.\n* **Narayana Multispeciality Hospital (Pratap Nagar):** Part of the Narayana Health network. Known for high surgical success rates, affordability relative to other major private chains, and strengths in cardiac and kidney care.\n\n---\n\n### What About Government Hospitals? (SMS Hospital)\n* **Sawai Man Singh (SMS) Hospital:** Purely in terms of medical expertise, handling extremely rare or high-complexity cases, and diagnostic talent, SMS Hospital is unmatched in Rajasthan.\n* **Review Caveat:** While clinical capability and doctors are among the best in the country, patient reviews for hygiene, crowding, and waiting times are poor due to the enormous volume of daily patients.\n\n---\n\n### Summary Recommendation\n* For a **balance of luxury, patient comfort, and top clinical results:** Go with **Fortis Escorts** or **Eternal Hospital (EHCC)**.\n* For **cancer care:** Go with **BMCHRC**.\n* For **North Jaipur residents:** Go with **Manipal Hospital**.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Fortis Escorts Hospital",
+          "Eternal Hospital",
+          "Bhagwan Mahaveer Cancer Hospital & Research Centre",
+          "Manipal Hospital",
+          "Narayana Multispeciality Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "stanzaliving.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "google.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fortishealthcare.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "reddit.com",
+          "url": null,
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "mouthshut.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": null,
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "clinicspots.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.049682
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which hospital in Jaipur has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t a reliable single “best” hospital for both reviews and clinical results—results depend on the condition and specialist. For **general multispecialty care**, Manipal Hospital Jaipur looks like a strong all-round option: one listing reports a 4.8 rating across 24,008 reviews, while another gives it 4.8 from a smaller review sample.[4][7]\n\nFor other needs, **Narayana Multispeciality Hospital** is also highly rated in one hospital comparison, while **Fortis Escorts** is noted for cardiac care and **Eternal Hospital** for transplant and cardiac care.[2][10] Online ratings are not proof of better treatment outcomes; compare the relevant doctor’s experience, the hospital’s accreditation, and procedure-specific outcomes. If you share the condition or specialty and your area in Jaipur, I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Manipal Hospital",
+          "Narayana Multispeciality Hospital",
+          "Eternal Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "suvirahospital.com",
+          "url": "https://www.suvirahospital.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "suvirahospital.com",
+          "url": "https://www.suvirahospital.com/blogs/top-5-hospitals-in-jaipur",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "chauhanhospital.in",
+          "url": "https://chauhanhospital.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Jaipur/Hospitals/nct-10253670",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "wanderlog.com",
+          "url": "https://wanderlog.com/place/details/11122575/meera-hospital",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "us-uk.bookimed.com",
+          "url": "https://us-uk.bookimed.com/clinics/country=india/city=jaipur/best/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "toptenatlas.com",
+          "url": "https://www.toptenatlas.com/india/rajasthan/jaipur/healthcare",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "jaipurhospital.co.in",
+          "url": "https://www.jaipurhospital.co.in/testimonials",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "jaipurhospital.co.in",
+          "url": "https://www.jaipurhospital.co.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "hexahealth.com",
+          "url": "https://www.hexahealth.com/jaipur/hospitals",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00188
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a hospital cost in Jaipur and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "If you mean **the cost of treatment or a hospital stay**—not buying or building a hospital—there isn’t one price. It depends mainly on the procedure, room type, length of stay, and insurance.\n\nOne published Jaipur tariff lists **bed charges per day** at Bombay Hospital Jaipur as ₹3,000 for a general ward, ₹4,500 semi-private, ₹6,500 first-class, and ₹9,500 for a suite. ICU is listed at ₹9,000–₹10,000 per day. Those are **bed charges, not the total bill**; doctors, tests, medicines, and procedures are extra. ([bombayhospitalsjaipur.com](https://bombayhospitalsjaipur.com/billing?utm_source=openai))\n\n**Which is worth it?**\n- **For complex cardiac, neurological, cancer, or critical care:** Fortis Escorts is one option to compare; it lists those specialist services and advanced critical-care facilities. ([fortishealthcare.com](https://www.fortishealthcare.com/international-patients/services/fortis-hospital-jaipur?utm_source=openai))\n- **For a planned common surgery or delivery:** compare written, itemised estimates from two hospitals before choosing. Jaipur Hospital publishes indicative ranges—for example, ₹40,000–₹70,000 for appendectomy and ₹90,000–₹2,60,000 for gallbladder removal—but says the final estimate depends on the case. ([jaipurhospital.in](https://jaipurhospital.in/faqs/laparoscopic/?utm_source=openai))\n- **My practical rule:** the best value is usually the hospital with the right specialist for your condition, a clear written estimate, and confirmed insurance coverage—not necessarily the cheapest room or the biggest name.\n\nTell me **what treatment or procedure you need**, whether you have insurance, and roughly what budget you have, and I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Jaipur Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "bombayhospitalsjaipur.com",
+          "url": "https://bombayhospitalsjaipur.com/billing?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "fortishealthcare.com",
+          "url": "https://www.fortishealthcare.com/international-patients/services/fortis-hospital-jaipur?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "jaipurhospital.in",
+          "url": "https://jaipurhospital.in/faqs/laparoscopic/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021746
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a hospital cost in Jaipur and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Hospital costs in Jaipur are generally **25% to 40% lower** than in tier-1 metro cities like Delhi or Mumbai, while still offering world-class infrastructure, NABH/JCI accreditation, and experienced specialists.\n\n---\n\n### 1. General Hospital Costs in Jaipur\n\nThe exact cost depends heavily on whether you choose a government hospital, a mid-tier private center, or a premium corporate hospital.\n\n#### **Room & Routine Charges (Private Hospitals)**\n* **Doctor Consultation (OPD):** ₹500 – ₹1,200 (₹5–₹20 at government hospitals)\n* **General Ward (per day):** ₹1,200 – ₹2,500\n* **Twin Sharing Room (per day):** ₹2,500 – ₹4,500\n* **Single / Private Room (per day):** ₹4,000 – ₹8,500\n* **ICU / CCU (per day):** ₹7,000 – ₹20,000+ (excluding ventilator/medication costs)\n\n#### **Common Surgeries & Procedures (Approximate Packages)**\n* **Normal Delivery:** ₹25,000 – ₹55,000\n* **C-Section (Cesarean):** ₹45,000 – ₹85,000\n* **Laparoscopic Gallbladder / Appendectomy:** ₹45,000 – ₹90,000\n* **Angioplasty (with stent):** ₹1,20,000 – ₹2,40,000\n* **Single Knee Replacement:** ₹1,50,000 – ₹2,80,000\n* **Cataract Surgery (per eye):** ₹15,000 – ₹60,000 (depends on the lens type)\n\n---\n\n### 2. Which Hospital is \"Worth It\"?\n\nThe best hospital depends on your medical need, priority (comfort vs. budget), and insurance coverage:\n\n#### **A. Best for Premium Infrastructure & Complex Procedures**\n* **Eternal Hospital (EHCC - Jawahar Circle):**\n  * *Strengths:* One of the most advanced cardiac and multispeciality institutes in North India. High-end diagnostic tech, well-designed ICUs, and top surgical teams.\n  * *Best for:* Heart diseases, neurology, critical care, and medical tourism.\n  * *Verdict:* Premium pricing, but worth it for complex cardiology or vascular treatments.\n* **Fortis Escorts Hospital (Malviya Nagar):**\n  * *Strengths:* NABH/NABL-accredited, established track record, excellent oncology (cancer care), cardiology, and nephrology departments.\n  * *Best for:* Cancer therapy, joint replacements, and emergency trauma.\n  * *Verdict:* On the higher end of private pricing, but reliable care with seamless private health insurance (TPA) processing.\n* **Manipal Hospital (Vidhyadhar Nagar):**\n  * *Strengths:* Part of a reputed pan-India chain. Excellent pediatrics, general surgery, gastro, and critical care units.\n  * *Best for:* Families living in North/Central Jaipur needing quaternary care.\n\n#### **B. Best Value-for-Money / Quality Multispeciality**\n* **Narayana Multispeciality Hospital (Pratap Nagar):**\n  * *Strengths:* Founded on the principle of affordable, high-quality healthcare. Extremely strong in cardiac, oncology, and renal care.\n  * *Verdict:* Highly recommended if you want corporate hospital-level care without the inflated luxury surcharges.\n* **Apex Hospitals (Malviya Nagar & Mansarovar):**\n  * *Strengths:* Strong local presence, good emergency response, solid orthopedics and general surgery wings.\n  * *Verdict:* Very reasonable package rates for routine planned surgeries.\n\n#### **C. Best on a Strict Budget (Zero / Subsidized Cost)**\n* **SMS Hospital (Sawai Man Singh Hospital):**\n  * *Strengths:* Rajasthan’s premier government medical college. It has some of the state's most experienced senior professors and specialists. Treatment and medications are virtually free or heavily subsidized.\n  * *Verdict:* Unbeatable for clinical expertise on a budget, but expect heavy crowds, long waiting times, and limited personal amenities compared to private hospitals.\n\n---\n\n### Recommendations Before You Choose:\n1. **Insurance Network:** Check if the hospital is on your insurer's **cashless network**. If you hold local government coverage (such as RGHS or Ayushman Bharat), confirm in advance whether the hospital accepts your specific scheme.\n2. **Package Inclusions:** For planned surgeries, ask the hospital's billing desk for a **written package estimate**. Ensure it specifies surgeon fees, room category, OT charges, medicines, and consumables so there are no unexpected discharge surprises.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Eternal Hospital",
+          "Fortis Escorts Hospital",
+          "Manipal Hospital",
+          "Narayana Multispeciality Hospital",
+          "Sawai Man Singh Hospital"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.007755
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a hospital cost in Jaipur and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you mean **medical treatment**, there’s no single “hospital price”—it depends on the doctor, tests, room, and procedure. In Jaipur, a consultation is roughly **₹300–₹1,500**, a hospital stay around **₹3,000–₹15,000 per day**, and surgery can range from **₹10,000 for minor procedures to ₹3 lakh or more for major ones**; these are broad estimates, not quotes.[2][4]\n\n**Which is worth it?** For good private care with a strong balance of reputation and cost, **Narayana Multispeciality** is a reasonable place to compare; **Manipal Hospital** and **CK Birla Hospitals (RBH)** are other established options. For the lowest-cost route, consider **SMS Hospital**, though public hospitals can be busier. For heart or other complex care, choose based on the specific specialist and available services rather than ratings alone.[1][8][10]\n\nBefore admission, ask for a **written, itemised estimate** and confirm whether your insurance or cashless scheme is accepted. If you share the treatment or procedure, I can give a more useful cost range and hospital shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Manipal Hospital",
+          "CK Birla Hospitals"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "solosquare.app",
+          "url": "https://solosquare.app/healthcare/jaipur",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Jaipur/Hospitals/nct-10253670",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "maphospitals.com",
+          "url": "https://maphospitals.com/jaipur",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Jaipur/Private-Hospitals/nct-10390288",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ckshospitals.com",
+          "url": "https://ckshospitals.com/how-to-choose-the-right-hospital-in-jaipur-for-your-needs/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Jaipur/Multispeciality-Hospitals/nct-10547585",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": "https://www.practo.com/jaipur/hospitals",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "squareyards.com",
+          "url": "https://www.squareyards.com/blog/cost-of-living-in-jaipur",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "starhealth.in",
+          "url": "https://www.starhealth.in/hospitals-info/best-hospitals-in-jaipur/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "wibest.in",
+          "url": "https://wibest.in/blog/best-hospitals-jaipur/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00217
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which hospital in Jaipur should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one Jaipur hospital I’d recommend for every condition. **For a general multispecialty option, Narayana Multispeciality Hospital in Pratap Nagar is a reasonable place to consider**; its hospital listing says it is NABH-accredited and offers 24/7 emergency care. **Jaipur Hospital on Tonk Road** is another option; NABH lists its accreditation as valid through July 30, 2029. Accreditation is a useful quality signal, not a guarantee that a particular doctor or treatment is right for you. ([narayanahealth.org](https://www.narayanahealth.org/hospitals-clinics/jaipur/narayana-multispeciality-hospital-jaipur?utm_source=openai))\n\nThe best choice depends on the **medical problem, your area, budget, and insurance**. If it’s urgent—such as chest pain, difficulty breathing, stroke symptoms, or severe bleeding—go to the **nearest emergency department** rather than travelling across the city.\n\nWhat condition or specialty do you need help with, and which part of Jaipur are you in?",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Jaipur Hospital",
+          "Narayana Multispeciality Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "narayanahealth.org",
+          "url": "https://www.narayanahealth.org/hospitals-clinics/jaipur/narayana-multispeciality-hospital-jaipur?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021612
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which hospital in Jaipur should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "The most trusted hospital in Jaipur depends on your specific medical condition, emergency status, and budget. Jaipur has several nationally accredited, reputable hospitals categorized below by their strengths:\n\n---\n\n### 1. Top Private Multi-Specialty Hospitals (Best for Comfort, Technology & Broad Care)\n\n* **Fortis Escorts Hospital (Malviya Nagar)**\n  * **Known for:** Cardiology, cardiac surgery, neurology, oncology, and critical care.\n  * **Why trust it:** JCI and NABH accredited; one of the earliest and most established corporate hospitals in Rajasthan with top-tier intensive care units (ICUs).\n* **Eternal Multi-Speciality Hospital / EHCC (Jawahar Circle)**\n  * **Known for:** Interventional cardiology, cardiovascular surgery, and multi-organ care.\n  * **Why trust it:** Co-founded in association with Mount Sinai Hospital (New York); known for advanced cath labs and cutting-edge cardiac treatments.\n* **Manipal Hospital (Vidhyadhar Nagar)**\n  * **Known for:** Orthopedics, joint replacement, general surgery, nephrology, and pediatric care.\n  * **Why trust it:** Part of the reputable Manipal healthcare network, offering strong clinical protocols and modern diagnostics.\n* **Narayana Multispeciality Hospital (Sanganer / Pratap Nagar)**\n  * **Known for:** Cardiac sciences, nephrology, urology, and gastrointestinal surgery.\n  * **Why trust it:** Known for offering high-standard tertiary care at comparatively transparent and rationalized costs.\n\n---\n\n### 2. Best Trust / Charitable Hospital (Ethical Care & Affordability)\n\n* **Santokba Durlabhji Memorial Hospital – SDMH (Bhawani Singh Road, Bapu Nagar)**\n  * **Known for:** General medicine, pediatrics, ENT, general surgery, and emergency care.\n  * **Why trust it:** One of Jaipur’s oldest and most respected trust-run institutions. It is widely regarded by locals for ethical medical practices and moderate pricing.\n\n---\n\n### 3. Premier Government Hospital (Best for Complex Cases & Extreme Emergencies)\n\n* **Sawai Man Singh (SMS) Hospital (Tonk Road)**\n  * **Known for:** Severe trauma, rare diseases, complicated tertiary cases, and organ transplants.\n  * **Why trust it:** The primary teaching hospital of SMS Medical College, it has some of the most experienced senior doctors in Northern India and handles cases other hospitals refer away.\n  * **Drawback:** Massive patient footfall and long waiting times, making it less ideal if you require quick, comfortable outpatient care.\n\n---\n\n### 4. Specialized Care\n\n* **For Cancer / Oncology:** **Bhagwan Mahaveer Cancer Hospital and Research Centre (BMCHRC)** (JLN Marg) – The leading dedicated comprehensive cancer institute in Rajasthan.\n* **For Transplants & Medical Education:** **Mahatma Gandhi Medical College & Hospital (MGMCH)** (Sitapura) – Known for advanced liver/kidney transplant programs.\n\n---\n\n### How to Choose:\n1. **Emergency:** Go to the nearest accredited hospital with a dedicated 24/7 emergency and cath lab (e.g., Fortis, Eternal, SDMH, or SMS Trauma Centre depending on which part of Jaipur you are in).\n2. **Insurance:** Check which of these are in your insurer’s cashless TPA network (Fortis, Manipal, EHCC, and Narayana have broad tie-ups).\n3. **Specific Doctor:** In India, hospital trust is often tied to the specific lead consultant or surgeon handling your case; verifying the treating doctor’s track record is always recommended.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Fortis Escorts Hospital",
+          "Manipal Hospital",
+          "Narayana Multispeciality Hospital",
+          "Santokba Durlabhji Memorial Hospital",
+          "Mahatma Gandhi Medical College & Hospital"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.005897
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which hospital in Jaipur should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one best hospital for every condition. For **general multispecialty care**, consider **SMS Hospital** (a major public tertiary-care hospital) or private options such as **Narayana Multispeciality, Manipal, Fortis Escorts, or Santokba Durlabhji Memorial Hospital**; published comparisons list these among Jaipur’s leading facilities, but rankings aren’t a guarantee of quality for an individual case.[3][4]\n\nChoose by the **specific specialist and their experience with your condition**, whether the hospital has the needed ICU/emergency services, your insurance coverage, and distance. Check the hospital’s current accreditation in the NABH directory, and ask for a second opinion before a major planned procedure.[1][7]\n\nIf this is an emergency, go to the nearest emergency department or call India’s emergency number **112**. What treatment or specialty do you need, and which area of Jaipur are you in?",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Santokba Durlabhji Memorial Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "portal.nabh.co",
+          "url": "https://portal.nabh.co/frmViewRecommendedCghs.aspx?Type=Hospital&cityID=20",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "medijourney.co.in",
+          "url": "https://www.medijourney.co.in/hospitals/india/jaipur",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "suvirahospital.com",
+          "url": "https://www.suvirahospital.com/blogs/top-5-hospitals-in-jaipur",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "impactguru.com",
+          "url": "https://www.impactguru.com/info/top-10-hospitals-in-jaipur/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "reddit.com",
+          "url": "https://www.reddit.com/r/jaipur/comments/1m2x148/need_advice_trusted_hospitals_in_jaipur/",
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "hospi.info",
+          "url": "https://hospi.info/leading-hospitals-in-jaipur-patient-guide-2026/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "hexahealth.com",
+          "url": "https://www.hexahealth.com/jaipur/hospitals",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "starhealth.in",
+          "url": "https://www.starhealth.in/hospitals-info/best-hospitals-in-jaipur/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "wibest.in",
+          "url": "https://wibest.in/blog/best-hospitals-jaipur/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ckshospitals.com",
+          "url": "https://ckshospitals.com/how-to-choose-the-right-hospital-in-jaipur-for-your-needs/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00173
+    }
+  ]
+}
