@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import type { AddressInfo } from "node:net";
 import { createApp } from "./app.js";
 import { makeSession, SESSION_COOKIE } from "./agents/pipeline/auth.js";
-import { HQ_GROUPS, renderHqMain, renderHqPage } from "./agents/pipeline/hq-view.js";
+import { HQ_BUILDS, HQ_GROUPS, HQ_MORE, greeting, renderHqMain, renderHqPage } from "./agents/pipeline/hq-view.js";
 import { BUILD_PLAN } from "./agents/pipeline/build-plan.js";
 import { datedStatus, falkanStatus, loadBuilds, plannedByToday, scheduleLabel, setHqSourcesForTests, tglStatus } from "./agents/pipeline/hq-builds.js";
 
@@ -12,7 +12,7 @@ const EMOJI = /(?:\p{Extended_Pictographic}|[\u{2600}-\u{27BF}])/u;
 async function main() {
   // Data: every link is internal or https, names are unique, nothing is empty.
   const names = new Set<string>();
-  for (const g of HQ_GROUPS) {
+  for (const g of [...HQ_GROUPS, ...HQ_MORE]) {
     assert.ok(g.links.length > 0, `${g.title} has links`);
     for (const l of g.links) {
       assert.ok(l.href.startsWith("/pipeline") || l.href.startsWith("https://"), `${l.name}: ${l.href}`);
@@ -21,19 +21,26 @@ async function main() {
       names.add(`${g.id}:${l.name}`);
     }
   }
-  for (const want of ["The Growth Lab", "Falkan Media", "TrueVisible and AEO", "TrueSocial and The Prompt Mind"]) {
+  for (const want of ["The Growth Lab", "Falkan Media", "TrueVisible", "TrueSocial and The Prompt Mind", "My LabOS", "BrandIn30"]) {
     assert.ok(HQ_GROUPS.some((g) => g.title === want), `group ${want}`);
   }
 
   // Render: escaped, external links open in a new tab, no emojis, HQ tab current.
-  const main = renderHqMain([{ id: "t", title: "A <b>", lead: "L", links: [{ name: "X", what: "Y", href: "https://x.example/?a=1&b=2" }, { name: "In", what: "Here", href: "/pipeline" }] }]);
+  const grp = [{ id: "t", title: "A <b>", mark: "T", lead: "L", links: [{ name: "X", what: "Y", href: "https://x.example/?a=1&b=2" }, { name: "In", what: "Here", href: "/pipeline" }] }];
+  const main = renderHqMain({}, grp, [], []);
   assert.ok(main.includes("A &lt;b&gt;") && main.includes("a=1&amp;b=2"));
   assert.ok(main.includes('href="https://x.example/?a=1&amp;b=2" target="_blank" rel="noopener"'));
-  assert.ok(main.includes('<a href="/pipeline"><b>In</b>'), "internal links stay in the tab");
-  const page = renderHqPage("me@x.example");
+  assert.ok(main.includes('<a href="/pipeline"><b>In</b><span class="to">In HQ</span>'), "internal links stay in the tab");
+  assert.ok(main.includes(">x.example<"), "external links show their address");
+  assert.ok(HQ_BUILDS.every((b) => b.key || b.why), "a build without a source says why");
+  const page = renderHqPage("me@x.example", {}, new Date("2026-12-09T08:00:00Z"));
   assert.ok(page.includes('<a href="/pipeline/hq" aria-current="page">HQ</a>'));
   assert.ok(page.indexOf(">HQ</a>") < page.indexOf(">Overview</a>"), "HQ is the first tab");
+  assert.ok(page.includes("Good afternoon") && page.includes("Wednesday 9 December"));
+  assert.ok(page.includes("Could not be read"), "builds with no data say so, never a number");
   assert.ok(!EMOJI.test(page), "no emojis");
+  assert.equal(greeting(new Date("2026-12-09T03:00:00Z")), "Good morning");
+  assert.equal(greeting(new Date("2026-12-09T13:00:00Z")), "Good evening");
 
   // Schedule rule.
   assert.equal(plannedByToday("2026-11-24", "2026-12-15", 22, "2026-11-24"), 0, "nothing is due on the first day");
@@ -69,8 +76,9 @@ async function main() {
   const slow = await loadBuilds(new Date("2026-12-09T06:00:00Z"));
   assert.equal(slow.falkan.error, "timed out", "a slow source gives up after the limit");
   assert.ok(slow.brandin30.error, "bad data is an error, not a number");
-  const html = renderHqMain(undefined, loaded);
-  assert.ok(html.includes("98%") && html.includes("Could not be read just now") && html.includes("Behind by 12 build days"));
+  const html = renderHqMain(loaded);
+  assert.ok(html.includes("98<small>%</small>") && html.includes("Could not be read") && html.includes("Behind by 12 build days") && html.includes('class="plan"'));
+  assert.ok(html.includes("1 ahead") || html.includes("behind"), "the tally counts builds");
   assert.ok(!EMOJI.test(html));
 
   // Route: sign-in required, then the page.
@@ -87,7 +95,7 @@ async function main() {
     assert.equal(res.status, 200);
     assert.equal(res.headers.get("cache-control"), "no-store");
     const page2 = await res.text();
-    assert.ok(page2.includes("TrueLead dashboard") && page2.includes("Add to Dock") && page2.includes("26%"));
+    assert.ok(page2.includes("TrueLead dashboard") && page2.includes("Add to Dock") && page2.includes("26<small>%</small>"));
   } finally {
     server.close();
     setHqSourcesForTests(null);
