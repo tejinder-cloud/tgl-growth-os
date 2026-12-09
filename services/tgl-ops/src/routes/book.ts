@@ -111,7 +111,7 @@ bookRouter.get("/connect", (_req: Request, res: Response) => {
 // Extra Gmail inboxes for cold email (26 Nov 2026). Only addresses listed in OUTREACH_INBOXES are accepted, so a
 // stranger who opens this link cannot add an inbox. Email scopes only; the calendar stays on the bookings account.
 // Falkan Media's sending inboxes (FALKAN_OUTREACH_INBOXES, 9 Dec 2026) connect through the same link and are saved
-// under the "falkan" tenant, so The Growth Lab's sender never uses them and the reverse.
+// under Falkan Media's tenant, so The Growth Lab's sender never uses them and the reverse.
 function listFrom(raw: string | undefined): string[] {
   return (raw || "").split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
 }
@@ -143,7 +143,8 @@ bookRouter.get("/inbox/callback", async (req: Request, res: Response) => {
     if (!got.scopes.includes("https://www.googleapis.com/auth/gmail.send") || !got.scopes.includes("https://www.googleapis.com/auth/gmail.readonly")) return void fail("Email sending and reading were not allowed. Sign in again and tick both email boxes.", 403);
     if (!got.refreshToken) return void fail("Google did not return a lasting sign-in. Remove The Growth Lab at myaccount.google.com/permissions and try again.", 502);
     const { saveInbox } = await import("../agents/gmail/pool.js");
-    const tenant = falkanInboxes().includes(got.email) ? "falkan" : "tgl";
+    const { TENANT: FALKAN_TENANT } = await import("../agents/falkan-outreach/live.js");
+    const tenant = falkanInboxes().includes(got.email) ? FALKAN_TENANT : "tgl";
     await saveInbox(got.email, got.refreshToken, new Date(Date.now() + 330 * 60_000).toISOString().slice(0, 10), tenant);
     res.status(200).type("html").send(shell("Connected", `<h1>Connected</h1><p>${got.email} is now a sending inbox. It starts at 5 emails a day and rises each week.</p>`));
   } catch (err) {
