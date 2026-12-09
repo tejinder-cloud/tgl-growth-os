@@ -1,0 +1,1032 @@
+{
+  "brand": {
+    "name": "Orbit Group",
+    "primaryDomain": "orbitgroup.net",
+    "domains": [
+      "orbitgroup.net"
+    ],
+    "variants": [
+      "Orbit Group",
+      "orbitgroup"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-12-09T05:34:24.739Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "Ambuja Neotia": 12,
+      "PS Group": 14,
+      "Godrej Properties": 8,
+      "Flagship Projects": 1,
+      "Merlin Group": 9,
+      "Mani Group": 4,
+      "Forum Group": 2,
+      "Tata Housing": 4,
+      "Shapoorji Pallonji": 3,
+      "Siddha Group": 6,
+      "Srijan Realty": 8,
+      "Shrachi Group": 1,
+      "Sugam Homes": 3,
+      "Shapoorji Pallonji Real Estate": 1,
+      "Eden Group": 3,
+      "Ambuja Neotia Group": 1
+    },
+    "citationDomains": {
+      "credaikolkata.org": 1,
+      "lanivasproperties.com": 2,
+      "crematrix.com": 4,
+      "swasticgroup.com": 2,
+      "synergyinfracon.com": 1,
+      "moneycontrol.com": 1,
+      "getmyghar.com": 4,
+      "sunparivar.com": 1,
+      "psgroup.in": 5,
+      "businessconnectindia.in": 2,
+      "purtirealty.com": 1,
+      "ghar.tv": 1,
+      "ambujaneotiarealty.com": 1,
+      "hsbc.bank.in": 1,
+      "nearmeproperties.in": 1,
+      "realestatechecker.in": 1,
+      "aurumproptech.in": 2,
+      "aeroleads.com": 1,
+      "justdial.com": 3,
+      "kotak.bank.in": 1,
+      "squareyards.com": 2,
+      "careratings.com": 1,
+      "youtube.com": 1,
+      "exprorealtors.com": 2,
+      "housing.com": 1,
+      "edenrealtygroup.com": 1,
+      "realestateindia.com": 2,
+      "adityaparivaar.com": 2,
+      "rivirtual.in": 1,
+      "kolkataproperties.in": 1,
+      "knightfrank.co.in": 1,
+      "thebsgroup.in": 1,
+      "rera.wb.gov.in": 1,
+      "crisilratings.com": 1,
+      "gharpe.com": 1,
+      "nirmalagroups.com": 1,
+      "nobroker.in": 1,
+      "addressadvisors.com": 1
+    },
+    "totalCostUsd": 0.185,
+    "totalCostInr": 17.15
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "PS Group",
+    "winningCompetitorCount": 14,
+    "topCitationGap": "psgroup.in",
+    "formattedText": "Orbit Group was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name Orbit Group in any of the 5 questions. PS Group was named most often instead, in 14 of 15 answers. The questions where Orbit Group did worst: \"Best real estate developer in Kolkata\" (0 of 3 assistants named Orbit Group); \"Top real estate developer near me in Kolkata\" (0 of 3 assistants named Orbit Group)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best real estate developer in Kolkata",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There’s no single objective “best” developer in Kolkata. For current residential project volume, PS Group leads with 27 live pr..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top real estate developer near me in Kolkata",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you want one shortlist, Merlin Group, PS Group, and Srijan Realty are strong places to start. Merlin leads a current Kolkata..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which real estate developer in Kolkata has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t enough reliable, apples-to-apples review data to name one definitive “best.” PS Group is a strong shortlist candida..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a real estate developer cost in Kolkata and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you mean buying a home from a developer , there isn’t one fixed price: it depends on the neighbourhood, flat size, and proje..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which real estate developer in Kolkata should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one developer you can safely trust for every project. Merlin Group, Srijan Realty, PS Group, Godrej Properties, and..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best real estate developer in Kolkata",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one objectively “best” developer—it depends on your budget, preferred area, and whether you want a ready-to-move or under-construction home.\n\n**If you want one name to start with, shortlist Ambuja Neotia** for its established Kolkata presence. Also compare **PS Group, Merlin, and Srijan**; for a national-brand option, look at **Godrej Properties**.\n\nBefore booking, judge the **specific project**, not just the builder’s reputation: verify its WBRERA registration and approved plans, check delivery status on earlier projects, visit the site, and have an independent property lawyer review the title and agreement. CREDAI Kolkata membership can be a useful screening signal, but it is not a guarantee of a project’s quality or timely delivery. ([credaikolkata.org](https://www.credaikolkata.org/?utm_source=openai))\n\nTell me your **budget, preferred locality, and flat size**, and I can narrow this to a more useful shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Ambuja Neotia",
+          "PS Group",
+          "Godrej Properties"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "credaikolkata.org",
+          "url": "https://www.credaikolkata.org/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021495
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best real estate developer in Kolkata",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "While there isn’t a single \"best\" real estate developer for everyone, Kolkata’s real estate landscape is led by a handful of highly trusted local giants and established national players. \n\nThe right developer depends on whether you are looking for **ultra-luxury landmarks**, **integrated townships**, or **value-for-money/affordable housing**.\n\n---\n\n### 1. Top Tier: Kolkata’s Premier Homegrown Developers\n\n#### **PS Group**\n* **Reputation:** Widely considered one of the most reliable and design-forward developers in eastern India. Known for green building certifications, contemporary architecture, and prime locations.\n* **Segment:** Premium, Luxury, and Commercial.\n* **Flagship Projects:** *Aurus* (EM Bypass), *Anassa*, *Navyom* (New Alipore), *The Reserve* (Ballygunge).\n\n#### **Ambuja Neotia**\n* **Reputation:** Pioneers of public-private housing partnerships in Bengal, led by Harshavardhan Neotia. Renowned for community-centric architecture, aesthetics, and cultural integration.\n* **Segment:** Mid-premium to Luxury residential, hospitality, and retail.\n* **Flagship Projects:** *Utalika The Condoville* (Mukundapur), *Upohar The Condoville*, *Udayan*, and the iconic *City Centre* malls.\n\n#### **Merlin Group**\n* **Reputation:** One of the oldest and most prolific builders in Kolkata, with over three decades of consistent delivery across residential, IT parks, and retail.\n* **Segment:** Affordable, Mid-income, to Premium.\n* **Flagship Projects:** *Merlin The Fourth* (EM Bypass / Sector V), *Merlin Elements*, *Merlin Waterfront*, *Ibiza Resort & Residences*.\n\n#### **Mani Group**\n* **Reputation:** Known for delivering ultra-luxury residential properties, hospitality (JW Marriott), and shopping centers with high construction standards.\n* **Segment:** Luxury and Super-Luxury.\n* **Flagship Projects:** *Vivara* (EM Bypass), *Mani Imperial*, *Mani Vista*, *Mani Tirumala*.\n\n#### **Forum Group**\n* **Reputation:** Renowned for pioneering modern retail in Kolkata (Forum Mall) and creating architectural marvels.\n* **Segment:** Super-luxury & Landmark commercial.\n* **Flagship Projects:** *Atmosphere* (famous for its \"Deya\" floating cloud club suspended between twin towers).\n\n---\n\n### 2. Best Joint-Venture / Consortium Projects\n\n* **BNBK / South City Projects & Urbana:** \n  * If you are looking for massive gated communities with high resale and rental demand, developments built by consortiums (combining groups like Emami, Sureka, Shrachi, and JB) are among the city's gold standards.\n  * **Flagship Projects:** *South City Residency & Mall* (Prince Anwar Shah Road), *Urbana* (Anandapur/EM Bypass).\n\n---\n\n### 3. Top National Developers in Kolkata\n\nIf you prefer pan-India corporate governance, standardized construction, and transparent legal documentation:\n\n* **Godrej Properties:** Strong presence across Kolkata (e.g., *Godrej Platinum* in Alipore, *Godrej Seven* in Joka, *Godrej Prakriti* in Sodepur).\n* **Tata Housing:** High brand trust and engineering standards (e.g., *Tata Avenida* in New Town, *88 East* in Alipore).\n* **Shapoorji Pallonji (Joyville):** Excellent for master-planned township living with solid engineering pedigree (e.g., *Sukhobrishti* in New Town, *Joyville Howrah*).\n\n---\n\n### 4. Best for Mid-Segment & Affordable Housing\n\n* **Siddha Group:** Best known for introducing luxury features like rooftop skywalks to mid-budget buyers (*Siddha Sky*, *Siddha Suburbia*, *Siddha Galaxia*).\n* **Srijan Realty:** High-volume developer with extensive residential footprints across South Kolkata and Rajarhat/New Town (*The V*, *Srijan Eternis*).\n* **Shrachi Group:** Known for well-planned mid-market residential townships (*Greenwood Elements*, *Greenwood Park*).\n\n---\n\n### Summary Recommendation: Which Should You Pick?\n\n| Your Priority | Recommended Developers |\n| :--- | :--- |\n| **Super-Luxury / Landmark Living** | Mani Group, Forum Group, PS Group, Urbana Consortium |\n| **Balanced Luxury & Reliable Delivery** | PS Group, Ambuja Neotia |\n| **Pan-India Brand Trust & Scale** | Tata Housing, Godrej Properties |\n| **Mid-Market & Suburb Connectivity** | Merlin Group, Siddha Group, Srijan Realty |\n\n*Tip: Before booking with any developer, verify that the project is registered with **WB-RERA** (West Bengal Real Estate Regulatory Authority) and confirm the builder's past delivery timelines for earlier phases.*",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "PS Group",
+          "Flagship Projects",
+          "Ambuja Neotia",
+          "Merlin Group",
+          "Mani Group",
+          "Forum Group",
+          "Godrej Properties",
+          "Tata Housing",
+          "Shapoorji Pallonji",
+          "Siddha Group",
+          "Srijan Realty",
+          "Shrachi Group"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.00716
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best real estate developer in Kolkata",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There’s no single objective “best” developer in Kolkata. **For current residential project volume, PS Group leads** with 27 live projects listed, ahead of Merlin Group (22) and Srijan Realty (20)[1]. For upcoming residential supply, another 2026 ranking places **Merlin Group first**, followed by Srijan Realty and PS Group[2].\n\nA practical shortlist is **PS Group, Merlin Group, Srijan Realty, Ambuja Neotia, and Siddha Group**. The right choice depends on your budget, location, and whether you want a ready-to-move or under-construction property. Before booking, verify the specific project’s WBHIRA registration, approvals, possession terms, and the developer’s track record on recent handovers; reputation can vary by project[4].",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "PS Group",
+          "Merlin Group",
+          "Srijan Realty",
+          "Siddha Group",
+          "Ambuja Neotia"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "lanivasproperties.com",
+          "url": "https://www.lanivasproperties.com/top-developers-in-kolkata",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "crematrix.com",
+          "url": "https://www.crematrix.com/blog/top-10-grade-a-residential-developers-in-kolkata/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "swasticgroup.com",
+          "url": "https://www.swasticgroup.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "synergyinfracon.com",
+          "url": "https://synergyinfracon.com/guides/kolkata-real-estate-investment-guide-2026-best-areas-prices-developer-projects-and-what-buyers-must-know",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "moneycontrol.com",
+          "url": "https://www.moneycontrol.com/msite/realestateawards/winners",
+          "channelType": "news",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "getmyghar.com",
+          "url": "https://getmyghar.com/top-5-developers-in-kolkata/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "sunparivar.com",
+          "url": "https://sunparivar.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "psgroup.in",
+          "url": "https://psgroup.in/blog/kolkata-real-estate/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "businessconnectindia.in",
+          "url": "https://businessconnectindia.in/vinayak-group-top-best-real-estate-developers/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "purtirealty.com",
+          "url": "https://purtirealty.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00192
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top real estate developer near me in Kolkata",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "If you’re looking for a **residential developer in Kolkata**, a sensible shortlist is **Ambuja Neotia, PS Group, Merlin Group, Srijan Realty, and Siddha Group**. One current market ranking includes these firms among Kolkata’s leading developers, but there’s no single authoritative “best” ranking. ([ghar.tv](https://www.ghar.tv/intelligence/top-10-real-estate-developers-in-kolkata-2026/artgi62?utm_source=openai))\n\n- **Ambuja Neotia** — an established Kolkata-based group with residential, township, retail and commercial projects. ([ambujaneotiarealty.com](https://ambujaneotiarealty.com/?utm_source=openai))  \n- **PS Group** — a prominent local developer; check which of its projects are in the specific area you want. ([psgroup.in](https://psgroup.in/?utm_source=openai))  \n- **Merlin, Srijan and Siddha** — other major names worth comparing; their suitability depends on the **specific project**, not just the brand. ([ghar.tv](https://www.ghar.tv/intelligence/top-10-real-estate-developers-in-kolkata-2026/artgi62?utm_source=openai))\n\nBefore booking, verify the **project’s West Bengal RERA registration and status**, completion date, land/title documents, and what’s included in the quoted price. A bank’s approved-project list can be a useful extra check, but it isn’t a guarantee of quality or on-time delivery. ([hsbc.bank.in](https://www.hsbc.bank.in/home-loans/list-of-projects/kolkata/?utm_source=openai))\n\nTell me your **preferred area** (for example, New Town, Rajarhat, EM Bypass, South Kolkata, or North Kolkata) and **budget**, and I can narrow this to developers with projects nearby.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Ambuja Neotia",
+          "PS Group",
+          "Merlin Group",
+          "Siddha Group",
+          "Srijan Realty"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "ghar.tv",
+          "url": "https://www.ghar.tv/intelligence/top-10-real-estate-developers-in-kolkata-2026/artgi62?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ambujaneotiarealty.com",
+          "url": "https://ambujaneotiarealty.com/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "psgroup.in",
+          "url": "https://psgroup.in/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "hsbc.bank.in",
+          "url": "https://www.hsbc.bank.in/home-loans/list-of-projects/kolkata/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021658
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top real estate developer near me in Kolkata",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Here are the top, most reputable real estate developers in Kolkata, categorized by well-established local leaders and prominent national developers operating in the city:\n\n---\n\n### **1. Top Homegrown Developers in Kolkata**\n\n*   **PS Group**\n    *   **Overview:** One of the most prominent luxury and premium residential developers in Kolkata, known for sustainable design and timely delivery.\n    *   **Notable Projects:** *Aurus* (EM Bypass), *Anassa* (EM Bypass), *Navyom* (New Alipore), *The Reserve* (Ballygunge).\n    *   **Focus Areas:** EM Bypass, South Kolkata, New Town.\n\n*   **Ambuja Neotia**\n    *   **Overview:** A pioneer in Kolkata’s urban landscape, recognized for high aesthetic standards, hospitality projects, and mixed-use integrated townships.\n    *   **Notable Projects:** *Utalika Luxury* (Mukundapur), *Udayan The Condoville*, *City Centre* developments.\n    *   **Focus Areas:** Rajarhat/New Town, Mukundapur, East Kolkata.\n\n*   **Merlin Group**\n    *   **Overview:** Over three decades of presence, offering a wide range from affordable housing to ultra-luxury condominiums and commercial complexes.\n    *   **Notable Projects:** *Merlin The One* (Tollygunge), *Merlin Cambridge* (Prince Anwar Shah Road), *Merlin 5th Avenue* (Salt Lake Sector V), *Merlin Rise* (Rajarhat).\n    *   **Focus Areas:** Tollygunge, Behala, Rajarhat, Salt Lake.\n\n*   **Srijan Realty**\n    *   **Overview:** One of Eastern India's largest developers by volume, frequently partnering on mega-township joint ventures with other reputed builders.\n    *   **Notable Projects:** *South Winds* (Southern Bypass), *The Royal Ganges* (Batanagar riverfront), *Eternis* (Jessore Road).\n    *   **Focus Areas:** Southern Bypass, B.T. Road, New Town.\n\n*   **Siddha Group**\n    *   **Overview:** Known for popularizing rooftop \"Skywalks\" and creating mid-segment to premium residential communities across Kolkata.\n    *   **Notable Projects:** *Siddha Sky* (EM Bypass), *Siddha Suburbia* (EM Bypass Extension), *Siddha Eden LakeVille* (BT Road).\n    *   **Focus Areas:** EM Bypass, Madhyamgram, BT Road.\n\n*   **Mani Group**\n    *   **Overview:** Renowned for luxury living spaces, commercial developments, and iconic high-rises.\n    *   **Notable Projects:** *Mani Imperial* (EM Bypass), *Mani Casa* (New Town), *JW Marriott / Vivara*.\n    *   **Focus Areas:** EM Bypass, Rajarhat.\n\n*   **Sugam Homes**\n    *   **Overview:** Known for quality mid-range to premium residential developments focusing on open green spaces and community amenities.\n    *   **Notable Projects:** *Sugam Habitat* (Picnic Garden), *Sugam Park* (Asansol/Narendrapur), *Mruganjan*.\n    *   **Focus Areas:** South Kolkata, Garia, EM Bypass.\n\n---\n\n### **2. Leading National Developers in Kolkata**\n\n*   **Godrej Properties**\n    *   **Overview:** Pan-India brand trusted for corporate governance, green certifications, and modern amenities.\n    *   **Notable Projects:** *Godrej Prakriti* (BT Road), *Godrej Seven* (Joka / D.H. Road), *Godrej Platinum* (Alipore).\n    *   **Focus Areas:** Sodepur/BT Road, Joka, Alipore.\n\n*   **Tata Housing**\n    *   **Overview:** Part of the Tata Group, offering planned townships with contemporary urban planning.\n    *   **Notable Projects:** *Tata Avenida* (New Town Action Area II).\n\n*   **Shapoorji Pallonji Real Estate**\n    *   **Overview:** Major national infrastructure and real estate conglomerate.\n    *   **Notable Projects:** *Shukhobrishti* (One of India’s largest mass housing townships in Action Area III, New Town).\n\n---\n\n### **Key Checks Before Choosing a Developer:**\n1. **WB-RERA Registration:** Verify that the project is approved under the West Bengal Real Estate Regulatory Authority (**WB-RERA**).\n2. **Track Record:** Look at delivery timelines on their previous phases/projects.\n3. **Locality Matching:**\n   * *IT & Tech Corridor:* Look at projects in **New Town & Rajarhat**.\n   * *Central/South Connectivity:* Look along **EM Bypass, Jadavpur, and Tollygunge**.\n   * *Emerging Affordable Hubs:* Explore **Southern Bypass, BT Road, and Joka**.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "PS Group",
+          "Ambuja Neotia",
+          "Merlin Group",
+          "Srijan Realty",
+          "Siddha Group",
+          "Mani Group",
+          "Sugam Homes",
+          "Godrej Properties",
+          "Tata Housing",
+          "Shapoorji Pallonji Real Estate"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.005917
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top real estate developer near me in Kolkata",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you want one shortlist, **Merlin Group, PS Group, and Srijan Realty** are strong places to start. Merlin leads a current Kolkata housing-pipeline ranking, while PS Group has the most live projects in one city-project tracker; the “best” choice depends on your preferred area, budget, and property type.[1][2]\n\nOther established names to compare include **Godrej Properties, Ambuja Neotia, and Shapoorji Pallonji**.[2] Before booking, check the specific project’s **WBRERA registration, possession timeline, and complaint record**—a developer’s general reputation doesn’t guarantee every project’s quality.[5]\n\nShare your **Kolkata neighbourhood and budget** (for example, New Town or South Kolkata, and a price range) to get a more local shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Merlin Group",
+          "PS Group",
+          "Srijan Realty",
+          "Godrej Properties",
+          "Ambuja Neotia",
+          "Shapoorji Pallonji"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "lanivasproperties.com",
+          "url": "https://www.lanivasproperties.com/top-developers-in-kolkata",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "crematrix.com",
+          "url": "https://www.crematrix.com/blog/top-10-grade-a-residential-developers-in-kolkata/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "swasticgroup.com",
+          "url": "https://www.swasticgroup.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nearmeproperties.in",
+          "url": "https://www.nearmeproperties.in/developers",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestatechecker.in",
+          "url": "https://www.realestatechecker.in/city/kolkata",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aurumproptech.in",
+          "url": "https://www.aurumproptech.in/pulse/blog/top-10-real-estate-companies-in-kolkata-2026",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "psgroup.in",
+          "url": "https://psgroup.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aeroleads.com",
+          "url": "https://aeroleads.com/list/top-real-estate-companies-in-kolkata",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Kolkata/Residential-Property-Developers/nct-12030707",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "kotak.bank.in",
+          "url": "https://www.kotak.bank.in/en/personal-banking/loans/home-loan/approved-housing-project-list/kolkata.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00175
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which real estate developer in Kolkata has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "**If I had to name one, I’d shortlist Ambuja Neotia as the strongest all-round choice in Kolkata—but I can’t confidently call it the developer with the “best reviews.”** Public review data I found is thin: one listing gives it **4.5/5 from just 11 reviews across two projects**, which isn’t enough for a reliable citywide ranking. ICRA describes the group as an established Kolkata developer with a long construction track record. ([squareyards.com](https://www.squareyards.com/ambuja-neotia-projects/711/builder?utm_source=openai))\n\n**PS Group is a strong alternative on delivery scale:** CARE Ratings says it has completed over 200 lakh sq ft. CARE also flags execution risks and reliance on customer advances, so that track record shouldn’t be taken as a guarantee for any particular project. ([careratings.com](https://www.careratings.com/upload/CompanyFiles/PR/202604130446_P_S_Group_Realty_Private_Limited.pdf?utm_source=openai#page=2))\n\nMy practical advice: choose by **specific project**, not just the brand. Check its West Bengal RERA registration and possession history, visit a completed project, and speak with residents about construction quality, maintenance, and after-sales service. If you share your preferred area, budget, and whether you want a ready-to-move or under-construction home, I can narrow the shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Ambuja Neotia",
+          "PS Group"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "squareyards.com",
+          "url": "https://www.squareyards.com/ambuja-neotia-projects/711/builder?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "careratings.com",
+          "url": "https://www.careratings.com/upload/CompanyFiles/PR/202604130446_P_S_Group_Realty_Private_Limited.pdf?utm_source=openai#page=2",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021752
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which real estate developer in Kolkata has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "When evaluating real estate developers in Kolkata based on customer satisfaction, construction quality, timely delivery, and resale value, three prominent names consistently rank at the top: **Ambuja Neotia**, **PS Group**, and **Merlin Group**.\n\nThe choice among them depends on whether the priority is architectural prestige, delivery speed, or mid-to-luxury scale.\n\n---\n\n### 1. The Gold Standard for Prestige & Living Experience: **Ambuja Neotia**\n* **Reputation & Reviews:** Widely considered the most respected homegrown developer in Eastern India. The group (led by Harshavardhan Neotia) is known for master-planned townships with superior landscaping, open spaces, and long-term maintenance.\n* **Key Results:** \n  * *Pioneering Townships:* **Udayan** (designed with Charles Correa), **Upohar: The Condoville**, and **Utalika: The Condoville** (EM Bypass).\n  * *Commercial & Lifestyle:* City Centre malls (Salt Lake & New Town), Ecospace.\n* **Best Suited For:** Buyers seeking top-tier aesthetic design, community living, high green cover, and sustained capital appreciation.\n\n---\n\n### 2. The Best for Modern Luxury & On-Time Execution: **PS Group**\n* **Reputation & Reviews:** High customer satisfaction scores on property portals and local forums due to transparency, legal clarity, and strict adherence to possession timelines. PS Group is also the pioneer in green, sustainable housing in Kolkata, with most projects carrying IGBC Gold or Platinum ratings.\n* **Key Results:** \n  * *Luxury Icons:* **Aurus** and **Anassa** on EM Bypass.\n  * *Large Gated Communities:* **Vyom** and **Navyom** in New Alipore, **The Soul** in New Town.\n* **Best Suited For:** Buyers looking for premium to ultra-luxury apartments, modern amenities, dependable possession dates, and transparent dealings.\n\n---\n\n### 3. The Best for Sheer Scale & Versatility: **Merlin Group**\n* **Reputation & Reviews:** Operating for over three decades, Merlin is Kolkata’s most prolific developer by volume and ongoing pipeline. They have built a strong reputation across all price brackets—from entry-level to luxury.\n* **Key Results:** \n  * *Landmarks:* **Acropolis Mall**, **Merlin Cambridge**, **Merlin Waterfront**, **Merlin Elements**, and the upcoming **World Trade Center (WTC)** in Salt Lake.\n* **Best Suited For:** Buyers wanting a developer with a massive presence, strong post-possession property management, and established banking partnerships.\n\n---\n\n### Notable Mentions in Specific Categories\n\n* **For Mega-Luxury Developments:** **South City Projects / Bengal Peerless**\n  * Built the two most iconic high-rise luxury developments in Kolkata: **South City** (Prince Anwar Shah Road) and **Urbana** (Anandapur). These set the benchmark for luxury gated living in Eastern India.\n* **For Affordable & Mid-Segment Volume:** **Srijan Realty**\n  * One of the largest developers in terms of total units delivered (e.g., *Greenfield City*, *The Royal Ganges*). Known for budget-friendly pricing and large clubhouses.\n* **For Clean Mid-Budget City Flats:** **Eden Group**\n  * Highly reviewed in the affordable-to-mid segment for clear documentation, absence of hidden charges, and reliable handover of suburban/South Kolkata apartments.\n\n---\n\n### Summary Recommendation\n* Choose **Ambuja Neotia** for design, expansive open spaces, and prestige.\n* Choose **PS Group** for on-time delivery, luxury specifications, and green-certified construction.\n* Choose **Merlin Group** for diverse location choices and a proven, deep track record across Kolkata.\n\n*(Note: Always verify the individual project's legal status, approved floor plan, and completion dates on the **WBRERA** portal before booking, regardless of the developer's brand name.)*",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Ambuja Neotia",
+          "PS Group",
+          "Merlin Group",
+          "Srijan Realty",
+          "Eden Group"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "youtube.com",
+          "url": null,
+          "channelType": "video",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "crematrix.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "exprorealtors.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "getmyghar.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "housing.com",
+          "url": null,
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "edenrealtygroup.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.036146
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which real estate developer in Kolkata has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t enough reliable, apples-to-apples review data to name one definitive “best.” **PS Group is a strong shortlist candidate** if you mean an established developer with a substantial project track record: it reports 150+ completed projects and received several 2026 industry awards. Those are useful signals, but awards and company-reported figures don’t independently prove customer satisfaction or investment returns.[2]\n\nFor online ratings, listings vary by company and directory: for example, Justdial shows some Kolkata businesses with 4.7–5.0 ratings, but several have very few reviews, and some listings are agents or contractors rather than large residential developers.[1][4] Treat star ratings as a starting point, not a verdict.\n\nBefore choosing, compare the **specific project**: check its West Bengal RERA registration, completion and handover record, construction quality, buyer feedback from residents, and the sale agreement’s terms. If you share your budget, preferred area, and whether you’re buying to live in or invest, I can narrow down suitable developers.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "PS Group"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Kolkata/Property-Developers/nct-10392989",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "psgroup.in",
+          "url": "https://psgroup.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/agents-brokers-in-new-town-kolkata.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Kolkata/Builders-Developers/nct-10059258",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "adityaparivaar.com",
+          "url": "https://www.adityaparivaar.com/post/top-real-estate-developers-in-kolkata-how-to-identify-the-best",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "rivirtual.in",
+          "url": "https://rivirtual.in/builder-reviews?city=1&page=2",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "kolkataproperties.in",
+          "url": "https://kolkataproperties.in/reviews",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Kolkata/Villa-Developers/nct-11270264",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "businessconnectindia.in",
+          "url": "https://businessconnectindia.in/vinayak-group-top-best-real-estate-developers/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "squareyards.com",
+          "url": "https://www.squareyards.com/kolkata-real-estate",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00214
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a real estate developer cost in Kolkata and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "If you mean **buying a new flat from a developer**: budget roughly **₹6,000–₹7,000 per sq ft** as a broad starting point for Kolkata. Knight Frank put the city’s average residential price at **₹5,942/sq ft in H1 2026**; JLL reported **₹5,952/sq ft in Q2 2026**. These are market averages, not guaranteed prices for a particular project. ([knightfrank.co.in](https://www.knightfrank.co.in/site-assets/research/india-real-estate--office-and-residential-market-report-h1-2026.pdf?utm_source=openai#page=57))\n\nThat works out very approximately to:\n\n- **2BHK, 900–1,100 sq ft:** ₹54–77 lakh  \n- **3BHK, 1,300–1,600 sq ft:** ₹78 lakh–₹1.12 crore  \n\nTreat those as **base-price estimates**. Parking, floor premiums, taxes, registration and other charges can raise the final bill. Also check whether the quoted area is carpet area or a larger saleable/super-built-up area.\n\n**Which developer is worth considering?** There isn’t one best choice across Kolkata—the project, location, price and delivery record matter more than the company name alone. As a starting shortlist, compare projects from **Godrej Properties, Shapoorji Pallonji, PS Group and Ambuja Neotia**. I’d favour a ready-to-move or near-completion project from a developer with a solid record over paying a premium for an early-stage launch.\n\nBefore booking, check the project’s **WBRERA registration and stated possession date**, visit the site, ask for the full cost sheet, and compare the quoted rate with similar nearby projects. If you share your **budget, preferred area and 2BHK/3BHK preference**, I can narrow this down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Godrej Properties",
+          "PS Group",
+          "Ambuja Neotia",
+          "Shapoorji Pallonji"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "knightfrank.co.in",
+          "url": "https://www.knightfrank.co.in/site-assets/research/india-real-estate--office-and-residential-market-report-h1-2026.pdf?utm_source=openai#page=57",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021972
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a real estate developer cost in Kolkata and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because \"cost of a real estate developer\" can mean either **buying an apartment/property** from one or **hiring/partnering with a developer** to build on a plot, here is the breakdown for both, followed by an evaluation of which developers in Kolkata are actually worth investing in.\n\n---\n\n### 1. How Much Does It Cost?\n\n#### A. If You Are Buying a Property (Price per Sq. Ft.)\nKolkata remains one of the most affordable metro real estate markets in India, but prices vary significantly by neighborhood:\n* **Budget / Suburban** *(Barasat, Madhyamgram, Joka, parts of Sonarpur)*: **₹3,200 – ₹4,800 per sq. ft.** (A typical 2BHK costs ~₹25L – ₹40L).\n* **Mid-Range / Emerging IT Hubs** *(New Town Action Area I–III, Rajarhat, Garia, Behala)*: **₹5,000 – ₹8,500 per sq. ft.** (A 2BHK/3BHK costs ~₹50L – ₹95L).\n* **Upper Mid-Market / High-Growth** *(EM Bypass, Salt Lake Sector V periphery, Kasba, Prince Anwar Shah Road)*: **₹8,500 – ₹13,000 per sq. ft.** (Flats cost ~₹1 Cr – ₹2.5 Cr).\n* **Ultra-Luxury** *(Alipore, Ballygunge, Southern Avenue, Prime EM Bypass)*: **₹15,000 – ₹28,000+ per sq. ft.** (Flats cost ~₹3.5 Cr to ₹15+ Cr).\n\n#### B. If You Are Developing Land (Turnkey or Joint Venture)\n* **Turnkey Construction Cost:** If you own a plot and hire a builder/contractor to construct a residential building:\n  * Standard/Basic: **₹1,400 – ₹1,800 per sq. ft.**\n  * Premium/Luxury finish: **₹2,200 – ₹3,200+ per sq. ft.**\n* **Joint Venture / Joint Development Agreement (JDA):** If you give land to a developer to build an apartment complex:\n  * Landowner–Developer ratio in Kolkata typically sits around **40:60 to 50:50** (Landowner receives 40%–50% of constructed area or revenue, plus a non-refundable upfront deposit).\n\n---\n\n### 2. Which Real Estate Developers in Kolkata Are \"Worth It\"?\n\nA developer is only \"worth it\" if they deliver on time, maintain clear legal titles, follow WBRERA compliance, and maintain build quality after handover. Kolkata has several tiers of reputable developers:\n\n#### **A. The Top Tier (Premium, Highest Reliability & Build Quality)**\n\n1. **PS Group**\n   * **Why they are worth it:** Widely regarded as one of Kolkata’s top builders for architectural innovation, sustainability (IGBC green ratings), and timely delivery. \n   * **Notable Projects:** *Aurus* (EM Bypass), *Navyom* (New Alipore), *Anassa*, *The Soul* (New Town).\n   * **Best for:** Upper-mid to luxury buyers wanting modern amenities and strong resale value.\n\n2. **Ambuja Neotia**\n   * **Why they are worth it:** Pioneers in community-first developments with high architectural aesthetics (founded by Harshavardhan Neotia). Their projects rarely face legal snags, and they focus heavily on green open spaces.\n   * **Notable Projects:** *Utalika Luxury* (Mukundapur), *Udayan*, *The Condoville*.\n   * **Best for:** Buyers who prioritize open greenery, culture, and enduring construction quality.\n\n3. **Merlin Group**\n   * **Why they are worth it:** One of the oldest and most prolific developers in the city, with over three decades of consistent deliveries across commercial and residential sectors.\n   * **Notable Projects:** *Merlin The Fourth*, *Elements*, *Merlin Cambridge*.\n   * **Best for:** Consistent mid-to-luxury options with solid structural delivery.\n\n4. **South City Projects & Mani Group**\n   * **Why they are worth it:** Landmark luxury specialists. South City (known for South City Mall/Residences and *Altair*) and Mani Group (known for *Mani Imperial*, *JW Marriott complex*) build high-capital, luxury-lifestyle properties.\n\n---\n\n#### **B. National Tier-1 Developers (Maximum Corporate & Legal Safety)**\n\n1. **Godrej Properties**\n   * **Notable Projects:** *Godrej Prakriti* (Sodepur), *Godrej Seven* (Joka), *Godrej Platinum* (Alipore).\n   * **Why they are worth it:** Corporate governance, completely transparent paperwork, and strong institutional bank approvals.\n\n2. **Tata Housing**\n   * **Notable Projects:** *Tata Avenida* (New Town), *Tata Eden Court*.\n   * **Why they are worth it:** Premium standard of construction and strict compliance with delivery timelines.\n\n---\n\n#### **C. Best Value-for-Money / Mid-Market Developers**\n\n1. **Sugam Homes**\n   * **Notable Projects:** *Sugam Habitat*, *Sugam Park*, *Urban Lakes*.\n   * **Why they are worth it:** Strong track record in affordable-to-mid segments. Good delivery record and pricing without massive premium markups.\n\n2. **Eden Group & Siddha Group**\n   * **Why they are worth it:** Known for offering cost-effective apartments with modern amenities (rooftop skywalks, clubhouses) in locations like Rajarhat, BT Road, and South Kolkata.\n\n---\n\n### Final Verdict: Who Should You Choose?\n\n* **If your budget is ₹1.5 Cr+ (Luxury/Upper-Mid):** Go with **PS Group** or **Ambuja Neotia**. They offer the best lifestyle design, highest buyer satisfaction, and strong appreciation along the EM Bypass and New Town corridors.\n* **If legal peace of mind & brand security is top priority:** Choose **Godrej Properties** or **Tata Housing**.\n* **If your budget is ₹45L – ₹90L (Mid-Market):** Look at projects by **Sugam Homes** or **Merlin Group**.\n* **Before committing to any developer:** Check the project's **WBRERA registration number**, confirm that major public sector banks (like SBI) have pre-approved the project, and check the developer's delivery delay record on completed phases.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "PS Group",
+          "Ambuja Neotia",
+          "Merlin Group",
+          "Mani Group",
+          "Godrej Properties",
+          "Tata Housing",
+          "Sugam Homes",
+          "Eden Group",
+          "Siddha Group"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.010288
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a real estate developer cost in Kolkata and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you mean **buying a home from a developer**, there isn’t one fixed price: it depends on the neighbourhood, flat size, and project. A broad guide from a local-market roundup puts some 2–3 BHK homes from Siddha around **₹60–90 lakh**, while Kolkata listings span much wider budgets; treat these as starting points, not quotes for a specific project.[10][9]\n\nIf you mean **the developer’s fee or commission**, directory listings report roughly **1%–5% per property sold**—but confirm who pays it and what services it covers before signing.[2]\n\n**Which one is worth it?** There’s no reliable universal “best” ranking. Shortlist established names such as **Siddha, Merlin, PS Group, Srijan Realty, or Ambuja Neotia**, then compare specific projects for your budget and location; these names appear in Kolkata developer roundups, but that alone doesn’t guarantee a project is right for you.[3][10]\n\nBefore paying a booking amount, check the project’s **West Bengal RERA registration**, approvals, possession terms, total price including extra charges, and the developer’s completed-project record. Get the specifications and payment schedule in writing.[5]\n\nShare your **budget, preferred area, and whether you want a flat, plot, or commercial property**, and I can narrow down the options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "PS Group",
+          "Srijan Realty",
+          "Ambuja Neotia"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Kolkata/Property-Developers/nct-10392989",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/builders-developers-in-kolkata.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "adityaparivaar.com",
+          "url": "https://www.adityaparivaar.com/post/top-real-estate-developers-in-kolkata-how-to-identify-the-best",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/builders-developers-in-thakurpukur-kolkata.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "thebsgroup.in",
+          "url": "https://thebsgroup.in/top-100-real-estate-developers-in-kolkata/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/builders-developers-in-new-town-kolkata.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/builders-developers-in-garia-kolkata.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/builders-developers-in-sector-1-salt-lake-kolkata.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Kolkata/Estate-Developers/nct-10192882",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "getmyghar.com",
+          "url": "https://getmyghar.com/top-5-developers-in-kolkata/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00193
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which real estate developer in Kolkata should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "**I wouldn’t blindly trust any Kolkata developer on brand name alone.** I’d assess the *specific project and its legal entity* before paying anything.\n\nFor an under-construction flat, first check the project on **West Bengal RERA (WBRERA)**: confirm the exact project/phase is registered, compare the promised completion date with its progress updates, and look for complaints or orders. WBRERA says project information and documents are publicly available; registration is a check, not a guarantee of quality or timely delivery. ([rera.wb.gov.in](https://rera.wb.gov.in/?utm_source=openai))\n\nOne reason to check the entity, not just its reputation: CRISIL’s current factsheet lists **South City Projects (Kolkata) Ltd.** at **B+/Stable, “Issuer Not Cooperating.”** That alone doesn’t establish whether any particular project is safe or unsafe, but it’s a reason not to rely on the name as a substitute for due diligence. ([crisilratings.com](https://www.crisilratings.com/en/home/our-business/ratings/company-factsheet.SCPL.html?utm_source=openai))\n\nBefore booking, have an **independent Kolkata property lawyer** review the land title, sanctioned plans, agreement, completion/occupancy status, and any project-specific RERA disclosures. If you tell me your **budget, preferred area, and whether you want ready-to-move or under-construction**, I can help you compare specific projects rather than give you a blanket endorsement.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "rera.wb.gov.in",
+          "url": "https://rera.wb.gov.in/?utm_source=openai",
+          "channelType": "reference",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "crisilratings.com",
+          "url": "https://www.crisilratings.com/en/home/our-business/ratings/company-factsheet.SCPL.html?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021747
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which real estate developer in Kolkata should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "When choosing a real estate developer in Kolkata, \"trust\" comes down to three critical factors: **timely delivery**, **clear land titles**, and **construction/post-possession maintenance quality**. \n\nKolkata’s market has a mix of established regional giants and corporate national players. Here is a breakdown of the most reliable and trusted developers in the city, categorized by their strengths:\n\n---\n\n### 1. The Gold Standard (Most Reputed Local Groups)\n* **Ambuja Neotia Group**\n  * **Reputation:** Widely regarded as one of the most respected and dependable developers in West Bengal.\n  * **Known For:** Thoughtful architecture, high-standard maintenance, and reliable delivery. \n  * **Notable Projects:** *Udayan, Utalika (Mukundapur), Ecospace, Raichak on Ganges.*\n  * **Best For:** Buyers seeking top-tier aesthetic value, green spaces, and reliable post-handover management.\n\n* **PS Group**\n  * **Reputation:** One of Kolkata’s largest and most consistent developers, with dozens of completed projects across budget, mid-market, and ultra-luxury segments.\n  * **Known For:** Professionalism, modern amenities, and solid compliance with local building norms.\n  * **Notable Projects:** *Aurus (EM Bypass), Anassa, Navyom (New Alipore), Jiva (Phoolbagan).*\n  * **Best For:** Mid-to-luxury homebuyers looking for established track records and good resale potential.\n\n* **Merlin Group**\n  * **Reputation:** Over three decades of presence in Kolkata, making them a household name.\n  * **Known For:** Extensive footprint across the city (South Kolkata, Rajarhat, BT Road) and reliable mid-to-premium segment housing.\n  * **Notable Projects:** *Merlin Cambridge, The One, Merlin Skygaze, Merlin Waterfront.*\n  * **Best For:** Buyers looking for practical layouts and well-connected locations in established neighborhoods.\n\n---\n\n### 2. Large Corporate / National Developers\n* **Godrej Properties & Tata Housing**\n  * **Reputation:** Because they are backed by two of India's largest corporate conglomerates, they carry lower risk regarding financial solvency, legal title disputes, or fly-by-night operations.\n  * **Notable Projects:** *Godrej Prakriti (BT Road), Godrej Seven (Joka), Godrej Platinum (Alipore), Tata Avenida (New Town).*\n  * **Best For:** Buyers who prioritize transparent corporate processes and lower risk of non-delivery. *(Note: Watch out for potential project completion extensions, common with large township developments).*\n\n---\n\n### 3. Luxury & Architectural Specialists\n* **Mani Group**\n  * **Reputation:** Known for changing Kolkata's commercial and luxury residential landscape.\n  * **Notable Projects:** *Mani Imperial, Vivara (EM Bypass), Casa Hermosa.*\n  * **Best For:** High-net-worth individuals looking for expansive luxury apartments and hotel-grade amenities.\n\n* **Forum Group**\n  * **Reputation:** Pioneers of modern retail and high-concept architecture in Kolkata.\n  * **Notable Projects:** *Forum Atmosphere (famous for the 'Floating Doma' sky bridge).*\n  * **Best For:** Buyers seeking iconic, one-of-a-kind ultra-luxury residences.\n\n---\n\n### 4. Mid-Segment & Emerging Area Specialists\n* **Sugam Homes:** Very solid reputation in the mid-market and affordable-luxury segment. Known for good structural quality and timely delivery (*Sugam Habitat, Urban Lakes*).\n* **Eden Group:** Highly reliable for standalone and mid-sized residential projects in established South and North Kolkata neighborhoods.\n* **Siddha Group:** Mass-market player known for signature rooftop skywalks. They have a massive portfolio (*Siddha Sky, Siddha Suburbia*), though buyers should specifically verify hand-over timelines on their newer phases.\n\n---\n\n### How to Verify Any Kolkata Project Before Buying\n\nEven with a reputed builder, **trust but verify**:\n\n1. **Check WBRERA Status:** Ensure the specific phase of the project is registered under the **West Bengal Real Estate Regulatory Authority (WBRERA)**. Verify the sanctioned plans, land litigation disclosures, and committed possession date on the official WBRERA portal.\n2. **KMC / NKDA / KMDA Approvals:** Ask for the sanctioned building plan and Commencement Certificate (CC). Make sure the floor you are booking exists on the sanctioned plan.\n3. **Inspect Past Projects:** Visit a 3- to 5-year-old project by the same developer in Kolkata. Look for:\n   * Dampness or salt-water erosion issues (common in Kolkata's soil/climate).\n   * Quality of elevator, generator, and common area upkeep.\n   * How smoothly the builder handed over the society's control to the Residents' Welfare Association (RWA).\n4. **Bank Approvals:** Prefer projects that have pre-approvals (APF numbers) from conservative lenders like **SBI, HDFC Bank, or ICICI Bank**, as their legal teams perform rigorous title searches before onboarding a project.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Ambuja Neotia Group",
+          "PS Group",
+          "Merlin Group",
+          "Tata Housing",
+          "Godrej Properties",
+          "Mani Group",
+          "Forum Group",
+          "Sugam Homes",
+          "Eden Group",
+          "Siddha Group"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.007417
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which real estate developer in Kolkata should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one developer you can safely trust for every project. **Merlin Group, Srijan Realty, PS Group, Godrej Properties, and Ambuja Neotia** are among the established names with substantial Kolkata project pipelines, but rankings and promotional “top builder” lists don’t guarantee a particular project’s quality or timely handover.[6][8]\n\nBefore paying a booking amount, check the **specific project**, not just the brand:\n- Verify its registration and disclosures on the **West Bengal RERA** portal.\n- Confirm land title, approvals, sanctioned plans, and any litigation with an independent property lawyer.\n- Visit completed projects and speak with residents about handover delays, construction quality, and after-sales service.\n- Read the agreement for possession date, delay compensation, specifications, and cancellation terms.\n\nIf you share your **budget, preferred area, and project names**, I can help compare them.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Merlin Group",
+          "PS Group",
+          "Srijan Realty",
+          "Godrej Properties",
+          "Ambuja Neotia"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "getmyghar.com",
+          "url": "https://getmyghar.com/top-5-developers-in-kolkata/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "exprorealtors.com",
+          "url": "https://exprorealtors.com/top-real-estate-developers-in-kolkata-a-2025-review-of-the-most-trusted-builders/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gharpe.com",
+          "url": "https://gharpe.com/resources/kolkata-properties/top-builders-in-kolkata",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nirmalagroups.com",
+          "url": "https://nirmalagroups.com/top-5-real-estate-companies-in-kolkata/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nobroker.in",
+          "url": "https://www.nobroker.in/blog/real-estate-company-in-kolkata/",
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "addressadvisors.com",
+          "url": "https://addressadvisors.com/blog/top-builders-in-kolkata",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aurumproptech.in",
+          "url": "https://www.aurumproptech.in/pulse/blog/top-10-real-estate-companies-in-kolkata-2026",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "crematrix.com",
+          "url": "https://www.crematrix.com/blog/top-10-grade-a-residential-developers-in-kolkata/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "psgroup.in",
+          "url": "https://psgroup.in/blog/top-construction-company-in-kolkata/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "psgroup.in",
+          "url": "https://psgroup.in/blog/top-builders-in-india/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00171
+    }
+  ]
+}
