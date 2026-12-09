@@ -10,6 +10,7 @@
 // GET /pipeline/outreach            sent, next in line, waiting for WhatsApp, paused (?part=main)
 // GET /pipeline/build               the build tracker (?part=main)
 // GET /pipeline/hq                  HQ: links to every dashboard, app and build board
+// GET /pipeline/falkan-outreach     Falkan cold email: connect the inbox, send yourself a preview
 import { Router, type Request, type Response } from "express";
 import { configIssues, exchangeCode, loadGoogleBookingConfig, makeState, verifyState } from "../agents/booking/google.js";
 import { allowedEmails, boardAuthUrl, BOARD_CALLBACK_PATH, cookieValue, makeSession, readSession, sessionSecret, SESSION_COOKIE, SESSION_DAYS } from "../agents/pipeline/auth.js";
@@ -159,6 +160,43 @@ pipelineRouter.get("/hq", async (req: Request, res: Response) => {
   const [{ renderHqPage }, { loadBuilds }] = await Promise.all([import("../agents/pipeline/hq-view.js"), import("../agents/pipeline/hq-builds.js")]);
   const builds = await loadBuilds(new Date());
   res.status(200).type("html").send(renderHqPage(email, builds));
+});
+
+// Falkan Media cold email (9 Dec 2026): a small page to connect the sending inbox and send the Architect a
+// preview of the three emails, addressed to his own signed-in account. Sending to prospects is FALKAN_OUTREACH_MODE.
+function falkanPage(email: string, note = ""): string {
+  const inboxes = (process.env.FALKAN_OUTREACH_INBOXES || "").split(",").map((s) => s.trim()).filter(Boolean);
+  const on = (process.env.FALKAN_OUTREACH_MODE || "").trim().toLowerCase() === "live";
+  const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Falkan outreach | The Growth Lab</title>
+<style>body{font:15px/1.5 system-ui,sans-serif;background:#F5F0E8;color:#2C2118;max-width:640px;margin:40px auto;padding:0 18px}h1{font-size:1.5rem}.box{background:#FFFDF9;border:2px solid #2C2118;border-radius:14px;padding:18px 20px;margin:16px 0}button,.btn{font:600 .95rem system-ui;background:#2C2118;color:#F5F0E8;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-block}.note{background:#EEF5E9;border-radius:10px;padding:10px 14px}.mute{color:#6B625B;font-size:.88rem}a{color:inherit}</style></head><body>
+<p><a href="/pipeline/hq">Back to HQ</a></p><h1>Falkan Media cold email</h1>
+${note ? `<p class="note">${esc(note)}</p>` : ""}
+<div class="box"><h2>1. Connect the sending inbox</h2>${inboxes.length ? inboxes.map((i) => `<p><a class="btn" href="/book/inbox/connect?email=${encodeURIComponent(i)}">Connect ${esc(i)}</a></p>`).join("") : "<p>No inbox is listed yet (FALKAN_OUTREACH_INBOXES).</p>"}<p class="mute">Sign in with that Gmail account and allow sending and reading email. It starts at 5 emails a day and rises each week.</p></div>
+<div class="box"><h2>2. Send yourself a preview</h2><form method="post" action="/pipeline/falkan-outreach/preview"><button type="submit">Send the 3 emails to ${esc(email)}</button></form><p class="mute">Uses a real prospect's name and ad observation, but goes only to you.</p></div>
+<div class="box"><h2>3. Sending to prospects</h2><p>${on ? "Switched on: emails go out Monday to Saturday, 10:30 to 17:30 IST." : "Switched off. Claude switches it on when you say so."}</p><p class="mute">Replies and bounces go to #falkanmedia-outreach.</p></div>
+</body></html>`;
+}
+
+pipelineRouter.get("/falkan-outreach", (req: Request, res: Response) => {
+  noStore(res);
+  const email = signedIn(req);
+  if (!email) return void res.status(200).type("html").send(loginPage());
+  res.status(200).type("html").send(falkanPage(email));
+});
+
+pipelineRouter.post("/falkan-outreach/preview", async (req: Request, res: Response) => {
+  noStore(res);
+  const email = signedIn(req);
+  if (!email) return void res.status(401).type("html").send(loginPage());
+  try {
+    const { sendPreview } = await import("../agents/falkan-outreach/live.js");
+    const r = await sendPreview(email);
+    res.status(200).type("html").send(falkanPage(email, `Sent ${r.sent} preview emails from ${r.inbox} to ${email}, written for ${r.prospect}. Check your inbox; they arrive as one thread.`));
+  } catch (err) {
+    console.error("[Falkan outreach] preview failed:", (err as Error).message);
+    res.status(502).type("html").send(falkanPage(email, `The preview could not be sent: ${(err as Error).message}`));
+  }
 });
 
 pipelineRouter.get("/connect", (_req: Request, res: Response) => {

@@ -638,3 +638,30 @@ cron.schedule(
   }),
   { timezone: config.timezone }
 );
+
+// Falkan Media cold email (9 Dec 2026), separate from The Growth Lab's outreach: own inbox, prospects and channel.
+// Sends only when FALKAN_OUTREACH_MODE=live, Monday to Saturday 10:30 to 17:30 IST, one email a run at most.
+cron.schedule(
+  "*/10 * * * *",
+  wrapCronJob("Falkan outreach send", async () => {
+    const { runFalkanSend } = await import("./agents/falkan-outreach/live.js");
+    console.log(`[Falkan outreach] ${await runFalkanSend()}`);
+  }),
+  { timezone: config.timezone }
+);
+cron.schedule(
+  "5,15,25,35,45,55 * * * *",
+  wrapCronJob("Falkan outreach replies", async () => {
+    const { runFalkanPoll } = await import("./agents/falkan-outreach/live.js");
+    console.log(`[Falkan outreach] ${await runFalkanPoll()}`);
+  }),
+  { timezone: config.timezone }
+);
+cron.schedule(
+  "5 18 * * 1-6",
+  wrapCronJob("Falkan outreach daily line", async () => {
+    const { postFalkanDaily } = await import("./agents/falkan-outreach/live.js");
+    await postFalkanDaily();
+  }),
+  { timezone: config.timezone }
+);

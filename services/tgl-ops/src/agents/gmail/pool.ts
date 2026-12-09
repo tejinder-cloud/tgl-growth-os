@@ -120,11 +120,12 @@ export function healthByInbox(rows: ProspectLike[], now: Date): Record<string, I
 // Live wiring
 // ---------------------------------------------------------------------------
 
-export async function loadInboxes(): Promise<InboxRow[]> {
+/** Sending inboxes for one business: "tgl" (The Growth Lab) or "falkan" (Falkan Media, since 9 Dec 2026). */
+export async function loadInboxes(tenant = "tgl"): Promise<InboxRow[]> {
   const { getSupabase } = await import("../prospect-researcher/db.js");
   const sb = getSupabase();
   if (!sb) return [];
-  const { data, error } = await sb.from("outreach_inboxes").select("email, status, warm_start, paused_reason").eq("tenant_id", "tgl").order("created_at");
+  const { data, error } = await sb.from("outreach_inboxes").select("email, status, warm_start, paused_reason").eq("tenant_id", tenant).order("created_at");
   if (error) throw new Error(`inboxes could not be read: ${error.message}`);
   return ((data || []) as InboxRow[]).map((i) => ({ ...i, email: i.email.toLowerCase() }));
 }
@@ -137,7 +138,7 @@ export async function pauseInbox(email: string, reason: string): Promise<void> {
 }
 
 /** Saves a connected inbox: its Google sign-in to Vault, and the row (a new inbox starts warming today). */
-export async function saveInbox(email: string, refreshToken: string, warmStart: string): Promise<void> {
+export async function saveInbox(email: string, refreshToken: string, warmStart: string, tenant = "tgl"): Promise<void> {
   const { getSupabase } = await import("../prospect-researcher/db.js");
   const sb = getSupabase();
   if (!sb) throw new Error("Supabase is not configured");
@@ -145,7 +146,7 @@ export async function saveInbox(email: string, refreshToken: string, warmStart: 
   const tok = await sb.rpc("svc_set_inbox_token", { p_email: addr, p_token: refreshToken });
   if (tok.error) throw new Error(`the sign-in could not be stored: ${tok.error.message}`);
   const existing = await sb.from("outreach_inboxes").select("email").eq("email", addr).maybeSingle();
-  const row: Record<string, unknown> = existing.data ? { connected_at: new Date().toISOString(), status: "active", paused_reason: null } : { email: addr, tenant_id: "tgl", warm_start: warmStart, connected_at: new Date().toISOString(), status: "active" };
+  const row: Record<string, unknown> = existing.data ? { connected_at: new Date().toISOString(), status: "active", paused_reason: null } : { email: addr, tenant_id: tenant, warm_start: warmStart, connected_at: new Date().toISOString(), status: "active" };
   const res = existing.data ? await sb.from("outreach_inboxes").update(row).eq("email", addr) : await sb.from("outreach_inboxes").insert(row);
   if (res.error) throw new Error(`the inbox could not be saved: ${res.error.message}`);
 }

@@ -74,6 +74,7 @@ export const HQ_GROUPS: HqGroup[] = [
     links: [
       { name: "TrueLead dashboard", what: "Leads, calls, WhatsApp chats and remarks", href: "https://falkanmedia.com/truelead/" },
       { name: "Build dashboard", what: "The 30-day build, and prospects", href: "https://falkanmedia.com/builddashboard/" },
+      { name: "Cold email", what: "Connect the sending inbox, preview the emails", href: "/pipeline/falkan-outreach" },
       { name: "Website", what: "The public site", href: "https://falkanmedia.com" },
       { name: "Roadmap form", what: "The free 90-day growth roadmap", href: "https://falkanmedia.com/roadmap/" },
       { name: "Ads Manager", what: "Falkan's Meta campaigns", where: "Meta", href: `https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=${ADS_ACCOUNT}` },
