@@ -1,10 +1,11 @@
 // services/tgl-ops/src/agents/pipeline/shell.ts
 // One frame for the private pages (25 Nov 2026): Overview, Outreach, Pipeline and Build share a centred column,
-// a header aligned to it, the same tabs, and the same panel, table and pill styles. A page adds only its own CSS.
+// a header aligned to it, the same tabs (HQ first since 9 Dec 2026), and the same panel, table and pill styles. A page adds only its own CSS.
 
-export type Tab = "overview" | "outreach" | "pipeline" | "build";
+export type Tab = "hq" | "overview" | "outreach" | "pipeline" | "build";
 
 const TABS: { id: Tab; label: string; href: string }[] = [
+  { id: "hq", label: "HQ", href: "/pipeline/hq" },
   { id: "overview", label: "Overview", href: "/pipeline/live" },
   { id: "outreach", label: "Outreach", href: "/pipeline/outreach" },
   { id: "pipeline", label: "Pipeline", href: "/pipeline" },
@@ -92,7 +93,7 @@ export function renderShell(o: ShellOptions): string {
 ${BASE_CSS}
 ${o.css || ""}
 </style></head><body>
-<header class="hd"><div class="wrap"><a href="/pipeline/live"><img src="/book/assets/logo.png" alt="The Growth Lab" width="60" height="34"></a>
+<header class="hd"><div class="wrap"><a href="/pipeline/hq"><img src="/book/assets/logo.png" alt="The Growth Lab" width="60" height="34"></a>
 <nav aria-label="Pages" style="display:contents"><ul class="tabs">${tabs}</ul></nav>
 <p class="me"><a href="/pipeline/whatsapp/console">WhatsApp console</a><span>${esc(o.email)}</span><a href="/pipeline/logout">Sign out</a></p></div></header>
 <div class="wrap title"><div><h1>${o.heading}</h1>${o.subline ? `<p class="sub1">${esc(o.subline)}</p>` : ""}</div>${o.partUrl ? `<button class="refresh" type="button" id="refresh">Refresh</button>` : ""}</div>
