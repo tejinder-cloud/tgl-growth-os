@@ -95,6 +95,12 @@ async function main() {
     assert.equal(res.status, 200);
     assert.equal(res.headers.get("cache-control"), "no-store");
     const page2 = await res.text();
+    assert.ok(page2.includes('rel="apple-touch-icon" sizes="512x512" href="/book/assets/hq-icon-512.png"') && page2.includes('content="TGL HQ"'), "Dock icon and name");
+    for (const f of ["hq-icon-512.png", "hq-icon-180.png", "hq-icon-32.png"]) {
+      const ir = await fetch(`${base}/book/assets/${f}`);
+      assert.equal(ir.status, 200, f);
+      assert.equal(ir.headers.get("content-type"), "image/png");
+    }
     assert.ok(page2.includes("TrueLead dashboard") && page2.includes("Add to Dock") && page2.includes("26<small>%</small>"));
   } finally {
     server.close();
