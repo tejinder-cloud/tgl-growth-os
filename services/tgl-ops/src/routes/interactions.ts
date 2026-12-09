@@ -51,7 +51,10 @@ interactionsRouter.post("/", async (req: Request, res: Response): Promise<void> 
 
     (async () => {
       try {
-        if (isPipelineAction(action.action_id)) {
+        if (typeof action.action_id === "string" && action.action_id.startsWith("fsales_")) {
+          const { handleSalesAction } = await import("../agents/falkan-sales/live.js");
+          await handleSalesAction(payload, action);
+        } else if (isPipelineAction(action.action_id)) {
           const { liveSlackPorts } = await import("../agents/pipeline/live.js");
           await handlePipelineAction(payload, action, await liveSlackPorts());
         } else if (isProspectAuditAction(action.action_id)) {
