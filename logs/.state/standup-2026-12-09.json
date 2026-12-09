@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
-  "posted": false,
-  "standupTs": "1796733000.765419",
+  "posted": true,
+  "standupTs": "1796819400.588509",
   "channel": "C0ASF13879Q",
   "compiledAt": "2026-12-09T12:20:19.955Z",
   "digestText": "Good evening. Brief for Wed 9 Dec.\n*Outreach:* 10 emails sent today, 0 replies. 23 businesses are in a sequence, 6 paused. Daily limit tomorrow: 15.\n*Money:* 0 audit requests, 0 calls booked, 0 proposals, 0 retainers, ₹0 invoiced. Today's spend was ₹47.48.\n*Needs you:*\nNothing else needs you.\nThat is the Daily Standup Digest for 2026-12-09, compiled at 17:50 IST.",
@@ -12,5 +12,7 @@
     "totalCostUsd": 0.0232,
     "costLine": "Standup compilation: 4929 input, 563 output (claude-sonnet-5-5) · Cost: $0.0232 USD"
   },
-  "source": "cron"
+  "source": "cron",
+  "postedAt": "2026-12-09T12:30:01.053Z",
+  "threadPromptTs": "1796819400.967709"
 }
