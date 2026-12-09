@@ -657,6 +657,24 @@ cron.schedule(
   }),
   { timezone: config.timezone }
 );
+// Falkan Media Sales Assistant (9 Dec 2026): call briefs an hour before, outcome checks after, no-show and proposal
+// follow-up drafts, and an evening pipeline line, all in FALKAN_SALES_CHANNEL_ID. It never messages a prospect.
+cron.schedule(
+  "*/5 * * * *",
+  wrapCronJob("Falkan sales tick", async () => {
+    const { runSalesTick } = await import("./agents/falkan-sales/live.js");
+    console.log(`[Falkan sales] ${await runSalesTick()}`);
+  }),
+  { timezone: config.timezone }
+);
+cron.schedule(
+  "0 19 * * 1-6",
+  wrapCronJob("Falkan sales daily line", async () => {
+    const { postSalesDaily } = await import("./agents/falkan-sales/live.js");
+    console.log(`[Falkan sales] daily line ${await postSalesDaily()}`);
+  }),
+  { timezone: config.timezone }
+);
 cron.schedule(
   "5 18 * * 1-6",
   wrapCronJob("Falkan outreach daily line", async () => {
