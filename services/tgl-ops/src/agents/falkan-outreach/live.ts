@@ -1,6 +1,6 @@
 // services/tgl-ops/src/agents/falkan-outreach/live.ts
 // Falkan Media's cold email, live wiring (9 Dec 2026). Kept apart from The Growth Lab's outreach on purpose:
-// its own inboxes (tenant "falkan" in outreach_inboxes), its own prospects (falkan.prospects in the Falkan
+// its own inboxes (Falkan Media's tenant in outreach_inboxes), its own prospects (falkan.prospects in the Falkan
 // database, read through server-only functions), and its own Slack channel for replies.
 //
 // FALKAN_OUTREACH_MODE decides what happens: "off" (default) sends nothing; "live" sends to prospects.
@@ -11,7 +11,8 @@ import { inboxTokenProvider, loadInboxes, type InboxRow } from "../gmail/pool.js
 import { renderTouch, toHtml, TOUCHES, type FalkanProspect } from "./messages.js";
 import { decide, istClock, type FalkanState, type StateProspect } from "./plan.js";
 
-export const TENANT = "falkan";
+// Falkan Media's existing row in public.tenants (created 31 Oct 2026); outreach_inboxes.tenant_id must point at it.
+export const TENANT = (process.env.FALKAN_TENANT_ID || "t_92d588369775").trim();
 export const SENDER_NAME = "Tejinder Singh, Falkan Media";
 
 export function mode(env: NodeJS.ProcessEnv = process.env): "off" | "live" {
