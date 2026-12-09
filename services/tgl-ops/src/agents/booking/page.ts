@@ -10,6 +10,10 @@ export const BOOKING_ASSETS: Record<string, string> = {
   "fraunces-latin-italic.woff2": "font/woff2",
   "logo.png": "image/png",
   "founder.webp": "image/webp",
+  // App icons for the private pages (HQ on the Dock, 9 Dec 2026).
+  "hq-icon-512.png": "image/png",
+  "hq-icon-180.png": "image/png",
+  "hq-icon-32.png": "image/png",
 };
 
 export function bookingAssetPath(file: string): string | null {

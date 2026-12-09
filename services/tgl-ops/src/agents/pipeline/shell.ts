@@ -89,6 +89,11 @@ export function renderShell(o: ShellOptions): string {
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex"><title>${esc(o.title)} | The Growth Lab</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/book/assets/hq-icon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/book/assets/hq-icon-180.png">
+<link rel="apple-touch-icon" sizes="512x512" href="/book/assets/hq-icon-512.png">
+<meta name="apple-mobile-web-app-title" content="${o.tab === "hq" ? "TGL HQ" : "The Growth Lab"}">
+<meta name="theme-color" content="#F5F0E8">
 <style>
 ${BASE_CSS}
 ${o.css || ""}
