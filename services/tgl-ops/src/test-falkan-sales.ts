@@ -81,4 +81,17 @@ t("pipeline line counts and flags calls without an outcome", () => {
   noEmoji(s);
 });
 
-console.log(`\n${passed} Falkan sales tests passed`);
+import("./agents/falkan-sales/messages.js").then(({ fitLine, outcomeLine: ol }) => {
+  const core = fitLine({ lead: { answers: { "what_is_your_monthly_ad_budget?": "₹50,000 to ₹1.5 lakh", "what_type_of_business_do_you_run?": "Coaching institute" } } });
+  assert.ok(core.includes("core plan") && !core.includes("Watch"));
+  const small = fitLine({ roadmap: { inputs: { budget: "Under ₹20,000", offer: "Study visa" } } });
+  assert.ok(small.includes("small budget"));
+  const agency = fitLine({ lead: { answers: { "what_type_of_business_do_you_run?": "Digital marketing agency", "what_is_your_monthly_ad_budget?": "Not yet" } } });
+  assert.ok(agency.includes("competitor or reseller") && agency.includes("small budget"));
+  assert.ok(fitLine({ lead: { answers: { budget: "Above ₹1.5 lakh" } } }).includes("higher plan"));
+  assert.ok(fitLine(null).includes("budget not known"));
+  for (const x of [core, small, agency]) assert.ok(!/₹\s?(20|25|40),?000/.test(x), "no fee in a fit line");
+  assert.ok(ol("interested", "Harpreet Kaur", "T").includes("a proposal for Harpreet Kaur") && !ol("interested", "H", "T").includes("<business>"));
+  console.log("ok - fit line and interested note");
+  console.log(`\n${passed + 1} Falkan sales tests passed`);
+});
