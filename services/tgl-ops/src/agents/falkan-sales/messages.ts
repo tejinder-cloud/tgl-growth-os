@@ -19,7 +19,7 @@ export interface Nudge { token: string; business: string; contact?: string | nul
 export interface Pipeline { calls_tomorrow: number; calls_upcoming: number; awaiting_outcome: number; proposals_waiting: number; proposal_drafts: number; won_this_month: number }
 
 export const OUTCOMES = [
-  { id: "interested", label: "Interested", note: "Proposal next. Ask in chat: \"proposal for <business>\" with your call notes." },
+  { id: "interested", label: "Interested", note: "Proposal next. Ask in chat for \"a proposal for {name}\" and add your call notes." },
   { id: "needs_time", label: "Needs time", note: "Tell me the follow-up date and what they are waiting for." },
   { id: "not_fit", label: "Not a fit", note: "Closed. Tell me the reason in one line so the Prospect Scout learns from it." },
   { id: "signed", label: "Signed", note: "Next: the Finance agent raises the advance and onboarding starts." },
@@ -83,6 +83,29 @@ export function unknowns(ctx: SalesContext | null | undefined): { missing: strin
   return { missing: miss.map((n) => n.key), questions: questions.slice(0, 3) };
 }
 
+const shortDate = (d?: string | null) => {
+  const x = d ? new Date(String(d).length <= 10 ? String(d) + "T00:00:00Z" : String(d)) : null;
+  return x && !isNaN(x.getTime()) ? x.toLocaleDateString("en-IN", { day: "numeric", month: "short", timeZone: "UTC" }) : esc(d, 12);
+};
+
+/** A plain read of fit from what they told us: the likely plan by ad budget, and anything that rules them out. Never a price. */
+export function fitLine(ctx: SalesContext | null | undefined): string {
+  const all: Record<string, unknown> = { ...(ctx?.roadmap?.inputs || {}), ...(ctx?.lead?.answers || {}) };
+  const find = (re: RegExp) => Object.entries(all).find(([k, v]) => re.test(k) && v != null && String(v).trim() !== "")?.[1];
+  const budget = String(find(/budget/i) ?? "").toLowerCase();
+  const kind = String(find(/(type_of_business|business_type|industry|offer|sell)/i) ?? ctx?.roadmap?.industry ?? ctx?.prospect?.kind ?? "").toLowerCase();
+  const flags: string[] = [];
+  if (/\b(agency|marketing|advertis|digital media|lead gen)/.test(kind)) flags.push("looks like a marketing or lead generation business: likely a competitor or reseller, not a buyer");
+  let plan = "budget not known";
+  if (budget) {
+    if (/not yet|no budget|^0|none|under ?₹? ?(10|15|20|25)[, ]?0{3}|below|less than/.test(budget)) { plan = "ad budget below the core plan's range"; flags.push("small budget: the plan would have to start with one offer in one area"); }
+    else if (/(above|more than|over) ?₹? ?1[.,]5|1[.,]5 ?(l|lakh)? ?(to|-) ?4|4 ?(l|lakh)|crore/.test(budget)) plan = /above ?₹? ?4|more than ?₹? ?4|crore/.test(budget) ? "ad budget above the higher plan: your call on scope" : "likely the higher plan (ad budget above ₹1.5 lakh)";
+    else plan = "likely the core plan (ad budget up to ₹1.5 lakh)";
+  }
+  if (ctx?.lead?.band === "junk") flags.push("scored junk by the lead scorer");
+  return `*Fit:* ${plan}${flags.length ? `. Watch: ${flags.join("; ")}.` : "."}`;
+}
+
 function businessOf(b: BriefBooking): string {
   const a = (b.context?.lead?.answers || {}) as Record<string, unknown>;
   return String(a.business_name || a.company_name || b.context?.roadmap?.business || b.context?.prospect?.page || "").trim();
@@ -111,9 +134,10 @@ export function renderBrief(b: BriefBooking): string {
   if (ctx.roadmap?.token) lines.push(`*Their roadmap:* https://falkanmedia.com/roadmap?id=${esc(ctx.roadmap.token, 40)}`);
   if (ctx.prospect) {
     const p = ctx.prospect;
-    lines.push(`*Their ads:* ${p.active_ads ?? "?"} live in Meta's Ad Library${p.newest_ad ? `, newest from ${esc(p.newest_ad, 12)}` : ""}${p.ask ? `; ads ask people to ${esc(p.ask, 80)}` : ""}${p.checked_at ? ` (checked ${esc(String(p.checked_at).slice(0, 10), 12)})` : ""}${p.ad_link ? ` · ${esc(p.ad_link, 200)}` : ""}`);
+    lines.push(`*Their ads:* ${p.active_ads ?? "?"} live in Meta's Ad Library${p.newest_ad ? `, newest from ${shortDate(p.newest_ad)}` : ""}${p.ask ? `; ads ask people to ${esc(p.ask, 80)}` : ""}${p.checked_at ? ` (checked ${shortDate(String(p.checked_at).slice(0, 10))})` : ""}${p.ad_link ? ` · ${esc(p.ad_link, 200)}` : ""}`);
     if (p.opening) lines.push(`*What we noticed:* ${esc(p.opening, 240)}`);
   }
+  lines.push(fitLine(ctx));
   if (b.notes) lines.push(`*Booking notes:* ${esc(b.notes, 300)}`);
   const u = unknowns(ctx);
   if (u.missing.length) lines.push(`*Not known yet:* ${u.missing.join(", ")}`);
@@ -149,7 +173,7 @@ export function outcomeLine(o: OutcomeId, name: string | null | undefined, by: s
     const link = waDraftLink(phone, noShowText(name));
     return `${head}\nSend this from your WhatsApp now: ${link ?? "no usable phone number on the booking"}\n> ${esc(noShowText(name), 400)}\nIf they do not rebook, a second draft comes here in two days.`;
   }
-  return `${head}\n${OUTCOMES.find((x) => x.id === o)!.note}`;
+  return `${head}\n${OUTCOMES.find((x) => x.id === o)!.note.replace("{name}", esc(name || "this prospect", 80))}`;
 }
 
 export function renderNoShowSecond(n: { name?: string | null; phone?: string | null }): string {
