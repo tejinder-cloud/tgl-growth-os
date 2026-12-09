@@ -9,6 +9,7 @@
 // GET /pipeline/live                Overview: the journey, needs you, problems, today's activity, money (?part=main: the refreshing part)
 // GET /pipeline/outreach            sent, next in line, waiting for WhatsApp, paused (?part=main)
 // GET /pipeline/build               the build tracker (?part=main)
+// GET /pipeline/hq                  HQ: links to every dashboard, app and build board
 import { Router, type Request, type Response } from "express";
 import { configIssues, exchangeCode, loadGoogleBookingConfig, makeState, verifyState } from "../agents/booking/google.js";
 import { allowedEmails, boardAuthUrl, BOARD_CALLBACK_PATH, cookieValue, makeSession, readSession, sessionSecret, SESSION_COOKIE, SESSION_DAYS } from "../agents/pipeline/auth.js";
@@ -144,6 +145,20 @@ pipelineRouter.get("/build", async (req: Request, res: Response) => {
   });
   const now = new Date();
   res.status(200).type("html").send(part ? renderBuildMain(view, now) : renderBuildPage(view, email, now));
+});
+
+// HQ: links to every dashboard, app and build board, with each build's progress (9 Dec 2026). A build source that
+// fails or is slow (5 s limit) shows as "could not be read"; the page itself always loads.
+pipelineRouter.get("/hq", async (req: Request, res: Response) => {
+  noStore(res);
+  const email = signedIn(req);
+  if (!email) {
+    res.status(200).type("html").send(loginPage());
+    return;
+  }
+  const [{ renderHqPage }, { loadBuilds }] = await Promise.all([import("../agents/pipeline/hq-view.js"), import("../agents/pipeline/hq-builds.js")]);
+  const builds = await loadBuilds(new Date());
+  res.status(200).type("html").send(renderHqPage(email, builds));
 });
 
 pipelineRouter.get("/connect", (_req: Request, res: Response) => {
