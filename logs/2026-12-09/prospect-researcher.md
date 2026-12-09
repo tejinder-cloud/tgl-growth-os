@@ -56,3 +56,32 @@
 - **Next:** Next pair in rotation: Nagpur · real_estate.
 
 
+### Run — 09:35 IST (Nagpur · real_estate)
+- **Scheduled Pair:** Nagpur × real_estate
+- **Rubric:** v2 (qualified at 65 or above, benched from 50)
+- **Qualified Accounts:** 5 / 20
+- **Benched This Run (saved with status bench):** 7 (7 verified in the prospects table)
+- **Benched Re-score (v2, before discovery):** 0 eligible · 0 promoted · 0 still benched · 0 rejected · 0 not probed
+- **Dim 4 Probes (gemini):** 13 completed · 0 failed · 0 skipped at daily cap · 0 skipped, engine unavailable · probe spend $0.3926 USD
+- **Validator Funnel:**
+  - Raw Candidates (Places API): 20 (from 1 searches; 18 needed no separate details call)
+  - Live DNS Passed: 17 (Failed: 3)
+  - Playbook C Disqualified (Enterprise Chains): 0
+  - Place Details Enriched: 2 (Failed: 0)
+  - Email Verified via Hunter: 0
+  - Published Business Email (own website): 10
+  - Places Phone Verified (Owner-Run <50 staff only): 4
+  - Contact Unverified / Dropped: 3
+  - Fit Score >= 65: 5 (Sub-cutoff: 9, of which benched: 7, Not probed: 0)
+  - Write Gate Validated: 5 (Rejected: 0)
+- **Places API Daily Quota:** 23 / 95 calls
+- **Estimated Run Cost:** $0.0201 USD
+- **Review Card:** Not posted (Slack dispatch unavailable or skipped)
+
+#### Standup Contribution (18:00 IST):
+- **Did:** Sourced and qualified 5 accounts for Door AEO in Nagpur (real_estate) with avg fit score 69.0 (Shortfall of 15 accounts: 20 candidates discovered via Places, 17 DNS alive, 0 disqualified by Playbook C, 2 Place Details enriched, 0 email verified via Hunter, 4 owner phones, 5 scored >= 65, 7 benched); Places API quota: 23/95 calls; Dim 4 probes: 13 ($0.3926).
+- **Blocked:** None.
+- **Need from the Architect:** Architect review on the daily approval card in #revenue.
+- **Next:** Next pair in rotation: Mumbai · hospitals.
+
+
