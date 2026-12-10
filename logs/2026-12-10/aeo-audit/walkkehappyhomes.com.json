@@ -1,0 +1,1185 @@
+{
+  "brand": {
+    "name": "Walkke Happy Homes",
+    "primaryDomain": "walkkehappyhomes.com",
+    "domains": [
+      "walkkehappyhomes.com"
+    ],
+    "variants": [
+      "Walkke Happy Homes",
+      "walkkehappyhomes"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-12-10T05:30:01.946Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "Abhijit Realtors": 3,
+      "Concrete Developers": 3,
+      "Kukreja Infrastructure": 9,
+      "Rachana Construction Co": 5,
+      "Sandeep Dwellers Pvt. Ltd": 4,
+      "R Sandesh Group": 3,
+      "Jayanti Nagri": 1,
+      "Mahalaxmi Realities": 3,
+      "Godrej Properties": 6,
+      "Mahindra Lifespaces": 6,
+      "Nanik Group": 4,
+      "Leverage Group": 2,
+      "Pankaj Constructions": 1,
+      "Tata Realty": 2,
+      "Mauli Infra": 1,
+      "New City Estates": 1,
+      "Shanti National Infra": 1,
+      "Anand Real Estate": 1,
+      "Prime Properties": 1,
+      "Radha Madhav Developers": 1
+    },
+    "citationDomains": {
+      "ghar.tv": 8,
+      "nagpurtoday.in": 4,
+      "kinfra.in": 3,
+      "kotak.bank.in": 2,
+      "housing.com": 6,
+      "magicbricks.com": 4,
+      "nanikgroup.co": 2,
+      "saidhambuilders.com": 4,
+      "geosquare.in": 4,
+      "metrorealities.com": 1,
+      "siddhivinayakinfra.in": 2,
+      "srhousefirms.com": 1,
+      "aurumproptech.in": 3,
+      "realestateindia.com": 5,
+      "credainagpur.org": 1,
+      "missionsinfra.com": 4,
+      "odoo.com": 2,
+      "squareyards.com": 2,
+      "99acres.com": 3,
+      "indianyellowpages.com": 1,
+      "kesarlands.com": 1,
+      "ogdial.com": 1,
+      "reddit.com": 1,
+      "justdial.com": 3,
+      "maulidevelopers.com": 1,
+      "privaraproperties.com": 1,
+      "concretedevelopers.com": 1,
+      "rerainspector.com": 1,
+      "jswonehomes.com": 1,
+      "bhumeshrealtors.com": 1,
+      "tribuneindia.com": 1
+    },
+    "totalCostUsd": 0.2857,
+    "totalCostInr": 26.48
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "Kukreja Infrastructure",
+    "winningCompetitorCount": 9,
+    "topCitationGap": "ghar.tv",
+    "formattedText": "Walkke Happy Homes was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name Walkke Happy Homes in any of the 5 questions. Kukreja Infrastructure was named most often instead, in 9 of 15 answers. The questions where Walkke Happy Homes did worst: \"Best real estate developer in Nagpur\" (0 of 3 assistants named Walkke Happy Homes); \"Top real estate developer near me in Nagpur\" (0 of 3 assistants named Walkke Happy Homes)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best real estate developer in Nagpur",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There’s no official “best” developer in Nagpur, but Kukreja Infrastructure is named the best overall in one 2026 ranking, while..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top real estate developer near me in Nagpur",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you want one starting point, Kukreja Infrastructure is ranked first in one 2026 Nagpur builder list. Other established local..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which real estate developer in Nagpur has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you mean a property developer/builder , Kukreja Infrastructure is the strongest overall pick in the available 2026 ranking:..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a real estate developer cost in Nagpur and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you mean hiring a developer to build or sell a property , there isn’t one standard fee in Nagpur. Listings commonly quote 1–..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which real estate developer in Nagpur should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you want one local name to start with, Rachana Construction is a reasonable shortlist candidate: recent Nagpur builder guide..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best real estate developer in Nagpur",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one objectively “best” developer in Nagpur—rankings vary, and a good builder can still have a problematic project. **For a residential flat, I’d start by comparing Sandeep Dwellers (SDPL), Rachana Construction, Abhijit Realtors, and Concrete Developers.** One recent delivery-track-record ranking puts SDPL first, while another names Kukreja Infrastructure as its overall pick—so treat rankings as a starting point, not proof. ([ghar.tv](https://www.ghar.tv/intelligence/top-15-nagpur-real-estate-developers-delivery-track-record-2026/artgi1281?utm_source=openai))\n\nBefore booking, check the **specific project’s MahaRERA registration, completion/possession status, approvals, and any complaints**, and visit a completed project by the same developer. Which are you looking for—a **flat, plot, or commercial property**—and in what area or budget?",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Abhijit Realtors",
+          "Concrete Developers",
+          "Kukreja Infrastructure"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "ghar.tv",
+          "url": "https://www.ghar.tv/intelligence/top-15-nagpur-real-estate-developers-delivery-track-record-2026/artgi1281?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021629
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best real estate developer in Nagpur",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "While there is no single \"best\" real estate developer for every buyer, several builders in Nagpur have earned top reputations for construction quality, legal compliance, and timely delivery. \n\nThe choice depends on whether you are looking for **central city luxury**, **integrated townships near MIHAN/Wardha Road**, or **gated plotted schemes**.\n\n---\n\n### **Top Established Real Estate Developers in Nagpur**\n\n#### **1. Rachana Construction Co.**\n* **Reputation:** One of the most trusted and oldest legacy developers in Central India.\n* **Strengths:** High build quality, prime locations in central Nagpur (Dharampeth, Ramdaspeth, Sadar, Mankapur), and transparent documentation.\n* **Best for:** Premium and high-end residential apartments in established neighborhoods.\n\n#### **2. Kukreja Infrastructure**\n* **Reputation:** A prominent brand known for large-scale, premium residential and commercial developments.\n* **Strengths:** Contemporary architecture, lifestyle amenities, and prominent high-rise towers across Nagpur (e.g., Kukreja Paris City).\n* **Best for:** Modern multi-story apartments and luxury residential living.\n\n#### **3. Sandeep Dwellers Pvt. Ltd. (SDPL)**\n* **Reputation:** Active since 1987, SDPL is widely respected for ethical practices and consistent delivery.\n* **Strengths:** Broad portfolio spanning budget-friendly homes to premium projects (SDPL Greens, SDPL Aashray, SDPL Paradise), along with transparent customer dealings.\n* **Best for:** Middle-income to upper-middle-income families seeking reliable long-term value.\n\n#### **4. R Sandesh Group (Sandesh Infrastructure)**\n* **Reputation:** A major player in horizontal developments, large residential complexes, and integrated townships.\n* **Strengths:** Flagship township projects (such as *Sandesh City* near Jamtha/Wardha Road) featuring complete social infrastructure, clubhouses, and open spaces.\n* **Best for:** Integrated township living and residential plots in the emerging southern corridor.\n\n#### **5. Abhijit Realtors (Jayanti Nagri Series)**\n* **Reputation:** Built a strong name through the widespread success of the **Jayanti Nagri** series (Jayanti Nagri I to VII).\n* **Strengths:** Dominant footprint around the Besa–Manish Nagar belt and Wardha Road, known for gated multi-tower complexes with family-friendly amenities.\n* **Best for:** 2 & 3 BHK apartment buyers looking for established community living near the airport/Wardha Road.\n\n#### **6. Mahalaxmi Realities / Mahalaxmi Group**\n* **Reputation:** A market leader in plotted layouts and suburban land development.\n* **Strengths:** Developed numerous *Mahalaxmi Nagar* schemes, offering RL (Regularized Land) plots with clear titles and road infrastructure.\n* **Best for:** Investors and individuals looking to purchase sanctioned plots to build independent homes.\n\n---\n\n### **Prominent National Developers in Nagpur**\nFor buyers who prefer nationwide corporate brands:\n* **Godrej Properties:** Entered Nagpur with large plotted and lifestyle developments (e.g., Godrej Orchard Estate near Besa/Ghoti).\n* **Mahindra Lifespaces:** Known for *Mahindra Bloomdale* in the MIHAN Special Economic Zone, offering green-certified villas, row houses, and apartments.\n\n---\n\n### **Which One Should You Choose?**\n\n| Buyer Goal | Recommended Developers |\n| :--- | :--- |\n| **City Centre Luxury (Ramdaspeth, Dharampeth, Civil Lines)** | Rachana Construction, Nanik Group, Kukreja Infrastructure |\n| **Townships & Gated Communities (Wardha Rd / MIHAN / Besa)** | R Sandesh Group, Abhijit Realtors (Jayanti Nagri), Mahindra Lifespaces |\n| **Mid-Segment & Value Apartments** | SDPL, Leverage Group |\n| **Plotted Layouts & Land Investment** | Mahalaxmi Realities, Godrej Properties |\n\n*Tip: Always verify the **MahaRERA registration number**, ensure approvals from **NIT (Nagpur Improvement Trust)** or **NMRDA (Nagpur Metropolitan Region Development Authority)**, and confirm water/utility clearances before finalizing a property.*",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Rachana Construction Co",
+          "Kukreja Infrastructure",
+          "Sandeep Dwellers Pvt. Ltd",
+          "R Sandesh Group",
+          "Jayanti Nagri",
+          "Abhijit Realtors",
+          "Mahalaxmi Realities",
+          "Godrej Properties",
+          "Mahindra Lifespaces",
+          "Nanik Group",
+          "Leverage Group"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "nagpurtoday.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "kinfra.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "kotak.bank.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "housing.com",
+          "url": null,
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "magicbricks.com",
+          "url": null,
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nanikgroup.co",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "saidhambuilders.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.035171
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best real estate developer in Nagpur",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There’s no official “best” developer in Nagpur, but **Kukreja Infrastructure** is named the best overall in one 2026 ranking, while **Rachana Construction** stands out for its long local track record and broad project portfolio.[1][8]\n\nOther established names include **Sandeep Dwellers** and **Pankaj Constructions**; for national-brand projects, consider **Godrej Properties** or **Tata Realty**.[7][8]\n\nBefore choosing, compare the specific project—not just the builder: verify its MahaRERA registration, approvals, possession history, construction quality, and buyer feedback.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Kukreja Infrastructure",
+          "Pankaj Constructions",
+          "Godrej Properties",
+          "Tata Realty"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "geosquare.in",
+          "url": "https://www.geosquare.in/top-10-real-estate-developers-in-nagpur-2026-best-builders-ranked-42855-news.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "metrorealities.com",
+          "url": "https://metrorealities.com/about-metrorealities/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "metrorealities.com",
+          "url": "https://www.metrorealities.com/about-metrorealities/yogesh-gangwani.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "siddhivinayakinfra.in",
+          "url": "https://siddhivinayakinfra.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "srhousefirms.com",
+          "url": "https://srhousefirms.com/nagpur-real-estate-market-trends-2026/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "kinfra.in",
+          "url": "https://www.kinfra.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "magicbricks.com",
+          "url": "https://www.magicbricks.com/builders-in-nagpur",
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aurumproptech.in",
+          "url": "https://www.aurumproptech.in/pulse/blog/top-builders-in-nagpur-2026",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ghar.tv",
+          "url": "https://www.ghar.tv/blog/top-real-estate-developers-in-nagpur-2025-listed-by-ghartv-2025-and-beyond/artid2881",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/agents-brokers-in-nagpur.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00186
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top real estate developer near me in Nagpur",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "If you’re looking for a **reputable builder in Nagpur**, these are good names to start comparing: **Sandeep Dwellers (SDPL), Abhijit Realtors, Concrete Developers, Rachana Construction, Nirman Infrastructures, Nanik Group, and Kukreja Infrastructure**. A 2026 third-party ranking places them among Nagpur developers with established delivery records, but it isn’t an official endorsement or guarantee of a particular project. ([ghar.tv](https://www.ghar.tv/intelligence/top-15-nagpur-real-estate-developers-delivery-track-record-2026/artgi1281?utm_source=openai))\n\n**My practical advice:** shortlist by the *specific project and location*—not just the developer’s name. Before paying, verify that project’s MahaRERA registration and disclosures, visit a completed project, and speak with current residents. CREDAI Nagpur Metro is another useful place to check local builder association information. ([credainagpur.org](https://credainagpur.org/?utm_source=openai))\n\nAre you looking for a **flat, plot, or villa**, and what’s your budget or preferred area in Nagpur?",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Abhijit Realtors",
+          "Concrete Developers",
+          "Nanik Group",
+          "Kukreja Infrastructure"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "ghar.tv",
+          "url": "https://www.ghar.tv/intelligence/top-15-nagpur-real-estate-developers-delivery-track-record-2026/artgi1281?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "credainagpur.org",
+          "url": "https://credainagpur.org/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011588
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top real estate developer near me in Nagpur",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Nagpur’s real estate market features a mix of established local builders with decades of track record, alongside prominent national developers. \n\nThe top and most trusted real estate developers in Nagpur include:\n\n---\n\n### **1. Top Local & Regional Developers**\n\n* **Sandeep Dwellers Pvt. Ltd. (SDPL)**\n  * **Reputation:** One of Nagpur’s oldest and most respected builders, known for timely delivery, transparent documentation, and quality construction.\n  * **Focus:** Residential apartments, mid-segment housing, and integrated commercial complexes.\n  * **Key Areas:** Dharampeth, Sadar, Mankapur, and Wardha Road.\n\n* **Rachana Construction Co.**\n  * **Reputation:** A household name in Nagpur’s premium and mid-range housing sectors with several decades in the market.\n  * **Focus:** Modern residential gated communities and luxury apartments.\n  * **Key Areas:** Dhantoli, Ravi Nagar, Zingabai Takli, and Besa.\n\n* **R Sandesh Group (Sandesh Infrastructure)**\n  * **Reputation:** Known for large-scale residential townships, modern high-rises, and affordable luxury developments.\n  * **Focus:** 2/3 BHK apartments, row houses, and plotted layouts.\n  * **Key Areas:** Wardha Road, Besa, and Somalwada.\n\n* **Mahalaxmi Group / Mahalaxmi Realities**\n  * **Reputation:** Major player known for extensive residential townships and plotted land developments.\n  * **Focus:** Large-scale plotted layouts, farmhouses, and gated villa communities.\n  * **Key Areas:** Jamtha, MIHAN vicinity, and Hingna Road.\n\n* **Mauli Infra**\n  * **Reputation:** Widely recognized for legal, sanctioned plotted developments (NMRDA-approved) and townships.\n  * **Focus:** Residential plots and independent villa projects (famous for the *Mauli Nagar* series).\n  * **Key Areas:** Besa-Pipla, Wardha Road corridor, Umred Road.\n\n* **Leverage Group**\n  * **Reputation:** High-end residential and modern commercial developer.\n  * **Focus:** Modern architectural multi-story apartments and retail spaces.\n  * **Key Areas:** Ramdaspeth, Koradi Road, and Manish Nagar.\n\n* **Pyramid Group & Nanik Group**\n  * **Reputation:** Well known for luxury residential high-rises, boutique apartments, and premium commercial projects.\n  * **Key Areas:** Civil Lines, Central Avenue, and Shankar Nagar.\n\n---\n\n### **2. Top National Developers with Strong Nagpur Presence**\n\n* **Mahindra Lifespaces**\n  * **Known For:** *Mahindra Bloomdale* in MIHAN — one of the city's largest planned integrated townships (villas, row houses, apartments) with expansive green spaces.\n* **Godrej Properties**\n  * **Known For:** Plotted township projects (such as *Godrej Orchard Estate* on Besa-Ghoti / Umred Road) bringing corporate governance and master-planned layouts.\n\n---\n\n### **3. Choosing by Location (Hotspots in Nagpur)**\n* **Wardha Road / MIHAN / Jamtha:** Best for long-term appreciation, IT professionals, and township living (Mahindra, Mahalaxmi, R Sandesh).\n* **Besa / Pipla / Manish Nagar:** The most popular residential corridor for young families and ready connectivity to the metro and airport.\n* **Dharampeth / Ramdaspeth / Civil Lines:** Central, upscale locations; best suited for luxury boutique flats and commercial investments.\n\n---\n\n### **Quick Checklist Before Booking:**\n1. **MahaRERA Registration:** Verify project registration and check the litigation history on the [MahaRERA Portal](https://maharera.mahaonline.gov.in/).\n2. **Approvals:** Ensure the layout has complete **NMC** (Nagpur Municipal Corporation) or **NMRDA** (Nagpur Metropolitan Region Development Authority) sanction, alongside RL (Release Letter) if buying a plot.\n3. **Bank Approvals:** Top builders have pre-approved home loan ties with major lenders (SBI, HDFC, ICICI, etc.), which indicates clean legal clearance.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Sandeep Dwellers Pvt. Ltd",
+          "Rachana Construction Co",
+          "R Sandesh Group",
+          "Mahalaxmi Realities",
+          "Mauli Infra",
+          "Leverage Group",
+          "Nanik Group",
+          "Mahindra Lifespaces",
+          "Godrej Properties"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "missionsinfra.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "odoo.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "housing.com",
+          "url": null,
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "kotak.bank.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.0339
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top real estate developer near me in Nagpur",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you want one starting point, **Kukreja Infrastructure** is ranked first in one 2026 Nagpur builder list. Other established local options include **Rachana Construction**, **Sandeep Dwellers (SDPL)** and **R Sandesh Group**.[1][5]\n\n“Near me” depends on your Nagpur locality and what you’re looking for—such as a flat, plot, or commercial property. Share your area and budget for a more tailored shortlist. Before paying, verify the specific project’s MahaRERA registration, approvals, title, and possession history; rankings alone aren’t a guarantee.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Kukreja Infrastructure",
+          "R Sandesh Group"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "geosquare.in",
+          "url": "https://www.geosquare.in/top-10-real-estate-developers-in-nagpur-2026-best-builders-ranked-42855-news.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "housing.com",
+          "url": "https://housing.com/builders/nagpur_maharashtra-P6z375sjom227el1u",
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "squareyards.com",
+          "url": "https://www.squareyards.com/nagpur-real-estate",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "99acres.com",
+          "url": "https://www.99acres.com/builders-in-nagpur-bffid",
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aurumproptech.in",
+          "url": "https://www.aurumproptech.in/pulse/blog/top-builders-in-nagpur-2026",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/agents-brokers-in-nagpur.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "indianyellowpages.com",
+          "url": "https://www.indianyellowpages.com/nagpur/real-estate-developer.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ghar.tv",
+          "url": "https://www.ghar.tv/blog/top-real-estate-developers-in-nagpur-2025-listed-by-ghartv-2025-and-beyond/artid2881",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "housing.com",
+          "url": "https://housing.com/builders/nagpur-P26o5gscuk3cjtl53",
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "magicbricks.com",
+          "url": "https://www.magicbricks.com/builders-in-nagpur",
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00188
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which real estate developer in Nagpur has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "**Short answer:** I wouldn’t call any Nagpur developer the clear winner on both reviews and delivery. **If I had to pick based on evidence of delivery at scale, Kesar Lands is the strongest lead I found**—but that conclusion relies partly on the company’s own reporting, not an independent customer-satisfaction audit. Its FY2025–26 report says its Kesar Gateway project near Kamptee was completed 28 months ahead of schedule. ([kesarlands.com](https://kesarlands.com/wp-content/uploads/2026/09/Intimation-of-AGM-Notice-and-Annual-Report-FY-2025-26.pdf?utm_source=openai#page=19))\n\nFor customer ratings, an online directory lists **New City Estates** at 4.8/5 from 1,907 ratings and **Shanti National Infra** at 4.8/5 from 686. Those are useful leads, not proof of construction quality or timely handover; directory categories can also blur developers and real-estate agencies. ([ogdial.com](https://www.ogdial.com/nagpur/builders-and-developers?utm_source=openai)) A separate delivery-focused ranking discusses developers including **Kukreja Infrastructure** and **R Sandesh**, but it’s still a third-party ranking rather than an official, audited comparison. ([ghar.tv](https://www.ghar.tv/intelligence/top-15-nagpur-real-estate-developers-delivery-track-record-2026/artgi1281?utm_source=openai))\n\n**My practical take:** shortlist Kesar Lands for its reported delivery record, then compare it with developers offering completed projects similar to the property you want. Before paying, check the **specific project’s** RERA registration and status, visit a completed project, and speak with residents about handover, construction defects, and promised amenities. If you tell me whether you’re buying a **flat or plot**, your budget, and preferred area, I can narrow the shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "New City Estates",
+          "Shanti National Infra",
+          "Kukreja Infrastructure"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "kesarlands.com",
+          "url": "https://kesarlands.com/wp-content/uploads/2026/09/Intimation-of-AGM-Notice-and-Annual-Report-FY-2025-26.pdf?utm_source=openai#page=19",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ogdial.com",
+          "url": "https://www.ogdial.com/nagpur/builders-and-developers?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ghar.tv",
+          "url": "https://www.ghar.tv/intelligence/top-15-nagpur-real-estate-developers-delivery-track-record-2026/artgi1281?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.022026
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which real estate developer in Nagpur has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "When evaluating real estate developers in Nagpur based on **customer reviews, track record of delivery, and construction quality**, the market is divided into trusted legacy local builders and established national players. \n\nSeveral developers stand out with the highest ratings and proven execution:\n\n---\n\n### 1. Rachana Construction Co. (Best for Trust & Build Quality)\n* **Reputation:** Widely regarded by locals as one of Nagpur’s most dependable legacy builders.\n* **Strengths:** \n  * Renowned for **clear legal titles, structural durability, and high construction standards**.\n  * Concentrates primarily on established, premium residential neighborhoods (such as Dharampeth, Ramdaspeth, and Civil Lines).\n  * Consistently praised in customer reviews for transparency and delivering what is promised without hidden surprises.\n\n### 2. SDPL (Shyam Developers & Promoters Ltd.) (Best for Customer Service & Transparency)\n* **Reputation:** One of the most customer-centric developers in Central India, spanning both mid-segment and affordable housing (e.g., SDPL Greens, SDPL Classic, SDPL Aashray).\n* **Strengths:**\n  * Exceptional track record of **on-time completion and clear RERA compliance**.\n  * Highly rated for post-handover society maintenance and transparent paperwork.\n  * Very popular among first-time homebuyers and salaried professionals seeking clean, hassle-free transactions.\n\n### 3. Concrete Developers (Best for Large-Scale Residential Results)\n* **Reputation:** The group behind the iconic **Jayanti Nagari** township series (Phases 1 through 7) around Besa and Manish Nagar.\n* **Strengths:**\n  * Has delivered homes to thousands of families, creating self-sustained mini-townships with functional amenities.\n  * Strong execution engine; their projects generally maintain very high resale and rental liquidity.\n\n### 4. Kukreja Infrastructure (Best for Modern Architecture & Premium Housing)\n* **Reputation:** A major player shaping Nagpur’s modern high-rise skyline.\n* **Strengths:**\n  * Known for expansive luxury offerings, high-end facade design, and prime lifestyle amenities.\n  * Notable projects across prime commercial and residential pockets in Nagpur. Homebuyers often praise the finish, lift quality, and clubhouse infrastructures.\n\n### 5. National Brands: Mahindra Lifespaces & Godrej Properties (Best for Corporate Governance & Township Living)\nIf you prefer a corporate developer with pan-India standards:\n* **Mahindra Lifespaces (Mahindra Bloomdale, MIHAN):** Known for sprawling green developments, well-managed community living, and rigorous environmental certifications.\n* **Godrej Properties (Godrej Anandam, Ganeshpeth):** Delivers luxury high-rise residential towers near the city center, featuring hotel-style amenities and modern design.\n\n---\n\n### Which One Should You Choose?\n* **For prime central city locations with minimal risk:** **Rachana Construction Co.** is traditionally the top recommendation.\n* **For modern amenities, value-for-money, and verified delivery:** **SDPL** or **Concrete Developers (Jayanti Nagari)**.\n* **For resort-style living or investment near the IT/MIHAN hub:** **Mahindra Lifespaces**.\n\n*Always verify the MahaRERA registration number of the specific project, ensure the project has obtained its Occupancy Certificate (OC) if ready-to-move, and visit a previous project by the developer to inspect how well the construction has aged.*",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Rachana Construction Co",
+          "Concrete Developers",
+          "Kukreja Infrastructure",
+          "Godrej Properties",
+          "Mahindra Lifespaces"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "nagpurtoday.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "saidhambuilders.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "missionsinfra.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "reddit.com",
+          "url": null,
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "saidhambuilders.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.034986
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which real estate developer in Nagpur has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you mean a **property developer/builder**, **Kukreja Infrastructure** is the strongest overall pick in the available 2026 ranking: it is named “Best Overall Builder,” with the ranking citing delivery record, construction quality, buyer trust, reputation, and project portfolio.[2]\n\nThat’s a shortlist, not a definitive proof of “best”: the ranking doesn’t provide comparable project-by-project review scores, and directory ratings often mix developers with brokers. **Rachana Construction** is another candidate if you value a legacy track record; it is named both “Best Legacy Builder” and “Most Trusted Real Estate Brand” in that ranking.[2]\n\nBefore committing, compare reviews for the **specific project**, check its MahaRERA registration and completion details, and speak with residents of completed developments.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Kukreja Infrastructure"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Nagpur/Real-Estate-Agents/nct-10192623",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "geosquare.in",
+          "url": "https://www.geosquare.in/top-10-real-estate-developers-in-nagpur-2026-best-builders-ranked-42855-news.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "maulidevelopers.com",
+          "url": "https://www.maulidevelopers.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "privaraproperties.com",
+          "url": "https://www.privaraproperties.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Nagpur/Estate-Agents-For-Residential-Plots/nct-11398568",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "siddhivinayakinfra.in",
+          "url": "https://siddhivinayakinfra.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Nagpur/Estate-Agents-For-Commercial-Spaces/nct-11176490",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/agents-brokers-in-nagpur.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "concretedevelopers.com",
+          "url": "https://concretedevelopers.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/property-consultants-in-nagpur.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00213
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a real estate developer cost in Nagpur and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "If you mean **buying a flat or plot from a builder**, Nagpur’s listed apartment prices average about **₹5,567 per sq. ft.**, but vary widely by locality and project. For a rough illustration, 900–1,100 sq. ft. at that rate comes to about **₹50–61 lakh**—before parking, taxes, registration and other charges. Treat this only as a ballpark: listings may use different area measurements, and a project can be much cheaper or more expensive than the city average. ([housing.com](https://housing.com/price-trends/property-rates-for-buy-in-nagpur_maharashtra-P6z375sjom227el1u?utm_source=openai))\n\n**Which developer is worth considering?** I wouldn’t pick a builder by name alone; the **specific project and its record** matter more. A third-party tracker of Nagpur RERA projects shows delivery records worth checking for developers including **Rachana Construction, Nanis Buildcon, Rai Udyog and Sandeep Dwellers**. That isn’t an official ranking or a guarantee about any current project. ([rerainspector.com](https://www.rerainspector.com/localities/nagpur/nagpur-urban?utm_source=openai))\n\nBefore booking, check the project’s **MahaRERA registration and current status**, promised possession date, title and approvals; visit a completed project by the same developer and speak with residents. Also get a written, itemized quote for the full cost—not just the advertised price.\n\nIf you meant **hiring a developer to build on your land**, rather than buying from one, say so—the arrangement and cost are different. If you share your **budget, preferred area, and whether you want a flat or plot**, I can narrow this down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "housing.com",
+          "url": "https://housing.com/price-trends/property-rates-for-buy-in-nagpur_maharashtra-P6z375sjom227el1u?utm_source=openai",
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "rerainspector.com",
+          "url": "https://www.rerainspector.com/localities/nagpur/nagpur-urban?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021776
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a real estate developer cost in Nagpur and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "The cost of a real estate developer in Nagpur depends on whether you want to **hire a turnkey developer/contractor to build on your own land**, **buy a newly developed property**, or **enter a joint development venture**.\n\n---\n\n### 1. How Much Does a Developer Cost in Nagpur?\n\n#### Scenario A: Hiring a Developer/Contractor to Build on Your Plot (Turnkey Basis)\nIf you own a plot and are hiring a developer/contractor for design, materials, and end-to-end construction, the rates in Nagpur are charged **per square foot of built-up area**:\n* **Basic / Economy Quality:** **₹1,450 – ₹1,750 per sq. ft.** (Standard bricks/blocks, basic vitrified tiles, standard electrical/sanitary fittings).\n* **Standard / Premium Quality:** **₹1,800 – ₹2,300 per sq. ft.** (Branded cement/steel, premium tiles, UPVC windows, branded bathware like Jaquar/Hindware).\n* **Luxury / Custom Bungalow:** **₹2,400 – ₹3,500+ per sq. ft.** (Italian marble, high-end woodwork, structural glass, smart home automation).\n\n#### Scenario B: Buying an Apartment/Home from a Developer\nIf you are asking about the cost to purchase a unit from a developer in Nagpur:\n* **Affordable / Emerging Hubs (Besa, Pipla, Shankarpur, outer Wardha Road):** **₹3,200 – ₹4,800 per sq. ft.** (A 2 BHK typically costs ₹35L – ₹55L).\n* **Mid-to-High Segment (MIHAN, Somalwada, Manish Nagar, Pratap Nagar):** **₹4,800 – ₹7,000 per sq. ft.** (A 2/3 BHK costs ₹55L – ₹95L).\n* **Prime / Luxury Locations (Civil Lines, Dharampeth, Ramdaspeth, Dhantoli):** **₹7,500 – ₹12,000+ per sq. ft.** (A 3/4 BHK costs ₹1.2 Cr – ₹3+ Cr).\n\n#### Scenario C: Joint Venture / Development Management (For Landowners)\nIf you own a large parcel of land and want a developer to construct and market the project:\n* **Revenue/Area Share:** Typically **50:50 to 60:40** (in favor of either party depending on land location and who pays for development approvals).\n* **DM Fee Model:** Established corporate developers charge an upfront **Development Management (DM) fee of 10%–15%** of the gross revenue to plan, brand, build, and sell the project.\n\n---\n\n### 2. Which Real Estate Developers in Nagpur Are \"Worth It\"?\n\nA developer is considered \"worth it\" if they have clear land titles, strict adherence to **MahaRERA**, timely delivery, and good construction quality. Nagpur's most reputable developers include:\n\n#### 1. Best for Reliability & Established Track Record: **Sandeep Dwellers Pvt. Ltd. (SDPL)**\n* **Why it’s worth it:** One of the most trusted mid-to-premium developers in Nagpur. Known for consistent handover timelines, zero compromise on structural quality, and strong resale value across their projects in Somalwada, Byramji Town, and Wardha Road.\n\n#### 2. Best for Prime City Center Locations: **Rachana Construction Co.**\n* **Why it’s worth it:** A legacy brand in Nagpur real estate. If you want prime residential addresses (Dharampeth, Ramdaspeth, Civil Lines), Rachana projects carry high social status, clear legal paperwork, and robust architectural standards.\n\n#### 3. Best for Integrated Townships & Corporate Governance: **Mahindra Lifespaces**\n* **Why it’s worth it:** Developers of *Bloomdale* near MIHAN. Being a national corporate entity, they offer green-certified construction, planned township infrastructure (clubhouses, wide roads, sports complexes), and transparent corporate contracts.\n\n#### 4. Best for Large-Scale Modern Amenities: **Kukreja Infrastructures / Shiv Kailasa**\n* **Why it’s worth it:** Ideal for buyers looking for modern high-rises and community living near the Wardha Road/MIHAN IT corridor. They provide extensive amenities (pools, multi-tier security, clubhouses) at competitive price points.\n\n#### 5. Best for Plotted Developments & Gated Communities: **Godrej Properties**\n* **Why it’s worth it:** Godrej has entered Nagpur focusing on plotted enclave developments (e.g., Besa/Ghoti corridors). If you prefer buying a legally secure, infrastructure-ready plot inside a gated layout with brand-backed maintenance, they are a prime pick.\n\n---\n\n### How to Decide Which One to Pick:\n1. **Always Verify MahaRERA:** Search the developer and the specific project on the **MahaRERA portal** to check for encumbrances, litigation, or history of delivery delays.\n2. **Delivery Track Record:** Developers who survived the 2018–2022 slowdown without halting construction (like SDPL and Rachana) are generally the safest bets.\n3. **If Constructing on Your Own Land:** Insist on an itemized **Bill of Quantities (BOQ)** rather than a generic per-sq.-ft. lump sum, and link your payments to construction milestones (e.g., foundation, plinth, slab casting, brickwork, finishing).",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Sandeep Dwellers Pvt. Ltd",
+          "Rachana Construction Co",
+          "Mahindra Lifespaces",
+          "Godrej Properties"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "jswonehomes.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ghar.tv",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nagpurtoday.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "saidhambuilders.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.036866
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a real estate developer cost in Nagpur and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you mean **hiring a developer to build or sell a property**, there isn’t one standard fee in Nagpur. Listings commonly quote **1–5% commission per property sold**; the actual amount depends on the deal and should be agreed in writing.[1] If you mean an **estate agent**, local listings describe fees as negotiable and service-dependent, with some sale commissions around **1–2%**.[7]\n\nThere’s no reliable basis here to name one developer as “best.” As a starting point, **Anand Real Estate** is listed as RERA-registered with 11 years’ experience, while **Prime Properties** is listed as RERA-registered with completed Nagpur projects—but these directory details and ratings are not a substitute for checking a specific project.[3][5]\n\nBefore paying, verify the project and promoter on **MahaRERA**, check title and approvals with an independent property lawyer, visit completed projects, and compare the written fee and payment terms. Which developer is worth it depends on whether you want a flat, plot, commercial property, or construction services—and your budget and preferred area.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Anand Real Estate",
+          "Prime Properties"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/builders-developers-in-nagpur.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/builders-developers-in-narendra-nagar-nagpur.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/builders-developers-in-chatrapati-nagar-nagpur.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/builders-developers-in-gajanan-nagar-nagpur.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/builders-developers-in-abhyankar-nagar-nagpur.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "missionsinfra.com",
+          "url": "https://missionsinfra.com/builders-in-nagpur/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Nagpur/Real-Estate-Agents/nct-10192623",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/builders-developers-in-mankapur-nagpur.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/builders-developers-in-anant-nagar-nagpur.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/builders-developers-in-koradi-road-nagpur.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00193
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which real estate developer in Nagpur should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "I wouldn’t trust a developer based on the name alone—**judge the specific project**. As a starting shortlist to investigate, **R Sandesh, OSBPL, Nanik, and Kukreja** appear in local listings as developers with multiple Nagpur projects, but that’s **not an endorsement or a guarantee**. ([ghar.tv](https://www.ghar.tv/intelligence/top-15-nagpur-real-estate-developers-delivery-track-record-2026/artgi1281?utm_source=openai))\n\nBefore paying a booking amount, check the project’s **MahaRERA registration and current status**, promised completion date and any extensions, and visit a completed project by the same developer. For a ready home, ask for the **Occupancy Certificate**; for a plot, verify the approved layout and relevant release/approval documents. Have an independent property lawyer check the title and agreement.\n\nTell me the **project names, locality, and whether you want a flat or plot**, and I can help compare them.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "ghar.tv",
+          "url": "https://www.ghar.tv/intelligence/top-15-nagpur-real-estate-developers-delivery-track-record-2026/artgi1281?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021697
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which real estate developer in Nagpur should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "When evaluating real estate developers in Nagpur, trustworthiness comes down to **legal compliance (MahaRERA approval), track record of timely delivery, construction quality, and clear land titles**. \n\nNagpur’s market features two main groups of reliable developers: **national corporate developers** and **long-standing local builders**. \n\n---\n\n### 1. Top National Developers (Highest Corporate Governance)\nIf your priority is institutional backing, strict corporate governance, and minimal risk of structural abandonment:\n\n* **Mahindra Lifespaces:** Known for large-scale, sustainable township development (such as *Bloomdale* in MIHAN). They adhere strictly to timelines and bring corporate standards to project maintenance.\n* **Godrej Properties:** Operates major residential projects (such as *Godrej Anandam* near Model Mills/Ganeshpeth and plotted schemes on the outskirts). They offer high brand trust, though usually at a market premium.\n* **Tata Realty / Infrastructure:** Delivered landmark projects like *Capitol Heights*. They are well-regarded for engineering quality and clear paperwork.\n\n---\n\n### 2. Established Local Legacy Builders (Decades of Nagpur Track Record)\nIf you want developers with strong local roots, prime central locations, and proven delivery history across Nagpur:\n\n* **Rachana Construction Co.:** One of the oldest and most respected builders in Nagpur. They have delivered dozens of residential complexes across areas like Civil Lines, Hazari Pahad, and Dharampeth, with a solid reputation for civil engineering quality and clean title records.\n* **Sandeep Dwellers Pvt. Ltd. (SDPL):** Widely recognized for mid-segment and upper-middle-class housing. SDPL is regarded as one of the most transparent builders locally regarding payment schedules, possession commitments, and after-sales maintenance.\n* **Kukreja Infrastructure:** A dominant name in Nagpur’s luxury and township segment (e.g., *Paris City*, *Kukreja Suncity*). They specialize in amenity-heavy developments and commercial properties.\n* **Nanik Group:** Well established for premium residential towers and commercial spaces across prime localities (such as Byramji Town and Sadar).\n\n---\n\n### 3. For Plotted Developments & Outskirts (Besa, Pipla, Wardha Road, Jamtha)\nIf you are buying **residential plots or township villas**, exercise extra caution regarding land titles:\n\n* Developers like **Radha Madhav Developers (Vrindavan City)** and **Mahalaxmi Realities** have large, established township footprints.\n* For plots, verify if the firm specializes in **NMRDA-sanctioned RL (Release Letter)** layouts. Avoid unapproved agricultural land promises.\n\n---\n\n### 4. Non-Negotiable Due Diligence Checklist Before Signing\nEven with a reputable developer, complete these project-level checks:\n\n1. **Check MahaRERA Registration:** Search the project on the [MahaRERA portal](https://maharera.mahaonline.gov.in/). Check the declared completion deadline (which often differs from what sales reps verbally promise) and check if there are any consumer complaints filed against that specific phase.\n2. **NMC vs. NMRDA Jurisdiction:** Confirm who sanctions the building plans. Projects within municipal limits need **Nagpur Municipal Corporation (NMC)** sanction, while peripheral areas (Besa, Pipla, Jamtha, Hingna) fall under **NMRDA**. Ensure the building plan sanction letter and Commencment Certificate (CC) are in place.\n3. **APF (Approved Project Financial) Numbers:** Check if major nationalized banks (SBI, Bank of Baroda) and private lenders (HDFC/ICICI) have approved the project for home loans. Nationalized banks conduct stringent title-search reports before approving a project.\n4. **Occupancy Certificate (OC):** If buying a ready-to-move-in apartment, do not take possession or make final payment without a valid **Completion/Occupancy Certificate** issued by the civic authority.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Mahindra Lifespaces",
+          "Godrej Properties",
+          "Tata Realty",
+          "Rachana Construction Co",
+          "Sandeep Dwellers Pvt. Ltd",
+          "Kukreja Infrastructure",
+          "Nanik Group",
+          "Mahalaxmi Realities",
+          "Radha Madhav Developers"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "odoo.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "magicbricks.com",
+          "url": null,
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "saidhambuilders.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bhumeshrealtors.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "housing.com",
+          "url": null,
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nagpurtoday.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "housing.com",
+          "url": null,
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "magicbricks.com",
+          "url": null,
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "99acres.com",
+          "url": null,
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nanikgroup.co",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "missionsinfra.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.035966
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which real estate developer in Nagpur should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you want one local name to start with, **Rachana Construction** is a reasonable shortlist candidate: recent Nagpur builder guides describe it as an established developer with a long local track record. **Sandeep Dwellers (SDPL)** is another established option; for a national developer, compare project-specific offerings from Godrej or Mahindra Lifespaces.[1][2]\n\nBut don’t trust a developer based on rankings or brand alone—those are not guarantees about a particular project. Before paying, check the exact project and promoter on **MahaRERA**, confirm approvals and land title with an independent property lawyer, visit completed projects, and speak with residents about handover delays and construction quality.[2] For plots, also verify the layout approval and whether the relevant utilities and access roads are actually in place.\n\nIf you share the project name, location, and whether you’re buying a flat or plot, I can help assess what to verify.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Mahindra Lifespaces"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "geosquare.in",
+          "url": "https://www.geosquare.in/top-10-real-estate-developers-in-nagpur-2026-best-builders-ranked-42855-news.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aurumproptech.in",
+          "url": "https://www.aurumproptech.in/pulse/blog/top-builders-in-nagpur-2026",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "kinfra.in",
+          "url": "https://www.kinfra.in/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ghar.tv",
+          "url": "https://www.ghar.tv/blog/top-real-estate-developers-in-nagpur-2025-listed-by-ghartv-2025-and-beyond/artid2881",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "housing.com",
+          "url": "https://housing.com/buy-projects-by-princelands-developers-bid-25157504-Ad9erqc580n54do1wu3lq2l9cc",
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "squareyards.com",
+          "url": "https://www.squareyards.com/nagpur-real-estate",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tribuneindia.com",
+          "url": "https://www.tribuneindia.com/news/business/sdpl-transforming-nagpurs-real-estate-market-with-landmark-residential-projectsbuilding-homes-building-trust/",
+          "channelType": "news",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Nagpur/Real-Estate-Agents/nct-10192623/page-2",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "99acres.com",
+          "url": "https://www.99acres.com/builders-in-nagpur-bffid",
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Nagpur/Real-Estate-Agents/nct-10192623",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00226
+    }
+  ]
+}
