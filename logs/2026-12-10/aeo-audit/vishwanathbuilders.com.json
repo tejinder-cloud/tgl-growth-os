@@ -1,0 +1,1022 @@
+{
+  "brand": {
+    "name": "Vishwanath Builders",
+    "primaryDomain": "vishwanathbuilders.com",
+    "domains": [
+      "vishwanathbuilders.com"
+    ],
+    "variants": [
+      "Vishwanath Builders",
+      "vishwanathbuilders"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-12-10T05:37:57.840Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "Adani Realty": 11,
+      "Goyal & Co": 12,
+      "Godrej Properties": 5,
+      "Godrej Garden City": 5,
+      "HN Safal / bSafal": 2,
+      "Shivalik Group": 8,
+      "Bakeri Group": 7,
+      "Arvind SmartSpaces": 5,
+      "Savvy Group": 4,
+      "Adani Shantigram": 2,
+      "Shilp Group": 2,
+      "Ganesh Housing": 3,
+      "Sun Builders Group": 3,
+      "Shilp Aaron": 1,
+      "Pacifica Companies": 1,
+      "Gala Group": 3
+    },
+    "citationDomains": {
+      "richproperty.in": 3,
+      "realestatechecker.in": 3,
+      "ahmedabadinteriordesigner.in": 1,
+      "aurumproptech.in": 4,
+      "gujaratipedia.com": 2,
+      "clutch.co": 2,
+      "premiumplaces.in": 2,
+      "sankalpproperty.com": 2,
+      "ozoneindiagroup.com": 1,
+      "housing.com": 2,
+      "anyrorgujarat.org.in": 2,
+      "gujaratestate.com": 4,
+      "homenesto.com": 4,
+      "rerascore.in": 3,
+      "tljproperty.in": 1,
+      "proptiger.com": 2,
+      "revenuebase.ai": 1,
+      "crisil.com": 1,
+      "reddit.com": 3,
+      "mouthshut.com": 1,
+      "magicbricks.com": 1,
+      "squaremind.in": 1,
+      "resmanagement.in": 1,
+      "realestateindia.com": 2,
+      "justdial.com": 2,
+      "rivirtual.in": 1,
+      "im.proptiger.com": 1,
+      "assets.credai.app": 1,
+      "ratnaakar.com": 1,
+      "terranexxus.com": 1,
+      "ganeshhousing.com": 1,
+      "gujrera.gujarat.gov.in": 1,
+      "bhavano.com": 1,
+      "bankbazaar.com": 1
+    },
+    "totalCostUsd": 0.1735,
+    "totalCostInr": 16.08
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "Goyal & Co",
+    "winningCompetitorCount": 12,
+    "topCitationGap": "aurumproptech.in",
+    "formattedText": "Vishwanath Builders was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name Vishwanath Builders in any of the 5 questions. Goyal & Co was named most often instead, in 12 of 15 answers. The questions where Vishwanath Builders did worst: \"Best real estate developer in Ahmedabad\" (0 of 3 assistants named Vishwanath Builders); \"Top real estate developer near me in Ahmedabad\" (0 of 3 assistants named Vishwanath Builders)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best real estate developer in Ahmedabad",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There’s no single official “best” developer in Ahmedabad—it depends on your budget, location, and whether you want a home, plot..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top real estate developer near me in Ahmedabad",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If you want one established name to start with, Adani Realty has a large Ahmedabad presence, including the Shantigram township...."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which real estate developer in Ahmedabad has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t a single clearly established “best” developer—rankings vary depending on whether you prioritize review volume, star..."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a real estate developer cost in Ahmedabad and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "If by “cost” you mean buying a home from a developer , there’s no single Ahmedabad-wide price: it depends on locality, size, pr..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which real estate developer in Ahmedabad should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one developer anyone can safely trust for every project. Adani Realty, Goyal & Co., Shivalik Group, HN Safal, and B..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best real estate developer in Ahmedabad",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There’s no official “best” developer ranking, but **Adani Realty** is a strong all-round starting point—particularly for large-scale communities such as Shantigram. One recent ranking based on Gujarat RERA filings placed Adani first by registered project scale, with Shivalik and Shilp also among its leading names; that measures filings, not build quality or buyer satisfaction. ([richproperty.in](https://richproperty.in/best-builders-in-ahmedabad?utm_source=openai))\n\nFor a home, I’d also compare **Shivalik, Goyal & Co., HN Safal, and Bakeri** based on the specific project and neighborhood. Before booking, verify that project’s Gujarat RERA registration, title, construction status, possession date, and delivery record—don’t rely on the builder’s name alone.\n\nIf you share your **budget, preferred area, and whether you’re buying to live or invest**, I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Adani Realty",
+          "Goyal & Co"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "richproperty.in",
+          "url": "https://richproperty.in/best-builders-in-ahmedabad?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021521
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best real estate developer in Ahmedabad",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Ahmedabad’s real estate market features several reputable developers known for timely delivery, construction quality, and architectural design. Because the “best” developer depends on whether you are looking for integrated townships, high-end luxury apartments, plotted villas, or commercial spaces, here is a breakdown of the top real estate developers in Ahmedabad by category:\n\n---\n\n### 1. The Heavyweights (Mega Townships & Large Communities)\n* **Adani Realty**\n  * **Reputation:** One of the most prominent brands headquartered in Ahmedabad. Known for master-planned township living with comprehensive lifestyle amenities.\n  * **Notable Projects:** *Shantigram Township* (Water Lily, The Meadows, Aster, North Park Villas) located off the SG Highway.\n  * **Best For:** Self-sustaining township living, premium apartments, and ultra-luxury golf villas.\n* **Godrej Properties**\n  * **Reputation:** A national developer known for modern master plans, green certifications, and structured corporate governance.\n  * **Notable Projects:** *Godrej Garden City* (SG Highway), Godrej Celeste, Godrej Green Glades.\n  * **Best For:** Mid-to-high segment family residences within self-contained community townships.\n\n---\n\n### 2. Premium Luxury & Modern High-Rises\n* **HN Safal / bSafal**\n  * **Reputation:** One of Ahmedabad’s most respected and premium development brands. They have shaped the skyline along SG Highway, Bodakdev, and Sindhu Bhavan Road.\n  * **Notable Projects:** *Safal Profitaire*, *Mondeal Heights*, *Mondeal Square*, *Paarijat Eclat*, *Sky City*.\n  * **Best For:** Ultra-luxury apartments, high-end bungalows, and Grade-A commercial office spaces.\n* **Shivalik Group**\n  * **Reputation:** Known for contemporary architecture and pioneering green/sustainable construction in Gujarat.\n  * **Notable Projects:** *Shivalik Edge*, *Shivalik Shilp*, *Shivalik Platinum*, *Shivalik Parkview*.\n  * **Best For:** Prime commercial hubs (especially around SG Highway and Sindhu Bhavan Road) and upscale sustainable residential high-rises.\n* **Sun Builders**\n  * **Reputation:** Known for aesthetic design, high build quality, and timely execution in premium micro-markets.\n  * **Notable Projects:** *Sun Solace*, *Sun Prima*, *Sun Atmosphere*.\n  * **Best For:** Boutique luxury apartments and serene, low-density residences.\n\n---\n\n### 3. Established Heritage & Reliability\n* **Goyal & Co. (Goyal & Haryana)**\n  * **Reputation:** Founded in 1971, Goyal & Co. is one of the city's oldest and most trusted builders, known for transparent dealings and solid structural quality.\n  * **Notable Projects:** *Riviera* series (Riviera Antilia, Riviera Blues), *Titanium* series (Titanium City Centre, Titanium Heights).\n  * **Best For:** Prime residential apartments in Western Ahmedabad and proven commercial developments.\n* **Bakeri Group**\n  * **Reputation:** Pioneers of planned urban housing in Ahmedabad dating back to 1959. \n  * **Notable Projects:** *Sanskardham*, *Serenity Pastures*, *Bakeri City*.\n  * **Best For:** Reliable mid-segment housing, quiet plotted developments, and nature-centric retreats.\n\n---\n\n### 4. Villa Townships & High-End Plotted Communities\n* **Arvind SmartSpaces** (Part of the Lalbhai Group / Arvind Ltd.)\n  * **Reputation:** Rapidly growing with a focus on spacious, design-led, horizontal developments, golf communities, and weekend retreats.\n  * **Notable Projects:** *Arvind Uplands*, *Arvind Beyond Five*, *Arvind Citadel*.\n  * **Best For:** Luxury lifestyle villas, plotted layouts, and golf-living communities.\n* **Savvy Group**\n  * **Reputation:** Pioneers in bringing IGBC green-building concepts to Ahmedabad; also have significant footprints in GIFT City.\n  * **Notable Projects:** *Savvy Swaraaj* (Sports living township), *Savvy Strata*.\n  * **Best For:** Sports-themed community living and smart investments in/around GIFT City.\n\n---\n\n### Summary Recommendation:\n* **For integrated township living:** Look at **Adani Shantigram** or **Godrej Garden City**.\n* **For luxury residences in prime areas (Bodakdev, Ambli, Sindhu Bhavan):** Look at **HN Safal / bSafal** or **Goyal & Co.**\n* **For commercial office spaces:** **Shivalik** and **bSafal** lead the market.\n* **For villas and plotted layouts:** **Arvind SmartSpaces** is the top choice.\n\n*(Note: Always verify the specific project’s **GujRERA** registration, title clear documentation, and completion timelines before booking.)*",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Adani Realty",
+          "Godrej Properties",
+          "Godrej Garden City",
+          "HN Safal / bSafal",
+          "Shivalik Group",
+          "Goyal & Co",
+          "Bakeri Group",
+          "Arvind SmartSpaces",
+          "Savvy Group",
+          "Adani Shantigram"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.006287
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best real estate developer in Ahmedabad",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There’s no single official “best” developer in Ahmedabad—it depends on your budget, location, and whether you want a home, plot, or commercial property.[3][4]\n\n**Adani Realty** is a strong starting point for large-scale projects: a 2026 ranking based on Gujarat RERA filings placed it first by registered project scale, while noting that the ranking does not measure construction quality or delivery performance.[1] Other established names to compare include **Goyal & Co., Shivalik Group, HN Safal, Bakeri Group, and Sun Builders**.[3][4]\n\nBefore booking, check the **specific project** on Gujarat RERA, confirm approvals and possession dates, and review the agreement and recent buyer feedback. A developer’s reputation can vary across projects.[1][3]",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Adani Realty",
+          "Goyal & Co",
+          "Shivalik Group",
+          "Bakeri Group"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "richproperty.in",
+          "url": "https://richproperty.in/best-builders-in-ahmedabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestatechecker.in",
+          "url": "https://www.realestatechecker.in/city/ahmedabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ahmedabadinteriordesigner.in",
+          "url": "https://ahmedabadinteriordesigner.in/top-builders-in-ahmedabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aurumproptech.in",
+          "url": "https://www.aurumproptech.in/pulse/blog/top-10-real-estate-companies-ahmedabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gujaratipedia.com",
+          "url": "https://gujaratipedia.com/ahmedabad/builders/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "clutch.co",
+          "url": "https://clutch.co/profile/ganesh-housing",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "premiumplaces.in",
+          "url": "https://premiumplaces.in/ahmedabad/builders",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "sankalpproperty.com",
+          "url": "https://sankalpproperty.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ozoneindiagroup.com",
+          "url": "https://www.ozoneindiagroup.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "housing.com",
+          "url": "https://housing.com/builders/ahmedabad_district_gujarat-P3h3irykvqoozkvyj",
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00183
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top real estate developer near me in Ahmedabad",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one official “best” developer ranking for Ahmedabad—“top” depends on whether you want a flat, villa, plot, or commercial property, and which part of the city. A reasonable **shortlist to start comparing** includes **Adani Realty, Goyal & Co., Shivalik Group, HN Safal, Bakeri Group, Savvy Group, Shilp Group, and Ganesh Housing**; these names recur in recent Ahmedabad developer lists, but that alone isn’t a quality guarantee. ([anyrorgujarat.org.in](https://anyrorgujarat.org.in/blog/top-builders-ahmedabad-how-to-evaluate?utm_source=openai))\n\nBefore booking, check the **specific project** on Gujarat RERA: registration and completion dates, construction updates, and any complaints or extensions. A developer’s reputation can vary by project.\n\nTell me your **preferred area** (for example, SG Highway, Gota, Bopal, Shela, or South Ahmedabad), **budget**, and whether you want a **flat, villa, or plot**, and I can narrow the options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Adani Realty",
+          "Goyal & Co",
+          "Shivalik Group",
+          "Bakeri Group",
+          "Savvy Group",
+          "Shilp Group",
+          "Ganesh Housing"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "anyrorgujarat.org.in",
+          "url": "https://anyrorgujarat.org.in/blog/top-builders-ahmedabad-how-to-evaluate?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021568
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top real estate developer near me in Ahmedabad",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Ahmedabad’s real estate market has expanded significantly over the past decade, driven by infrastructure projects, industrial growth, and the proximity to GIFT City. \n\nThe top, most reputable real estate developers in Ahmedabad are detailed below, categorized by their track record, build quality, and major project presence:\n\n---\n\n### **1. Adani Realty**\n* **Overview:** One of India’s most prominent corporate developers, recognized for massive integrated townships and luxury high-rises.\n* **Specialty:** Integrated townships, ultra-luxury residential, and premium commercial hubs.\n* **Key Projects:** \n  * *Shantigram Township* (SG Highway) – spans over 600 acres (projects like *The Meadows, Waterlily, Aster, Bel Air*).\n  * *Adani Ten BKC / Amogha*.\n* **Prime Areas:** SG Highway, Vaishnodevi Circle, Jagatpur.\n\n---\n\n### **2. Godrej Properties**\n* **Overview:** A pan-India brand with a strong foothold in Ahmedabad, known for green building certifications, clear title governance, and structured amenities.\n* **Specialty:** Large-scale residential communities, affordable luxury, and modern township concepts.\n* **Key Projects:**\n  * *Godrej Garden City* (Jagatpur / SG Highway) – sprawling township including *Celeste, Green Glades, and Vananta*.\n* **Prime Areas:** Jagatpur, Chandkheda, SG Highway.\n\n---\n\n### **3. Goyal & Co. (in collaboration with Haryana Group)**\n* **Overview:** Founded in 1971, Goyal & Co. is one of Ahmedabad’s oldest and most respected local developers, known for timely delivery and solid construction quality.\n* **Specialty:** Mid-to-high-end residential apartments and grade-A commercial complexes.\n* **Key Projects:**\n  * *Orchid Series* (*Orchid Whitefield, Orchid Harmony, Orchid Sky, Orchid Greenfield*).\n  * *Titanium Series* commercial complexes (e.g., Titanium City Centre, Titanium Heights).\n* **Prime Areas:** Prahlad Nagar, South Bopal, Shela, Makarba.\n\n---\n\n### **4. Shivalik Group**\n* **Overview:** A pioneer in sustainable development in Gujarat, Shivalik is renowned for platinum/gold-rated green buildings and premium corporate architecture.\n* **Specialty:** High-street retail, Grade-A corporate offices, and luxury residences.\n* **Key Projects:**\n  * *Shivalik Curv, Shivalik Shilp, Shivalik Edge, Shivalik Avenue*.\n* **Prime Areas:** Ambli-Bopal Road, SG Highway, Panjrapole, IIM Road.\n\n---\n\n### **5. Sun Builders Group**\n* **Overview:** A long-standing developer with a strong reputation for customer trust, practical layouts, and high structural standards in Western Ahmedabad.\n* **Specialty:** Residential towers, premium villaments, and neighborhood commercial spaces.\n* **Key Projects:**\n  * *Sun South Park, Sun South Ray, Sun South Winds, Sun Atmosphere*.\n* **Prime Areas:** South Bopal, Shela, Bodakdev, Bopal.\n\n---\n\n### **6. Arvind SmartSpaces (Lalbhai Group)**\n* **Overview:** The real estate wing of the Arvind Group, bringing corporate governance, contemporary architecture, and lifestyle golf/nature communities.\n* **Specialty:** Golf townships, weekend home developments, and premium apartments.\n* **Key Projects:**\n  * *Arvind Uplands* (Nasmed), *Arvind Forreste*, *Arvind Megacity*, *Arvind Aavishkaar*.\n* **Prime Areas:** Sanand-Kalol road, Naroda, Western suburbs.\n\n---\n\n### **7. Savvy Group**\n* **Overview:** Widely recognized for developing state-of-the-art corporate and commercial hubs, including sports-centric residential living.\n* **Specialty:** Smart township living, sports communities, and high-tech commercial towers (including SEZ & GIFT City projects).\n* **Key Projects:**\n  * *Savvy Swaraaj* (Sports Township, Jagatpur), *Savvy Strata*, *Prathna*.\n* **Prime Areas:** Jagatpur, SG Highway, GIFT City corridor.\n\n---\n\n### **8. Bakeri Group**\n* **Overview:** Dating back to 1959, Bakeri is one of the original shapers of modern Ahmedabad's skyline and introduced early organized residential colonies.\n* **Specialty:** Affordable-to-mid segment housing and iconic commercial offices (the \"Sakar\" series).\n* **Key Projects:**\n  * *Bakeri City (Vejalpur), Serenity Pastures, Sivanta, Sakar commercial series*.\n* **Prime Areas:** Vejalpur, Prahlad Nagar, Makarba, Sanand Road.\n\n---\n\n### **Key Real Estate Hubs to Explore in Ahmedabad**\n* **Luxury & High-End Living:** Ambli–Bopal Road, Bodakdev, Sindhu Bhavan Road (SBR).\n* **Emerging Residential & Family Communities:** Shela, South Bopal, Gota, Chandkheda, Jagatpur.\n* **Fast-Appreciating Investment Corridors:** Vaishnodevi Circle, SG Highway (towards Gandhinagar), and the GIFT City / Airport corridor.\n\n### **Buyer Checklist:**\n1. **Verify GujRERA:** Always verify the project's RERA registration number and approved delivery timelines on the [GujRERA Portal](https://gujrera.gujarat.gov.in/).\n2. **Title Verification:** While top developers generally offer clear titles, ensure legal clearance for agricultural-to-non-agricultural (NA) land conversions.\n3. **Delivery Track Record:** Review the builder's past handover history regarding clubhouses, amenities, and maintenance handovers to society bodies.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Adani Realty",
+          "Godrej Properties",
+          "Godrej Garden City",
+          "Goyal & Co",
+          "Shivalik Group",
+          "Sun Builders Group",
+          "Arvind SmartSpaces",
+          "Savvy Group",
+          "Bakeri Group"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.007889
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top real estate developer near me in Ahmedabad",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If you want one established name to start with, **Adani Realty** has a large Ahmedabad presence, including the Shantigram township. Other well-known local options include **Goyal & Co., Shivalik Group, HN Safal, Bakeri Group, and Ganesh Housing**.[3][4]\n\n“Best” depends on your budget, property type, and preferred area. Before booking, verify the specific project’s **GujRERA registration**, possession timeline, and complaint history; a developer’s overall reputation doesn’t guarantee every project is equally suitable.[1][6]\n\nShare your **area, budget, and whether you want a flat, plot, or commercial property**, and I can narrow the options down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Adani Realty",
+          "Goyal & Co",
+          "Shivalik Group",
+          "Bakeri Group",
+          "Ganesh Housing"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "realestatechecker.in",
+          "url": "https://www.realestatechecker.in/city/ahmedabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gujaratestate.com",
+          "url": "https://gujaratestate.com/guides/top-real-estate-builders-in-ahmedabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aurumproptech.in",
+          "url": "https://www.aurumproptech.in/pulse/blog/top-10-real-estate-companies-ahmedabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "homenesto.com",
+          "url": "https://homenesto.com/blog/top-real-estate-builders-in-ahmedabad-2026-list-of-trusted-developers/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "housing.com",
+          "url": "https://housing.com/builders/ahmedabad_gujarat-P4hkd3fsj8fd9kanb",
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "rerascore.in",
+          "url": "https://rerascore.in/gujarat/ahmedabad/top-builders",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "tljproperty.in",
+          "url": "https://tljproperty.in/developers.php",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aurumproptech.in",
+          "url": "https://www.aurumproptech.in/pulse/blog/builders-in-gujarat-trusted-construction-experts",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "proptiger.com",
+          "url": "https://www.proptiger.com/ahmedabad/all-builders",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "revenuebase.ai",
+          "url": "https://revenuebase.ai/companies/real-estate-developers/india/ahmedabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00183
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which real estate developer in Ahmedabad has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "**There isn’t a reliable, apples-to-apples “best developer” ranking for Ahmedabad**—online ratings often belong to a particular project or office, not the developer’s entire portfolio.\n\nIf you mean **strong public-review footprint**, the available listings show:\n- **Shilp Aaron:** 4.3/5 from about 900 reviews\n- **Pacifica Companies:** 4.5/5 from about 599 reviews\n- **Sun Builders Group:** 4.3/5 from about 486 reviews ([gujaratestate.com](https://gujaratestate.com/?utm_source=openai))\n\nSo, **Shilp Aaron stands out for review volume**, while **Pacifica has the higher rating among those three**. Treat those as signals, not a verdict: the data is listing-based, and ratings don’t prove timely delivery or build quality.\n\nFor a more track-record-focused indicator, a CRISIL assessment rated **A. Shridhar Infracon’s execution ability “Very Good”**; however, that assessment is several years old, so it should not be treated as a current guarantee. ([crisil.com](https://www.crisil.com/content/dam/crisil/our-businesses/crest/national-developer-rating/Grading%20Update_A%20Shridhar%20Infracon%20LLP_pdf.pdf?utm_source=openai#page=3))\n\n**My practical recommendation:** compare the *specific projects* you’re considering, then speak with residents of the developer’s already-occupied buildings about handover, defects, maintenance, and after-sales service. If you share your **budget, preferred area, and whether you want a home or commercial property**, I can narrow this to a more useful shortlist.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Shilp Aaron",
+          "Pacifica Companies",
+          "Sun Builders Group"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "gujaratestate.com",
+          "url": "https://gujaratestate.com/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "crisil.com",
+          "url": "https://www.crisil.com/content/dam/crisil/our-businesses/crest/national-developer-rating/Grading%20Update_A%20Shridhar%20Infracon%20LLP_pdf.pdf?utm_source=openai#page=3",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021892
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which real estate developer in Ahmedabad has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "While no single developer completely dominates every segment (luxury, commercial, township, affordable), a small group of developers in Ahmedabad consistently earns the highest marks for **construction quality, timely handover, transparent legal documentation, and customer reviews**:\n\n---\n\n### 1. The Undisputed Market Leaders (Overall Best Track Record)\n\n#### **Goyal & Co. (often with Hariyana Group)**\n* **Reputation:** Operating since 1971, Goyal & Co. is widely regarded by local buyers and brokers as one of the safest and most reliable developers in Gujarat. \n* **Key Results:** They essentially shaped the SG Highway and Prahlad Nagar corporate skyline through their landmark **\"Titanium\"** series (Titanium City Centre, Titanium Heights, Titanium Square).\n* **Why the reviews are high:** Exceptional structural build quality, crystal-clear legal titles, zero frivolous litigation, and high resale/rental yields.\n\n#### **HN Safal / bSafal Group**\n* **Reputation:** Alongside Goyal & Co., Safal is considered premier tier for commercial campuses and luxury residential properties.\n* **Key Results:** Premium office hubs and upscale residential projects (such as Safal Parisar, Mondeal Heights, and corporate business parks across SG Highway).\n* **Why the reviews are high:** Aesthetic architectural design, prompt handovers, and elite property management post-delivery.\n\n---\n\n### 2. Best for Integrated Townships & Scale\n\n#### **Adani Realty**\n* **Reputation:** Backed by the Adani Group, they manage some of the largest master-planned developments in Western India.\n* **Key Results:** **Shantigram** (a 600+ acre township on SG Highway featuring a golf course, sports academies, and multiple residential tiers like The Meadows, Water Lily, and Paarijat).\n* **Why the reviews are high:** Comprehensive social infrastructure within gated communities (schools, hospitals, clubs). Highly rated for self-contained community living.\n\n#### **Godrej Properties**\n* **Reputation:** A national tier-1 developer with heavy institutional governance and ESG focus.\n* **Key Results:** **Godrej Garden City** in Jagatpur / SG Highway.\n* **Why the reviews are high:** High transparency, organized corporate buying process, and green-certified construction. \n\n---\n\n### 3. Best for Consistent Residential Quality & Handover\n\n#### **Sun Builders Group**\n* **Reputation:** One of the most disciplined residential developers in Ahmedabad, boasting very high ratings on local review boards for owner satisfaction.\n* **Key Results:** The *Sun South* ecosystem (Sun South Park, Sun South Stream, Sun Sky Park) in South Bopal and surrounding growth corridors.\n* **Why the reviews are high:** Noted for completing projects without corner-cutting on internal materials (piping, elevators, plastering) and smooth transfers to resident welfare associations (RWAs).\n\n#### **Shivalik Group**\n* **Reputation:** A market innovator with a heavy focus on green building certifications (GRIHA / IGBC) and modern elevations.\n* **Key Results:** Numerous commercial complexes and high-end residential towers (e.g., Shivalik Curv, Shivalik Shilp).\n* **Why the reviews are high:** High customer-service orientation, tech-enabled building designs, and sustainable, energy-efficient infrastructure.\n\n---\n\n### 4. Best for Luxury & Corporate Governance\n\n* **Arvind SmartSpaces (Lalbhai Group):** Backed by the Arvind Mills conglomerate, they have very high trust ratings for low-density luxury developments (such as *Arvind Uplands* and *Arvind Citadel*), known for strict corporate compliance and peaceful community designs.\n* **Savvy Infrastructure:** A pioneer in green developments and prominent for spearheading Grade-A corporate towers in GIFT City (Gandhinagar/Ahmedabad).\n\n---\n\n### Summary Recommendation\n\n| Category | Top Pick |\n| :--- | :--- |\n| **Safest Commercial & Office Investment** | **Goyal & Co.** or **bSafal** |\n| **Best End-to-End Self-Contained Township** | **Adani Realty (Shantigram)** |\n| **Most Reliable Residential Mid-to-Luxury** | **Sun Builders** or **Shivalik Group** |\n| **Best Corporate Governance & Low-Density Living** | **Arvind SmartSpaces** |\n\n*Tip: Before booking with any developer, verify the specific project’s **GujRERA (Gujarat Real Estate Regulatory Authority)** registration number, checked progress reports, and ensure no pending litigation on that particular land survey number.*",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Goyal & Co",
+          "HN Safal / bSafal",
+          "Adani Realty",
+          "Godrej Properties",
+          "Godrej Garden City",
+          "Sun Builders Group",
+          "Shivalik Group",
+          "Arvind SmartSpaces"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "premiumplaces.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "homenesto.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "reddit.com",
+          "url": null,
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "mouthshut.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "magicbricks.com",
+          "url": null,
+          "channelType": "marketplace",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "proptiger.com",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "squaremind.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "resmanagement.in",
+          "url": null,
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.03637
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which real estate developer in Ahmedabad has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t a single clearly established “best” developer—rankings vary depending on whether you prioritize review volume, star rating, or completed-project record. **For the strongest combination of substantial review volume and a high rating, Sky City Township (HNSAFAL & Goyal & Co) is a reasonable starting point:** it has a reported 4.6/5 from 1,213 reviews. Synthesis The First also reports 4.6/5, from 1,161 reviews.[1]\n\nIf you mean the **most-reviewed** Ahmedabad development, Applewoods Township leads with 5,001 reviews, but its rating is lower at 4.3/5.[1][6] These figures are listing-level reviews, not an independent audit of construction quality or delivery performance.\n\nBefore choosing, check the specific project’s Gujarat RERA registration, possession status, and complaint history; ask residents about build quality and handover delays. A developer’s reputation can differ significantly from one project to another.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Goyal & Co"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "gujaratestate.com",
+          "url": "https://gujaratestate.com/guides/top-real-estate-builders-in-ahmedabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gujaratipedia.com",
+          "url": "https://gujaratipedia.com/ahmedabad/builders/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/agents-brokers-in-ahmedabad.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "rerascore.in",
+          "url": "https://rerascore.in/gujarat/ahmedabad/top-builders",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Ahmedabad/Property-Developers/nct-10392989",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gujaratestate.com",
+          "url": "https://gujaratestate.com/guides/builders-ranked-by-google-review-count/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "sankalpproperty.com",
+          "url": "https://sankalpproperty.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "reddit.com",
+          "url": "https://www.reddit.com/r/ahmedabad/comments/zmkkaz/whos_the_best_real_estate_developer_in_ahmedabad/j0bij04/",
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "rivirtual.in",
+          "url": "https://rivirtual.in/builder-profile/alok-developers-ahmedabad-gujarat",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "clutch.co",
+          "url": "https://clutch.co/profile/ganesh-housing",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.0021
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a real estate developer cost in Ahmedabad and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "“Developer cost” could mean **buying a home from a builder** or **hiring a company to build on land you own**. Rough Ahmedabad figures:\n\n### If you mean buying a flat\nAhmedabad asking-price estimates vary by source and locality: one market report puts the city average around **₹5,300/sq ft**, while Housing.com’s current citywide figure is about **₹7,115/sq ft**. Locality averages on Housing.com range from about **₹3,771/sq ft in Vastral** to **₹9,652 in Bodakdev** and **₹12,645 in Thaltej**. Treat these as rough comparisons—not guaranteed sale prices—and check whether the quoted area is carpet, built-up, or saleable area. ([im.proptiger.com](https://im.proptiger.com/pt-web/Insight_report_July_Sep_2026.pdf?utm_source=openai#page=9))\n\nFor illustration, **1,200 saleable sq ft at ₹6,000/sq ft is ₹72 lakh before additional charges**. Ask the builder for the full cost sheet, including parking, taxes, maintenance deposits, and other charges.\n\n### If you mean hiring a developer to build on your land\nA 2025 CREDAI/Savills benchmark estimates Ahmedabad’s **total development cost** at roughly **₹2,380/sq ft for mid-segment residential** and **₹3,050/sq ft for luxury**. That is a development-cost benchmark, **not necessarily the developer’s fee**; land, approvals, design choices, and contract scope can change your actual quote. ([assets.credai.app](https://assets.credai.app/public/knowledge_center_document/1776419588791_building-smarter-construction-cost-insights-2025.pdf?utm_source=openai#page=14))\n\n### Which developer is worth it?\nThere isn’t one best developer for all of Ahmedabad. I’d judge the **specific project** first: confirm its GujRERA registration, compare the promised completion date with progress, visit a completed project by the same developer, and have a property lawyer check the title and approvals. A large name alone doesn’t guarantee that a particular project is good value.\n\nIf you share **your budget, preferred area, and whether you’re buying or building**, I can narrow this down to realistic options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "im.proptiger.com",
+          "url": "https://im.proptiger.com/pt-web/Insight_report_July_Sep_2026.pdf?utm_source=openai#page=9",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "assets.credai.app",
+          "url": "https://assets.credai.app/public/knowledge_center_document/1776419588791_building-smarter-construction-cost-insights-2025.pdf?utm_source=openai#page=14",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011872
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a real estate developer cost in Ahmedabad and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "In Ahmedabad, the term **\"real estate developer cost\"** typically refers to one of two things:\n1. **The cost to buy a home from a developer** (buying an apartment/villa).\n2. **The cost of hiring a turnkey builder/developer** to construct a house or bungalow on your own plot.\n\nBelow is a breakdown of costs for both scenarios, followed by an analysis of the top developers in Ahmedabad that offer the best value for money.\n\n---\n\n### Part 1: How Much Does a Developer Cost in Ahmedabad?\n\n#### Scenario A: Buying Property Directly from a Developer (Rate per Sq. Ft.)\nAhmedabad’s property rates vary significantly based on micro-market and developer tier:\n\n| Segment | Typical Locations | Price Range (per sq. ft.) | Typical Unit Costs |\n| :--- | :--- | :--- | :--- |\n| **Affordable / Mid** | Gota, Chandkheda, Nikol, Narol, Vastral | ₹3,800 – ₹5,500 | **2 BHK:** ₹40L – ₹65L<br>**3 BHK:** ₹60L – ₹90L |\n| **Upper-Mid / Growth Corridors** | Shela, South Bopal, Vaishnodevi Circle, Jagatpur | ₹5,500 – ₹8,000 | **3 BHK:** ₹85L – ₹1.4 Cr<br>**4 BHK:** ₹1.4 Cr – ₹2.2 Cr |\n| **Premium / High-End** | SG Highway, Prahlad Nagar, Thaltej, Science City | ₹8,000 – ₹13,000 | **3–4 BHK:** ₹1.8 Cr – ₹3.5 Cr |\n| **Ultra-Luxury** | Ambli-Bopal Road, Sindhu Bhavan Road (SBR), Bodakdev | ₹13,000 – ₹20,000+ | **Luxury 4/5 BHK / Penthouses:** ₹4 Cr – ₹12+ Cr |\n\n---\n\n#### Scenario B: Hiring a Turnkey Developer / Builder for Custom Construction\nIf you own a plot and want to hire a developer/turnkey contractor:\n* **Standard Quality:** ₹1,600 – ₹2,000 per sq. ft. (basic vitrified tiles, standard CP fittings, standard RCC frame).\n* **Premium Quality:** ₹2,200 – ₹3,200 per sq. ft. (branded fittings like Kohler/Jaquar, Italian marble or large-format tiles, higher-grade AAC blocks/steel, modern elevation).\n* **Ultra-Luxury / Bespoke Bungalow:** ₹3,500 – ₹5,500+ per sq. ft. (smart automation, imported stones, custom facade, landscaped deck).\n\n---\n\n### Part 2: Which Developers Are Actually \"Worth It\"?\n\nA developer is \"worth it\" in Ahmedabad if they have **strong RERA compliance, timely delivery records, superior construction quality, and high resale/rental liquidity**. \n\nThe top developers generally considered the most reliable include:\n\n#### 1. bSafal (Safal Group) — *Best for High-End Quality & Prime Commercial/Residential*\n* **Reputation:** One of the most respected local developers in Gujarat, known for architectural elegance and prime locations (especially along Ambli Road and SG Highway).\n* **Why it's worth it:** Their construction quality and maintenance post-handover are among the highest in the city. Their properties appreciate well and carry significant social prestige.\n* **Best for:** Luxury homebuyers and investors with a higher budget (₹2.5 Cr+).\n\n#### 2. Goyal & Co. / Goyal & Haryana — *Best Track Record & Reliability*\n* **Reputation:** Operating since the 1970s with dozens of completed projects (popular for their *Orchid* series like Orchid Whitefield, Orchid Sky, etc.).\n* **Why it's worth it:** Extremely reliable delivery timelines, clean legal titles, and functional floor layouts that minimize wasted space. They offer great value in the mid-to-upper-mid residential space.\n* **Best for:** Middle and upper-middle-class families looking for dependable, on-time delivery.\n\n#### 3. Arvind SmartSpaces — *Best for Lifestyle & Modern Design*\n* **Reputation:** Part of the storied Lalbhai Group (Arvind Ltd). Known for design-centric, sustainable developments (e.g., Arvind Uplands, Arvind Alcove, Arvind Forreste).\n* **Why it's worth it:** Corporate governance, transparent paperwork, heavy focus on greenery, and resort-style amenities. \n* **Best for:** Weekend homes, plotted developments, and buyers who prioritize aesthetic architecture and corporate transparency.\n\n#### 4. Shivalik Group — *Best for Green Buildings & Timely Delivery*\n* **Reputation:** Known for contemporary facades, sustainable design (pioneering IGBC-rated green buildings in Ahmedabad), and strategic commercial/residential towers.\n* **Why it's worth it:** Very agile delivery, competitive pricing for the quality offered, and transparent dealing. Their commercial properties also command solid rental yields.\n* **Best for:** Tech-forward buyers wanting modern, energy-efficient apartments.\n\n#### 5. Adani Realty & Godrej Properties — *Best for Integrated Townships*\n* **Adani Shantigram:** If you prefer township living (golf course, clubhouses, self-contained schools/retail) away from central city congestion, Adani Shantigram is practically a city of its own.\n* **Godrej Garden City:** Reliable brand presence in North-West Ahmedabad catering to mid-income buyers wanting a self-sufficient ecosystem.\n* **Why it's worth it:** Scale, master-planned infrastructure, and expansive open green spaces that individual standalone plots cannot offer.\n\n---\n\n### How to Decide Which One to Pick:\n1. **If your budget is under ₹80 Lakh:** Look at **Goyal & Co.**, **Sun Builders**, or reputed regional players in Gota, Chandkheda, or South Bopal.\n2. **If your budget is ₹1 Cr – ₹2.5 Cr:** Look at mid-to-premium towers by **Shivalik**, **Arvind SmartSpaces**, or **Gala Group** in Shela, Vaishnodevi, or Science City.\n3. **If your budget is ₹3 Cr+:** Stick to **bSafal**, **Adani**, or top-tier projects on **Sindhu Bhavan Road (SBR)** and **Ambli Road** for maximum asset appreciation and luxury.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Goyal & Co",
+          "Arvind SmartSpaces",
+          "Shivalik Group",
+          "Adani Realty",
+          "Godrej Properties",
+          "Adani Shantigram",
+          "Godrej Garden City",
+          "Gala Group"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.00944
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a real estate developer cost in Ahmedabad and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "If by “cost” you mean **buying a home from a developer**, there’s no single Ahmedabad-wide price: it depends on locality, size, project, and whether it’s new or resale. As a rough market reference, Ahmedabad’s average residential price was reported at about **₹4,826 per sq. ft. in the first half of 2026**—but a citywide average can differ sharply from a specific project’s quote.[2] Ask for the **all-in price** in writing, including parking, floor-rise charges, maintenance deposits, taxes, and registration—not just the advertised rate.[2][4]\n\nIf you mean the **developer’s commission**, one directory reports a typical range of **1%–5% of the property sale price**; confirm who pays it and what service it covers before agreeing.[1]\n\n**Which one is worth it?** There isn’t a reliable universal winner from directory rankings alone. For a starting shortlist, compare established local names such as **Shivalik, Goyal & Co, Bakeri, Adani Realty, and Gala Group**—but choose by the *specific project*, your budget, and the developer’s delivery record, rather than brand alone.[4][10]\n\nBefore paying a token:\n- Check the project’s **GujRERA registration**, approvals, and stated completion date.\n- Visit older completed projects and speak with residents about handover, defects, and maintenance.\n- Compare total price per **RERA carpet area**, and get every extra charge in writing.[2][6]\n\nShare your budget, preferred area, and whether you want a flat, plot, or commercial property, and I can narrow down suitable options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Goyal & Co",
+          "Gala Group",
+          "Adani Realty"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/builders-developers-in-ahmedabad.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "ratnaakar.com",
+          "url": "https://ratnaakar.com/blogs/the-new-homebuyer-what-buyers-now-expect-from-builders-in-ahmedabad-in-2026",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/builders-developers-in-science-city-ahmedabad.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "homenesto.com",
+          "url": "https://homenesto.com/blog/top-real-estate-builders-in-ahmedabad-2026-list-of-trusted-developers/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/builders-developers-in-gandhinagar-highway-ahmedabad.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gujaratestate.com",
+          "url": "https://gujaratestate.com/guides/top-real-estate-builders-in-ahmedabad/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestateindia.com",
+          "url": "https://www.realestateindia.com/builders-developers-in-100-ft-ring-road-ahmedabad.htm",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Ahmedabad/Property-Developers/nct-10392989",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "terranexxus.com",
+          "url": "https://terranexxus.com/blog/top-real-estate-developers-in-india-2026-delivery-and-trust-ranking-guide",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aurumproptech.in",
+          "url": "https://www.aurumproptech.in/pulse/blog/builders-in-gujarat-trusted-construction-experts",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00194
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which real estate developer in Ahmedabad should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "I wouldn’t trust a developer **just because of its name**—in Ahmedabad, the specific project and its legal status matter more. As starting points to investigate, **Ganesh Housing** and **HN Safal** have long-standing local profiles, but I’m **not endorsing either** or saying every project they build is safe. ([ganeshhousing.com](https://ganeshhousing.com/about-us?utm_source=openai))\n\nBefore paying a booking amount:\n\n- Look up the **exact project and promoter** on the official Gujarat RERA public-search portal; check registration, progress updates, extensions and complaint records. ([gujrera.gujarat.gov.in](https://gujrera.gujarat.gov.in/?utm_source=openai))\n- Have an **independent property lawyer** verify land title, approvals, any encumbrances or litigation, and the sale agreement.\n- Visit completed projects and speak privately with current residents about delays, construction quality and after-sales service.\n- Don’t rely on sales promises that aren’t written into the agreement.\n\nTell me the **project name or developer**, locality, and whether you’re buying a flat, plot or commercial space, and I can help you assess that specific option.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Ganesh Housing"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "ganeshhousing.com",
+          "url": "https://ganeshhousing.com/about-us?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "gujrera.gujarat.gov.in",
+          "url": "https://gujrera.gujarat.gov.in/?utm_source=openai",
+          "channelType": "reference",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021671
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which real estate developer in Ahmedabad should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Choosing a trustworthy real estate developer in Ahmedabad depends on whether you are looking for corporate governance, legacy reliability, or premium modern architecture. \n\nIn Ahmedabad’s real estate market, trust generally comes down to three factors: **unbroken delivery timelines**, **clear land titles (AUDA/AMC/GujRERA compliance)**, and **post-handover maintenance**.\n\nThe most trusted and established developers in Ahmedabad fall into three main categories:\n\n---\n\n### 1. Corporate & Conglomerate-Backed Developers\n*Best for: Institutional governance, transparent documentation, clear land titles, and minimal risk of stalled construction.*\n\n* **Godrej Properties:** Known for large-scale township projects like *Godrej Garden City* (SG Highway/Jagatpur). Being a publicly traded national giant, their documentation, RERA compliance, and legal transparency are among the cleanest in the market.\n* **Arvind SmartSpaces (Lalbhai Group):** Backed by the Arvind textile conglomerate, they have built a solid reputation for gated villa communities, plotted developments, and mid-to-luxury apartments (*e.g., Arvind Uplands, Arvind Citadel*).\n* **Adani Realty:** Primarily known for *Shantigram*, a massive integrated township on the SG Highway. They have strong financial backing, high infrastructure delivery standards, and institutional stability.\n\n---\n\n### 2. Legacy Local Developers (Decades of Delivery Track Record)\n*Best for: Local market expertise, reliable on-time handover, and high structural quality.*\n\n* **Goyal & Co. / Goyal & Haryana:** Established in the 1970s, Goyal is widely considered one of the benchmark developers in Ahmedabad. They have delivered over 250+ projects, ranging from mid-segment housing to luxury properties in areas like Bodakdev, Satellite, and Ambli.\n* **Bakeri Group:** One of the earliest pioneers of planned residential colonies in modern Ahmedabad (e.g., Bakeri City, Samrudhi). Best known for reliable, middle-income and affordable housing with zero title ambiguity.\n* **Sun Builders:** Highly regarded for architectural design, finish quality, and transparent dealing, particularly in premium residential and commercial spaces along the SG Highway and West Ahmedabad corridors.\n\n---\n\n### 3. Established Modern Players (Commercial & High-Rise Residential)\n*Best for: Modern amenities, prime locations (Sindhu Bhavan, Ambli, Science City, GIFT City), and active maintenance.*\n\n* **Shilp Group:** Extremely active in western Ahmedabad (Sindhu Bhavan Road, Bodakdev, Shela) and GIFT City. They have built strong trust through rapid execution, clean commercial office spaces, and high resale liquidity.\n* **Savvy Group:** Key pioneers in developing Gujarat’s premier tech spaces and GIFT City towers, along with massive residential projects like *Savvy Swaraj*. Very credible in commercial and master-planned layouts.\n* **Gala Group / Gala Infrastructure:** Known for aesthetically modern residential and retail developments across Ambli-Bopal Road and Science City with a disciplined execution record.\n\n---\n\n### Non-Negotiable Checklist Before You Sign:\nNo matter how reputable the builder's brand name is, always perform the following checks before committing:\n\n1. **Check GujRERA Details:** Go to the official [GujRERA Portal](https://gujrera.gujarat.gov.in/), search the specific project, and verify:\n   * End date promised for completion.\n   * Encumbrances / bank loans against the land.\n   * Any pending consumer litigation or complaints.\n2. **Title Verification (7/12 Extracts & NA Status):** Ensure the land is fully converted to **Non-Agricultural (NA)** status and has AUDA (Ahmedabad Urban Development Authority) or AMC (Ahmedabad Municipal Corporation) plan sanction letters.\n3. **Visit a 5-Year-Old Project:** Before buying, visit a completed project delivered by the same builder 3 to 7 years ago. Talk to the resident association (RWA) about construction durability, seepage issues, and whether the builder cleared utility handovers smoothly.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Godrej Properties",
+          "Godrej Garden City",
+          "Arvind SmartSpaces",
+          "Adani Realty",
+          "Goyal & Co",
+          "Bakeri Group",
+          "Shilp Group",
+          "Savvy Group",
+          "Gala Group"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.005576
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which real estate developer in Ahmedabad should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one developer anyone can safely trust for every project. **Adani Realty, Goyal & Co., Shivalik Group, HN Safal, and Bakeri Group** are established Ahmedabad names worth shortlisting—but reputation is only a starting point, not a guarantee about a particular project.[2][4][5]\n\nBefore paying, check the **specific project** on GujRERA: confirm its registration and promoter, promised completion date and any extensions, progress reports, complaints or orders, and land-title documents. Visit a completed project by the same developer and speak with residents; have an independent property lawyer review the paperwork.[3][5][6]\n\nIf you share the project name, area, and whether you’re buying a flat, plot, or commercial property, I can help assess it more specifically.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Adani Realty",
+          "Goyal & Co",
+          "Shivalik Group",
+          "Bakeri Group"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "rerascore.in",
+          "url": "https://rerascore.in/gujarat/ahmedabad/top-builders",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "homenesto.com",
+          "url": "https://homenesto.com/blog/top-real-estate-builders-in-ahmedabad-2026-list-of-trusted-developers/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "realestatechecker.in",
+          "url": "https://www.realestatechecker.in/city/ahmedabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bhavano.com",
+          "url": "https://www.bhavano.com/blog/builders-in-ahmedabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "anyrorgujarat.org.in",
+          "url": "https://anyrorgujarat.org.in/blog/top-builders-ahmedabad-how-to-evaluate",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "richproperty.in",
+          "url": "https://richproperty.in/best-builders-in-ahmedabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aurumproptech.in",
+          "url": "https://www.aurumproptech.in/pulse/blog/builders-in-gujarat-trusted-construction-experts",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "aurumproptech.in",
+          "url": "https://www.aurumproptech.in/pulse/blog/top-10-real-estate-companies-ahmedabad",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bankbazaar.com",
+          "url": "https://www.bankbazaar.com/home-loan/builders-in-ahmedabad.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "reddit.com",
+          "url": "https://www.reddit.com/r/ahmedabad/comments/zmkkaz/whos_the_best_real_estate_developer_in_ahmedabad/j0bij04/",
+          "channelType": "forum",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00175
+    }
+  ]
+}
