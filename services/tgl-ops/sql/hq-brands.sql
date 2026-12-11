@@ -17,6 +17,7 @@ as $$
       select jsonb_agg(jsonb_build_object(
         'product', p.product, 'status', p.status, 'note', p.note,
         'url', case when p.url like '/%' then 'https://falkanmedia.com' || p.url else p.url end,
+        'hq_url', case when p.product = 'truesocial' and p.config ? 'tabs' then '/pipeline/truesocial/' || b.slug end,
         'stats', case
           when p.product = 'truesocial' and b.falkan_client is not null then jsonb_build_object(
             'queued', (select count(*) from falkan.social_posts s where s.client_id = b.falkan_client and s.status = 'queued' and not s.rejected and s.scheduled_at > now()),
