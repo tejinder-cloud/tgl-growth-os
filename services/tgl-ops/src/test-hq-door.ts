@@ -96,6 +96,9 @@ async function main() {
     assert.deepEqual(sent, [`c@x.example https://hq.example/hq/login?t=${TOKEN}`]);
     assert.equal((await form("/hq/login", "email=bad")).status, 400);
     assert.equal((await form("/hq/login", "email=c%40x.example", { origin: "https://evil.example" })).status, 403);
+    // A browser on this page posts with Origin: null (no-referrer) and Sec-Fetch-Site: same-origin; that must pass.
+    assert.equal((await form("/hq/login", "email=stranger%40x.example", { origin: "null", "sec-fetch-site": "same-origin" })).status, 200);
+    assert.equal((await form("/hq/login", "email=stranger%40x.example", { origin: "null", "sec-fetch-site": "cross-site" })).status, 403);
 
     // Opening the link only shows a button; pressing it signs in.
     const confirm = await (await fetch(`${base}/hq/login?t=${TOKEN}`)).text();

@@ -219,8 +219,11 @@ pipelineRouter.post("/truesocial/:brand/api/:tool", async (req: Request, res: Re
   noStore(res);
   if (!signedIn(req)) return void res.status(401).json({ ok: false, error: "signed_out" });
   if (!String(req.headers["content-type"] || "").includes("application/json")) return void res.status(415).json({ ok: false, error: "JSON only" });
+  // The page sends Referrer-Policy: no-referrer, so a browser's Origin can be "null"; Sec-Fetch-Site decides when present.
+  const site = String(req.headers["sec-fetch-site"] || "");
   const origin = req.headers.origin;
-  if (origin && origin !== `${req.protocol}://${req.get("host")}` && origin !== `https://${req.get("host")}`) return void res.status(403).json({ ok: false, error: "forbidden" });
+  const same = site ? site === "same-origin" : !origin || origin === `${req.protocol}://${req.get("host")}` || origin === `https://${req.get("host")}`;
+  if (!same) return void res.status(403).json({ ok: false, error: "forbidden" });
   const { runTool } = await import("../agents/truesocial/service.js");
   const out = await runTool(String(req.params.brand || ""), String(req.params.tool || ""), req.body);
   if (out.ok) res.status(200).json({ ok: true, result: out.result });

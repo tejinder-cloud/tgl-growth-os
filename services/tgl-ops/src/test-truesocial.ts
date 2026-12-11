@@ -92,6 +92,8 @@ async function main() {
     assert.equal((await fetch(`${base2}/pipeline/truesocial/falkan-media/api/queue_list`, { method: "POST", headers: { "content-type": "application/json" }, body: "{}" })).status, 401);
     assert.equal((await post("queue_list", "{}", { "content-type": "text/plain" })).status, 415);
     assert.equal((await post("queue_list", "{}", { origin: "https://evil.example" })).status, 403);
+    assert.equal((await post("queue_list", "{}", { origin: "null", "sec-fetch-site": "same-origin" })).status, 200, "a browser on the page passes");
+    assert.equal((await post("queue_list", "{}", { origin: "null", "sec-fetch-site": "cross-site" })).status, 403);
     const ok = await post("queue_list", '{"status":"approved"}', { origin: base2 });
     assert.equal(ok.status, 200);
     assert.deepEqual(await ok.json(), { ok: true, result: [{ id: "1" }] });

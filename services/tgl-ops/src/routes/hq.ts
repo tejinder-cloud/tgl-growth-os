@@ -31,7 +31,12 @@ function customer(req: Request): string | null {
   return readCustomerSession(cookieValue(req.headers.cookie, CUSTOMER_COOKIE), sessionSecret());
 }
 
+// Pages here send Referrer-Policy: no-referrer, so browsers post their forms with "Origin: null". Modern browsers also
+// send Sec-Fetch-Site, which is the reliable signal: same-origin (or none, typed by the person) passes. Without it,
+// a real Origin must be this host.
 function sameOrigin(req: Request): boolean {
+  const site = String(req.headers["sec-fetch-site"] || "");
+  if (site) return site === "same-origin" || site === "none";
   const origin = req.headers.origin;
   return !origin || origin === `${req.protocol}://${req.get("host")}` || origin === `https://${req.get("host")}`;
 }
