@@ -9,7 +9,7 @@
 // GET /pipeline/live                Overview: the journey, needs you, problems, today's activity, money (?part=main: the refreshing part)
 // GET /pipeline/outreach            sent, next in line, waiting for WhatsApp, paused (?part=main)
 // GET /pipeline/build               the build tracker (?part=main)
-// GET /pipeline/hq                  HQ: links to every dashboard, app and build board
+// GET /pipeline/hq                  HQ: links to every dashboard, app and build board, and every brand's products
 // GET /pipeline/falkan-outreach     Falkan cold email: connect the inbox, send yourself a preview
 import { Router, type Request, type Response } from "express";
 import { configIssues, exchangeCode, loadGoogleBookingConfig, makeState, verifyState } from "../agents/booking/google.js";
@@ -157,9 +157,10 @@ pipelineRouter.get("/hq", async (req: Request, res: Response) => {
     res.status(200).type("html").send(loginPage());
     return;
   }
-  const [{ renderHqPage }, { loadBuilds }] = await Promise.all([import("../agents/pipeline/hq-view.js"), import("../agents/pipeline/hq-builds.js")]);
-  const builds = await loadBuilds(new Date());
-  res.status(200).type("html").send(renderHqPage(email, builds));
+  const [{ renderHqPage }, { loadBuilds }, { loadBrands }] = await Promise.all([import("../agents/pipeline/hq-view.js"), import("../agents/pipeline/hq-builds.js"), import("../agents/pipeline/hq-brands.js")]);
+  const now = new Date();
+  const [builds, brands] = await Promise.all([loadBuilds(now), loadBrands()]);
+  res.status(200).type("html").send(renderHqPage(email, builds, now, brands));
 });
 
 // Falkan Media cold email (9 Dec 2026): a small page to connect the sending inbox and send the Architect a

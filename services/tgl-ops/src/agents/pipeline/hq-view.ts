@@ -6,6 +6,7 @@
 // for numbers and the greeting, DM Sans for the rest.
 import { esc, renderShell } from "./shell.js";
 import { scheduleLabel, type BuildKey, type BuildStatus } from "./hq-builds.js";
+import { BRANDS_CSS, renderBrands, type BrandsResult } from "./hq-brands.js";
 
 export interface HqLink {
   name: string;
@@ -301,9 +302,10 @@ function chips(g: HqGroup): string {
   return `<section aria-labelledby="${esc(g.id)}-h"><h3 id="${esc(g.id)}-h">${esc(g.title)}</h3><ul class="chips">${g.links.map((l) => `<li><a href="${esc(l.href)}"${linkAttrs(l.href)} title="${esc(l.what)}">${esc(l.name)}</a></li>`).join("")}</ul></section>`;
 }
 
-export function renderHqMain(builds: BuildMap = {}, groups: HqGroup[] = HQ_GROUPS, list: HqBuild[] = HQ_BUILDS, more: HqGroup[] = HQ_MORE): string {
+export function renderHqMain(builds: BuildMap = {}, groups: HqGroup[] = HQ_GROUPS, list: HqBuild[] = HQ_BUILDS, more: HqGroup[] = HQ_MORE, brands?: BrandsResult): string {
   return `<section class="hq-sec" aria-labelledby="b-h"><header><h2 id="b-h">Builds</h2>${tally(builds, list)}</header>
 <div class="builds">${list.map((b) => buildRow(b, builds)).join("")}</div></section>
+${renderBrands(brands)}
 <section class="hq-sec" aria-labelledby="z-h"><header><h2 id="z-h">Businesses</h2></header><div class="biz">${groups.map(card).join("")}</div></section>
 <div class="more">${more.map(chips).join("")}</div>
 <p class="dock">Keep HQ on your Dock: open it in Safari, then <kbd>File</kbd> <kbd>Add to Dock</kbd>.</p>`;
@@ -319,14 +321,14 @@ function longDate(now: Date): string {
   return new Intl.DateTimeFormat("en-IN", { timeZone: "Asia/Kolkata", weekday: "long", day: "numeric", month: "long" }).format(now).replace(",", "");
 }
 
-export function renderHqPage(email: string, builds: BuildMap = {}, now = new Date()): string {
+export function renderHqPage(email: string, builds: BuildMap = {}, now = new Date(), brands?: BrandsResult): string {
   return renderShell({
     title: "HQ",
     tab: "hq",
     email,
     heading: `${esc(greeting(now))}. <span class="acc">Here is everything.</span>`,
     subline: `${longDate(now)}. Each build shows the same percentage as its own board; the plan mark shows where it should be today.`,
-    main: renderHqMain(builds),
-    css: HQ_CSS,
+    main: renderHqMain(builds, HQ_GROUPS, HQ_BUILDS, HQ_MORE, brands),
+    css: HQ_CSS + BRANDS_CSS,
   });
 }
