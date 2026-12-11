@@ -56,3 +56,32 @@
 - **Next:** Next pair in rotation: Hyderabad · real_estate.
 
 
+### Run — 09:36 IST (Hyderabad · real_estate)
+- **Scheduled Pair:** Hyderabad × real_estate
+- **Rubric:** v2 (qualified at 65 or above, benched from 50)
+- **Qualified Accounts:** 20 / 20
+- **Benched This Run (saved with status bench):** 20 (20 verified in the prospects table)
+- **Benched Re-score (v2, before discovery):** 0 eligible · 0 promoted · 0 still benched · 0 rejected · 0 not probed
+- **Dim 4 Probes (gemini):** 43 completed · 0 failed · 0 skipped at daily cap · 0 skipped, engine unavailable · probe spend $0.4504 USD
+- **Validator Funnel:**
+  - Raw Candidates (Places API): 76 (from 4 searches; 57 needed no separate details call)
+  - Live DNS Passed: 63 (Failed: 10)
+  - Playbook C Disqualified (Enterprise Chains): 3
+  - Place Details Enriched: 18 (Failed: 0)
+  - Email Verified via Hunter: 10
+  - Published Business Email (own website): 32
+  - Places Phone Verified (Owner-Run <50 staff only): 11
+  - Contact Unverified / Dropped: 4
+  - Fit Score >= 65: 20 (Sub-cutoff: 33, of which benched: 20, Not probed: 0)
+  - Write Gate Validated: 20 (Rejected: 0)
+- **Places API Daily Quota:** 32 / 95 calls
+- **Estimated Run Cost:** $0.0561 USD
+- **Review Card:** Not posted (Slack dispatch unavailable or skipped)
+
+#### Standup Contribution (18:00 IST):
+- **Did:** Sourced and qualified 20 accounts for Door AEO in Hyderabad (real_estate) with avg fit score 71.0; Places API quota: 32/95 calls; Dim 4 probes: 43 ($0.4504).
+- **Blocked:** None.
+- **Need from the Architect:** Architect review on the daily approval card in #revenue.
+- **Next:** Next pair in rotation: Dehradun · hospitals.
+
+
