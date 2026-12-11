@@ -32,7 +32,7 @@ async function main() {
   assert.ok(!h.includes("admissions practice"), "Prompt Mind's rules are gone");
   assert.ok(h.includes('nav [data-tab="reddit"]') && h.includes('nav [data-tab="blog"]') && !h.includes('nav [data-tab="today"],'), "tabs not taken are hidden");
   assert.ok(h.indexOf("window.claude=") < h.indexOf("<script>\nconst ") || h.indexOf("window.claude=") < h.lastIndexOf("claude.use('mcp')"), "bridge runs first");
-  assert.ok(h.includes("/pipeline/truesocial/'+encodeURIComponent(BRAND)+'/api/'"));
+  assert.ok(h.includes(`API="/pipeline/truesocial",HOME="/pipeline/hq"`) && h.includes("fetch(API+'/'+encodeURIComponent(BRAND)+'/api/'"));
   assert.ok(h.includes("tool!=='then'"), "the server is not mistaken for a promise");
   assert.ok(h.includes("(www\\.)?falkanmedia\\.com"), "previews from the brand's site");
   assert.equal(h.split("<script>").length, base.split("<script>").length + 1, "one script added, nothing else");
