@@ -18,6 +18,7 @@ import { billingRouter } from "./routes/billing.js";
 import { financeRouter } from "./routes/finance.js";
 import { bookRouter } from "./routes/book.js";
 import { pipelineRouter } from "./routes/pipeline.js";
+import { hqRouter } from "./routes/hq.js";
 
 /**
  * Creates and configures the Express app.
@@ -166,6 +167,8 @@ export function createApp(signingSecret?: string) {
   app.use("/whatsapp/webhook", whatsappWebhookRouter);
   // 13c. Private sales pipeline board (Google sign-in; PIPELINE_ALLOWED_EMAILS only).
   app.use("/pipeline", pipelineRouter);
+  // 13d. HQ for customers: one-time email link; only the brands and products in hq.access (never PIPELINE_ALLOWED_EMAILS).
+  app.use("/hq", hqRouter);
 
   // 14. Global Error Handler
   app.use((err: any, _req: Request, res: Response, _next: NextFunction) => {

@@ -69,13 +69,13 @@ function replaceOnce(html: string, find: string | RegExp, by: string, what: stri
 }
 
 /** The bridge: claude.use('mcp') gives a server whose tools post to this service for one brand. */
-function bridge(slug: string, tabs: string[]): string {
+function bridge(slug: string, tabs: string[], door: Door): string {
   return `<script>
 (function(){
-var BRAND=${js(slug)},TABS=${js(tabs)};
+var BRAND=${js(slug)},TABS=${js(tabs)},API=${js(door.api)},HOME=${js(door.home)};
 try{var t=localStorage.getItem('ts-tab');if(t&&TABS.indexOf(t)<0)localStorage.removeItem('ts-tab')}catch(e){}
-function call(tool,input){return fetch('/pipeline/truesocial/'+encodeURIComponent(BRAND)+'/api/'+encodeURIComponent(tool),{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:JSON.stringify(input||{})}).then(function(r){
-if(r.status===401){location.href='/pipeline/hq';throw new Error('signed out')}
+function call(tool,input){return fetch(API+'/'+encodeURIComponent(BRAND)+'/api/'+encodeURIComponent(tool),{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:JSON.stringify(input||{})}).then(function(r){
+if(r.status===401){location.href=HOME;throw new Error('signed out')}
 return r.json().then(function(j){if(!r.ok||!j||j.ok!==true){var e=new Error((j&&j.error)||('HTTP '+r.status));e.code=(j&&j.error)||('HTTP '+r.status);throw e}return j.result})})}
 var server=new Proxy({},{get:function(_,tool){return typeof tool==='string'&&tool!=='then'?function(input){return call(tool,input)}:undefined}});
 window.claude={use:function(cap){return Promise.resolve(cap==='mcp'?{server:function(name){return Promise.resolve(name==='Prompt Mind Team'?server:null)}}:null)}};
@@ -97,8 +97,16 @@ ${cards || '<section class="card rc"><h2>No rules yet</h2><ul><li>This brand\'s 
 `;
 }
 
+/** Where the screen's tool calls go, and where it sends a signed-out person: HQ for Tejinder, the customer door for customers. */
+export interface Door {
+  api: string;
+  home: string;
+}
+export const OWNER_DOOR: Door = { api: "/pipeline/truesocial", home: "/pipeline/hq" };
+export const CUSTOMER_DOOR: Door = { api: "/hq/truesocial", home: "/hq" };
+
 /** The base page, made into this brand's TrueSocial. Pure. */
-export function brandify(base: string, b: BrandPage): string {
+export function brandify(base: string, b: BrandPage, door: Door = OWNER_DOOR): string {
   const c = b.config || {};
   const tabs = (c.tabs && c.tabs.length ? c.tabs : ["today", "calendar", "approvals", "inbox", "team", "rules"]).filter((t): t is Tab => (TABS as readonly string[]).includes(t));
   if (!tabs.includes("today")) tabs.unshift("today");
@@ -122,7 +130,7 @@ export function brandify(base: string, b: BrandPage): string {
   h = replaceOnce(h, "if(!/^https:\\/\\/blog\\.tejindersingh\\.in\\//.test(x.url))", "if(!/^https:\\/\\/(www\\.)?falkanmedia\\.com\\//.test(x.url))", "preview host");
   const hide = TABS.filter((t) => !tabs.includes(t)).map((t) => `nav [data-tab="${t}"]`).join(",");
   const style = `<style>${hide ? `${hide}{display:none!important}` : ""}#install,#installHint{display:none!important}</style>`;
-  h = replaceOnce(h, "</head>", `${style}\n${bridge(b.slug, tabs)}\n</head>`, "head");
+  h = replaceOnce(h, "</head>", `${style}\n${bridge(b.slug, tabs, door)}\n</head>`, "head");
   return h;
 }
 
