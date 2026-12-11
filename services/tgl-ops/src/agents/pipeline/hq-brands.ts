@@ -14,6 +14,8 @@ export interface BrandProduct {
   status: ProductState;
   note: string;
   url: string | null;
+  /** The product's screen inside HQ, when it has one (e.g. /pipeline/truesocial/falkan-media). */
+  hqUrl?: string | null;
   stats: Record<string, number> | null;
 }
 
@@ -35,6 +37,7 @@ export const PRODUCTS: { key: ProductKey; name: string; what: string }[] = [
 ];
 
 const STATES: ProductState[] = ["live", "setup", "planned"];
+const HQ_PATH = /^\/pipeline\/truesocial\/[a-z0-9-]{2,40}$/;
 const KEYS = PRODUCTS.map((p) => p.key);
 
 /** Turns the database answer into brands, dropping anything malformed. Pure. */
@@ -48,7 +51,7 @@ export function parseBrands(x: unknown): Brand[] {
       if (!p || !KEYS.includes(p.product) || !STATES.includes(p.status)) continue;
       const stats: Record<string, number> = {};
       if (p.stats && typeof p.stats === "object") for (const [k, v] of Object.entries(p.stats)) if (Number.isFinite(Number(v))) stats[k] = Number(v);
-      products.push({ product: p.product, status: p.status, note: typeof p.note === "string" ? p.note : "", url: typeof p.url === "string" ? p.url : null, stats: Object.keys(stats).length ? stats : null });
+      products.push({ product: p.product, status: p.status, note: typeof p.note === "string" ? p.note : "", url: typeof p.url === "string" ? p.url : null, hqUrl: typeof p.hq_url === "string" && HQ_PATH.test(p.hq_url) ? p.hq_url : null, stats: Object.keys(stats).length ? stats : null });
     }
     out.push({ slug: b.slug, name: b.name, tagline: typeof b.tagline === "string" ? b.tagline : "", logins: Number(b.logins) || 0, products });
   }
@@ -135,6 +138,7 @@ function productCell(b: Brand, key: ProductKey, name: string): string {
   const st = STATE_LABEL[p.status];
   const line = statsLine(p);
   const inner = `<span class="pt"><b>${esc(name)}</b><span class="pill${st.tone}">${st.label}</span></span>${line ? `<span class="st">${esc(line)}</span>` : ""}<span class="n">${esc(p.note)}</span>`;
+  if (p.hqUrl) return `<a class="prod" href="${esc(p.hqUrl)}" aria-label="${esc(`${b.name} ${name}`)}">${inner}</a>`;
   const href = safeHref(p.url);
   return href
     ? `<a class="prod" href="${esc(href)}" target="_blank" rel="noopener" aria-label="${esc(`${b.name} ${name}`)}">${inner}</a>`

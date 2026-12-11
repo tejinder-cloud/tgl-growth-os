@@ -102,6 +102,8 @@ async function main() {
   assert.ok(bh.includes("Falkan &lt;Media&gt;") && !bh.includes("Falkan <Media>"));
   assert.ok(bh.includes('href="https://falkanmedia.com/truelead" target="_blank" rel="noopener"'));
   assert.ok(!bh.includes("javascript:"), "non-https links are never rendered");
+  const inHq = renderBrands({ brands: parseBrands([{ slug: "b", name: "B", products: [{ product: "truesocial", status: "live", note: "", url: "https://x.example", hq_url: "/pipeline/truesocial/bb", stats: null }, { product: "truelead", status: "live", note: "", url: null, hq_url: "https://evil.example", stats: null }] }]) });
+  assert.ok(inHq.includes('<a class="prod" href="/pipeline/truesocial/bb"') && !inHq.includes("x.example") && !inHq.includes("evil.example"), "a screen inside HQ opens in HQ; nothing else is taken as one");
   assert.ok(bh.includes("Setting up") && bh.includes("Planned") && bh.includes("Not taken") && bh.includes("1 customer login") && bh.includes("No customer logins yet"));
   assert.ok(!EMOJI.test(bh));
   assert.ok(renderBrands({ error: "x" }).includes("could not be read"));

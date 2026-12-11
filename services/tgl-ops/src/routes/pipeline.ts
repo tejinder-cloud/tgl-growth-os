@@ -10,6 +10,8 @@
 // GET /pipeline/outreach            sent, next in line, waiting for WhatsApp, paused (?part=main)
 // GET /pipeline/build               the build tracker (?part=main)
 // GET /pipeline/hq                  HQ: links to every dashboard, app and build board, and every brand's products
+// GET /pipeline/truesocial/:brand    a brand's TrueSocial (the same screen as Tejinder's own, with that brand's data)
+// POST /pipeline/truesocial/:brand/api/:tool  its tool calls, answered from that brand's rows only
 // GET /pipeline/falkan-outreach     Falkan cold email: connect the inbox, send yourself a preview
 import { Router, type Request, type Response } from "express";
 import { configIssues, exchangeCode, loadGoogleBookingConfig, makeState, verifyState } from "../agents/booking/google.js";
@@ -184,6 +186,45 @@ pipelineRouter.get("/falkan-outreach", (req: Request, res: Response) => {
   const email = signedIn(req);
   if (!email) return void res.status(200).type("html").send(loginPage());
   res.status(200).type("html").send(falkanPage(email));
+});
+
+// TrueSocial for each brand (11 Dec 2026). Signed-in HQ users only for now; customer sign-in comes with its own login,
+// never through PIPELINE_ALLOWED_EMAILS. The page is built per brand from the base screen; tool calls go to the brand's
+// own rows. Cross-site calls are refused: JSON only, same origin only, and the session cookie is SameSite=Lax.
+pipelineRouter.get("/truesocial/:brand", async (req: Request, res: Response) => {
+  noStore(res);
+  const email = signedIn(req);
+  if (!email) {
+    res.status(200).type("html").send(loginPage());
+    return;
+  }
+  const [{ loadBrandPage }, { brandify, baseHtml }] = await Promise.all([import("../agents/truesocial/service.js"), import("../agents/truesocial/page.js")]);
+  let html: string;
+  try {
+    const b = await loadBrandPage(String(req.params.brand || ""));
+    if (!b) {
+      res.status(404).type("text").send("This brand has no TrueSocial.");
+      return;
+    }
+    html = brandify(baseHtml(), b);
+  } catch (err) {
+    console.warn("[TrueSocial] page could not be built:", (err as Error).message);
+    res.status(503).type("text").send("TrueSocial could not be opened just now. Try again in a minute.");
+    return;
+  }
+  res.set("Content-Security-Policy", "frame-ancestors 'none'").status(200).type("html").send(html);
+});
+
+pipelineRouter.post("/truesocial/:brand/api/:tool", async (req: Request, res: Response) => {
+  noStore(res);
+  if (!signedIn(req)) return void res.status(401).json({ ok: false, error: "signed_out" });
+  if (!String(req.headers["content-type"] || "").includes("application/json")) return void res.status(415).json({ ok: false, error: "JSON only" });
+  const origin = req.headers.origin;
+  if (origin && origin !== `${req.protocol}://${req.get("host")}` && origin !== `https://${req.get("host")}`) return void res.status(403).json({ ok: false, error: "forbidden" });
+  const { runTool } = await import("../agents/truesocial/service.js");
+  const out = await runTool(String(req.params.brand || ""), String(req.params.tool || ""), req.body);
+  if (out.ok) res.status(200).json({ ok: true, result: out.result });
+  else res.status(out.status).json({ ok: false, error: out.error });
 });
 
 pipelineRouter.post("/falkan-outreach/preview", async (req: Request, res: Response) => {
