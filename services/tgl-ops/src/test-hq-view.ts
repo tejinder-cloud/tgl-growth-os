@@ -5,6 +5,7 @@ import { createApp } from "./app.js";
 import { makeSession, SESSION_COOKIE } from "./agents/pipeline/auth.js";
 import { HQ_BUILDS, HQ_GROUPS, HQ_MORE, greeting, renderHqMain, renderHqPage } from "./agents/pipeline/hq-view.js";
 import { BUILD_PLAN } from "./agents/pipeline/build-plan.js";
+import { loadBrands, parseBrands, renderBrands, setBrandsSourceForTests, statsLine } from "./agents/pipeline/hq-brands.js";
 import { datedStatus, falkanStatus, loadBuilds, plannedByToday, scheduleLabel, setHqSourcesForTests, tglStatus } from "./agents/pipeline/hq-builds.js";
 
 const EMOJI = /(?:\p{Extended_Pictographic}|[\u{2600}-\u{27BF}])/u;
@@ -81,6 +82,39 @@ async function main() {
   assert.ok(html.includes("1 ahead") || html.includes("behind"), "the tally counts builds");
   assert.ok(!EMOJI.test(html));
 
+  // Brands: parsed defensively, every product shown, only https links, numbers and notes escaped.
+  const raw = [
+    { slug: "falkan-media", name: "Falkan <Media>", tagline: "Agency", logins: 1, products: [
+      { product: "truelead", status: "live", note: "Leads", url: "https://falkanmedia.com/truelead", stats: { leads_7d: 30, hot_7d: 7 } },
+      { product: "truesocial", status: "live", note: "Posts", url: "javascript:alert(1)", stats: { queued: 21, posted_7d: 11, failed_7d: 2 } },
+      { product: "truevisible", status: "planned", note: "AEO later", url: null, stats: null },
+      { product: "bogus", status: "live" },
+    ] },
+    { slug: "the-growth-lab", name: "The Growth Lab", tagline: "AEO", logins: 0, products: [{ product: "truesocial", status: "setup", note: "Its own team", url: null, stats: null }] },
+    { name: "no slug" },
+  ];
+  const brands = parseBrands(raw);
+  assert.equal(brands.length, 2);
+  assert.equal(brands[0].products.length, 3, "unknown products are dropped");
+  assert.equal(statsLine(brands[0].products[0]), "30 leads in 7 days, 7 hot");
+  assert.equal(statsLine(brands[0].products[1]), "21 queued, 11 posted in 7 days, 2 failed");
+  const bh = renderBrands({ brands });
+  assert.ok(bh.includes("Falkan &lt;Media&gt;") && !bh.includes("Falkan <Media>"));
+  assert.ok(bh.includes('href="https://falkanmedia.com/truelead" target="_blank" rel="noopener"'));
+  assert.ok(!bh.includes("javascript:"), "non-https links are never rendered");
+  assert.ok(bh.includes("Setting up") && bh.includes("Planned") && bh.includes("Not taken") && bh.includes("1 customer login") && bh.includes("No customer logins yet"));
+  assert.ok(!EMOJI.test(bh));
+  assert.ok(renderBrands({ error: "x" }).includes("could not be read"));
+  assert.equal(renderBrands(undefined), "");
+  assert.throws(() => parseBrands("nonsense"));
+  setBrandsSourceForTests(async () => { throw new Error("db down"); });
+  assert.deepEqual(await loadBrands(), { error: "db down" });
+  setBrandsSourceForTests(async () => raw);
+  const lb = await loadBrands();
+  assert.ok("brands" in lb && lb.brands.length === 2);
+  const withBrands = renderHqMain({}, grp, [], [], { brands });
+  assert.ok(withBrands.indexOf(">Builds<") < withBrands.indexOf(">Brands<") && withBrands.indexOf(">Brands<") < withBrands.indexOf(">Businesses<"), "Brands sits between Builds and Businesses");
+
   // Route: sign-in required, then the page.
   setHqSourcesForTests({ falkan: async () => ({ days: 30, done_days: 5, tasks: 123, tasks_done: 32 }), mylabos: async () => ({ mylabos_outreach: tot, mylabos_onboarding: tot, brandin30: tot }) });
   const env = { ...process.env };
@@ -102,9 +136,11 @@ async function main() {
       assert.equal(ir.headers.get("content-type"), "image/png");
     }
     assert.ok(page2.includes("TrueLead dashboard") && page2.includes("Add to Dock") && page2.includes("26<small>%</small>"));
+    assert.ok(page2.includes(">Brands<") && page2.includes("21 queued, 11 posted in 7 days, 2 failed"), "the page shows the brands");
   } finally {
     server.close();
     setHqSourcesForTests(null);
+    setBrandsSourceForTests(null);
     process.env = env;
   }
   console.log("test-hq-view: all checks passed");
