@@ -1,0 +1,945 @@
+{
+  "brand": {
+    "name": "JS Global Hospital",
+    "primaryDomain": "jsglobalhospital.com",
+    "domains": [
+      "jsglobalhospital.com"
+    ],
+    "variants": [
+      "JS Global Hospital",
+      "jsglobalhospital"
+    ],
+    "setupStatus": "prospect_unverified"
+  },
+  "auditedAt": "2026-12-11T05:10:43.264Z",
+  "promptsCount": 5,
+  "enginesCount": 3,
+  "totalQueries": 15,
+  "summary": {
+    "totalMentions": 0,
+    "visibilityScorePercent": 0,
+    "mentionsByEngine": {
+      "chatgpt": 0,
+      "gemini": 0,
+      "perplexity": 0
+    },
+    "competitorMentions": {
+      "Apollo Hospitals": 9,
+      "MGM Healthcare": 10,
+      "Kauvery Hospital": 8,
+      "Apollo Proton Cancer Centre": 4,
+      "Gleneagles Health City": 3,
+      "MIOT International": 8,
+      "SIMS Hospital": 3,
+      "Sankara Nethralaya": 5,
+      "Madras Medical Mission": 3,
+      "Soundarapandian Bone and Joint Hospital": 1,
+      "Rela Hospital": 1,
+      "Sri Ramachandra Medical Centre": 5,
+      "Dr. Rela Institute & Medical Centre": 2,
+      "Apollo Speciality Hospital": 1,
+      "Apollo Cancer Centre": 1
+    },
+    "citationDomains": {
+      "images.assettype.com": 2,
+      "us-uk.bookimed.com": 4,
+      "apollohospitals.com": 5,
+      "medijourney.co.in": 2,
+      "adotrip.com": 1,
+      "dtnext.in": 1,
+      "qurovo.com": 1,
+      "starhealth.in": 2,
+      "medmonks.com": 1,
+      "vaidam.com": 3,
+      "theweek.in": 1,
+      "hexahealth.com": 1,
+      "practo.com": 1,
+      "justdial.com": 2,
+      "drlogy.com": 1,
+      "qualityhealth.in": 1,
+      "healthfinder.in": 3,
+      "relainstitute.com": 1,
+      "locationreviewx.com": 2,
+      "humanhealhealthcare.com": 1,
+      "hospidio.com": 2,
+      "nivabupa.com": 2,
+      "snewsz.com": 1,
+      "neimhaans.in": 1,
+      "healyourtrip.com": 1,
+      "premium-medical-hospitals.itamaljyothi.in": 1,
+      "bajajfinserv.in": 1,
+      "apexhospital.mkneet.in": 1,
+      "maphospitals.com": 1,
+      "kanagahospitals.com": 1,
+      "spiritofchennai.com": 1,
+      "edhacare.com": 1,
+      "impactguru.com": 1
+    },
+    "totalCostUsd": 0.108,
+    "totalCostInr": 10.01
+  },
+  "nextSteps": {
+    "weakestEngine": "ChatGPT",
+    "weakestEngineMentions": 0,
+    "zeroMentionEngines": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "queriesLost": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weakestQueries": [
+      1,
+      2
+    ],
+    "winningCompetitor": "MGM Healthcare",
+    "winningCompetitorCount": 10,
+    "topCitationGap": "apollohospitals.com",
+    "formattedText": "JS Global Hospital was named in 0 of 15 answers (0%). ChatGPT, Gemini and Perplexity did not name JS Global Hospital in any of the 5 questions. MGM Healthcare was named most often instead, in 10 of 15 answers. The questions where JS Global Hospital did worst: \"Best hospital in Chennai\" (0 of 3 assistants named JS Global Hospital); \"Top hospital near me in Chennai\" (0 of 3 assistants named JS Global Hospital)."
+  },
+  "matrix": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best hospital in Chennai",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "For a general multispecialty hospital , Apollo Hospitals, Greams Road is a strong all-around choice: it ranked first among Chen..."
+      }
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top hospital near me in Chennai",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "For a general multispecialty hospital , Apollo Hospitals on Greams Road is a prominent option in central Chennai; other major c..."
+      }
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which hospital in Chennai has the best reviews and results",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one hospital that can be called “best” for every condition—and review scores don’t prove better clinical outcomes...."
+      }
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a hospital cost in Chennai and which one is worth it",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "Hospital costs in Chennai vary widely by treatment: a consultation is typically ₹500–₹2,500, a private room roughly ₹3,000–₹15,..."
+      }
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which hospital in Chennai should I trust",
+      "journeyPhase": "decision",
+      "chatgpt": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "gemini": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "perplexity": {
+        "badge": "—",
+        "position": null,
+        "mentioned": false
+      },
+      "excerpt": {
+        "engine": "perplexity",
+        "badge": "—",
+        "text": "There isn’t one hospital that’s right for every condition. For general multispecialty or complex care , Apollo Hospitals (Gream..."
+      }
+    }
+  ],
+  "rawAnswers": [
+    {
+      "promptIndex": 1,
+      "prompt": "Best hospital in Chennai",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one “best” for every condition. For **general multispecialty care**, **Apollo Hospitals, Greams Road** is a strong all-round option; **MGM Healthcare** and **Kauvery Hospital** are also highly ranked in Chennai. A 2026 *Outlook Health* ranking placed all three among its top multispecialty hospitals in the city. ([images.assettype.com](https://images.assettype.com/outlookindia/2026-06-19/a1388inr/HR_2026.pdf?utm_source=openai#page=24))\n\nThe best choice depends on the **specialty, doctor, location, and insurance coverage**. What treatment or department are you looking for, and which part of Chennai?",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Apollo Hospitals",
+          "MGM Healthcare",
+          "Kauvery Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "images.assettype.com",
+          "url": "https://images.assettype.com/outlookindia/2026-06-19/a1388inr/HR_2026.pdf?utm_source=openai#page=24",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011438
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best hospital in Chennai",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Chennai is widely regarded as the healthcare capital of India, attracting patients from across the country and around the world. Because the \"best\" hospital depends heavily on your specific medical requirement, budget, and location, here is a breakdown of the top hospitals in Chennai by reputation, multi-specialty care, and specific specialties.\n\n---\n\n### **Top Multi-Specialty Hospitals**\n\n#### 1. **Apollo Hospitals (Greams Road)**\n* **Reputation:** The flagship branch of the Apollo Group and arguably the most internationally recognized private hospital in Chennai.\n* **Key Strengths:** Cardiology, cardiac surgery, neurosurgery, robotic surgery, and organ transplants.\n* **Best For:** Complex surgeries, tertiary care, and international patient services. \n* *(Note: Apollo also runs the dedicated **Apollo Proton Cancer Centre** in Thoraipakkam, which is South Asia’s first proton beam therapy center).*\n\n#### 2. **MGM Healthcare (Aminjikarai)**\n* **Reputation:** One of the most modern and technologically advanced tertiary-care hospitals in India.\n* **Key Strengths:** Heart and lung transplants, ECMO management, mechanical circulatory support, cardiology, and neurosciences. \n* **Best For:** Advanced cardiac care, end-stage heart/lung disease, and complex critical care.\n\n#### 3. **Gleneagles Health City (Perumbakkam)**\n* **Reputation:** A sprawling 45-acre facility renowned across Asia for multi-organ transplants.\n* **Key Strengths:** Liver transplants, kidney transplants, hepatobiliary sciences, gastroenterology, and minimally invasive surgery.\n* **Best For:** Organ transplant procedures and liver/digestive disorders.\n\n#### 4. **MIOT International (Manapakkam)**\n* **Reputation:** Originally founded as an orthopedics and trauma center, it has grown into a major multi-specialty hospital.\n* **Key Strengths:** Orthopedics, joint replacements, spine surgery, trauma/emergency care, and nephrology.\n* **Best For:** Bone and joint disorders, sports injuries, and road trauma.\n\n#### 5. **Kauvery Hospital (Alwarpet / Vadapalani)**\n* **Reputation:** Known for high patient satisfaction, ethical practices, and personalized clinical care.\n* **Key Strengths:** Cardiology, emergency care, vascular surgery, geriatric care, and pediatrics.\n* **Best For:** General and specialized family medical care, emergency response, and senior care.\n\n#### 6. **SIMS Hospital (Vadapalani)**\n* **Reputation:** A prominent multi-specialty institution in central Chennai with state-of-the-art infrastructure.\n* **Key Strengths:** Advanced cardiac care, neurosciences, orthopedics, and surgical gastroenterology.\n\n---\n\n### **Best Hospitals by Medical Specialty**\n\n* **Eye Care (Ophthalmology):**\n  * **Sankara Nethralaya (Nungambakkam):** World-renowned non-profit eye institute, considered among the best in Asia for complex retinal, corneal, and pediatric ophthalmic conditions.\n\n* **Cancer Care (Oncology):**\n  * **Cancer Institute (WIA), Adyar:** Premier non-profit comprehensive cancer center known for top-tier clinical expertise and subsidized/accessible care.\n  * **Apollo Proton Cancer Centre (Taramani / OMR):** Premier private cancer care facility equipped with cutting-edge radiation and proton therapy.\n\n* **Cardiology & Pediatric Heart Care:**\n  * **Madras Medical Mission (MMM, Mogappair):** Pioneering cardiac care institute, especially renowned for adult and pediatric cardiac surgery.\n  * **MGM Healthcare & Apollo (Greams Road):** Industry leaders in adult cardiac interventions and heart transplants.\n\n* **Orthopedics & Spine:**\n  * **MIOT International**\n  * **Soundarapandian Bone and Joint Hospital (Anna Nagar)**\n\n---\n\n### **How to Choose the Right One:**\n* **For Transplants (Heart/Lung/Liver):** Look primarily at **MGM Healthcare**, **Gleneagles**, or **Apollo**.\n* **For Eye Conditions:** Prioritize **Sankara Nethralaya**.\n* **For Insurance/Cashless Treatment:** Verify in advance whether your specific TPA/insurance provider has a cashless network agreement with the hospital.\n* **For Emergencies:** Proximity matters most; choose the nearest accredited tertiary hospital with a 24/7 dedicated trauma/cardiac team.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Apollo Hospitals",
+          "Apollo Proton Cancer Centre",
+          "MGM Healthcare",
+          "Gleneagles Health City",
+          "MIOT International",
+          "Kauvery Hospital",
+          "SIMS Hospital",
+          "Sankara Nethralaya",
+          "Madras Medical Mission",
+          "Soundarapandian Bone and Joint Hospital"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.006285
+    },
+    {
+      "promptIndex": 1,
+      "prompt": "Best hospital in Chennai",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "For a **general multispecialty hospital**, **Apollo Hospitals, Greams Road** is a strong all-around choice: it ranked first among Chennai hospitals in *The Week–Hansa Research Survey 2026* and is a large, established tertiary-care center.[9]\n\nThe best fit depends on the treatment: **Rela Hospital** or **Gleneagles Global Health City** for liver and organ transplants, and **Apollo Proton Cancer Centre** for proton therapy and cancer care.[1][4] For urgent or emergency care, choose a suitable nearby hospital rather than traveling across the city.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Apollo Hospitals",
+          "Rela Hospital",
+          "Apollo Proton Cancer Centre"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "us-uk.bookimed.com",
+          "url": "https://us-uk.bookimed.com/clinics/country=india/city=chennai/best/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apollohospitals.com",
+          "url": "https://www.apollohospitals.com/chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "medijourney.co.in",
+          "url": "https://www.medijourney.co.in/hospitals/india/chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "adotrip.com",
+          "url": "https://www.adotrip.com/medical-tourism/surgery/best-hospitals-in-chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "dtnext.in",
+          "url": "https://www.dtnext.in/news/tamilnadu/no-indian-hospital-in-global-top-100-cmc-vellore-tops-from-tn-in-newsweek-ranking",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "qurovo.com",
+          "url": "https://www.qurovo.com/hospitals/chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "starhealth.in",
+          "url": "https://www.starhealth.in/hospitals-info/top-hospitals-in-chennai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "medmonks.com",
+          "url": "https://medmonks.com/best-hospitals/india/chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apollohospitals.com",
+          "url": "https://www.apollohospitals.com/apollo-in-the-news/apollo-hospitals-ranked-among-indias-best-hospitals-in-the-week-hansa-research-survey-2026",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "vaidam.com",
+          "url": "https://www.vaidam.com/hospitals/bhr-with-stem/india/chennai?page",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00116
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top hospital near me in Chennai",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "For **general multispecialty care**, **Apollo Hospitals** is ranked among Chennai’s top hospitals; **MGM Healthcare, Kauvery Hospital, Sri Ramachandra Medical Centre, and MIOT International** are also highly ranked. ([theweek.in](https://www.theweek.in/magazine/theweek/cover/2026/11/21/the-week-hansa-research-survey-2026-a-look-at-indias-best-hospitals.amp.html?utm_source=openai))\n\nI can narrow it down to the **closest** option if you share your Chennai neighbourhood (for example, Adyar, T. Nagar, Anna Nagar, or OMR) and the type of care you need. If it’s an emergency, go to the nearest emergency department now.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Apollo Hospitals",
+          "MGM Healthcare",
+          "Kauvery Hospital",
+          "Sri Ramachandra Medical Centre",
+          "MIOT International"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "theweek.in",
+          "url": "https://www.theweek.in/magazine/theweek/cover/2026/11/21/the-week-hansa-research-survey-2026-a-look-at-indias-best-hospitals.amp.html?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011467
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top hospital near me in Chennai",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Chennai is often regarded as the healthcare capital of India, home to several world-class quaternary and multi-specialty hospitals. \n\nDepending on your specific area in Chennai and the medical care you need, the top-rated hospitals include:\n\n---\n\n### **1. Central Chennai**\n* **Apollo Hospital (Greams Road, Thousand Lights)**\n  * **Best for:** Cardiology, Oncology, Transplants, Neurosciences, and complex multi-specialty care.\n  * *Note:* The flagship branch and one of India’s most internationally recognized hospitals.\n* **MGM Healthcare (Aminjikarai / Nelson Manickam Road)**\n  * **Best for:** Heart & lung transplants, advanced cardiac care, critical care, and robotic surgery.\n* **Kauvery Hospital (Alwarpet)**\n  * **Best for:** Cardiology, Geriatrics, Gastroenterology, and general acute multi-specialty care.\n\n---\n\n### **2. West & South-West Chennai (Porur, Vadapalani, Manapakkam)**\n* **SIMS Hospital – SRM Institutes for Medical Science (Vadapalani)**\n  * **Best for:** Advanced orthopedic surgery, neurosciences, cardiology, and trauma care. Conveniently located right next to the metro station.\n* **MIOT International (Manapakkam)**\n  * **Best for:** Orthopedics, joint replacements, trauma, thoracic surgery, and organ transplants.\n* **Sri Ramachandra Medical Centre - SRMC (Porur)**\n  * **Best for:** Massive university teaching hospital offering high-end multi-specialty care across all branches at relatively affordable pricing.\n* **Dr. Rela Institute & Medical Centre (Chromepet)**\n  * **Best for:** Liver transplants, hepatobiliary diseases, and pediatric multi-specialty care.\n\n---\n\n### **3. South Chennai & OMR / ECR**\n* **Gleneagles HealthCity (Perumbakkam / OMR)**\n  * **Best for:** Multi-organ transplants (liver, kidney, heart), hepatology, and oncology.\n* **Apollo Proton Cancer Centre (Taramani / Thiruvanmiyur)**\n  * **Best for:** Dedicated precision cancer care and South Asia’s premier proton beam therapy centre.\n* **Apollo Speciality Hospital (OMR / Perungudi)**\n  * **Best for:** Multi-specialty care catering to the IT corridor/OMR area.\n\n---\n\n### **4. Renowned Single-Specialty Hospitals**\n* **Ophthalmology (Eye Care):** **Sankara Nethralaya** (College Road, Nungambakkam) – Widely considered one of the best eye hospitals in Asia.\n* **Oncology (Cancer):** **Cancer Institute (WIA)** (Adyar) – Historic, non-profit, pioneer institution for comprehensive oncology.\n\n---\n\n### **Quick Emergency Numbers:**\n* **Government Ambulance Service (Tamil Nadu):** **108**\n* **National Emergency Helpline:** **112**\n* **Apollo Emergency:** **1066**",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "MGM Healthcare",
+          "Kauvery Hospital",
+          "SIMS Hospital",
+          "MIOT International",
+          "Sri Ramachandra Medical Centre",
+          "Dr. Rela Institute & Medical Centre",
+          "Apollo Proton Cancer Centre",
+          "Apollo Speciality Hospital",
+          "Sankara Nethralaya"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.005308
+    },
+    {
+      "promptIndex": 2,
+      "prompt": "Top hospital near me in Chennai",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "For a **general multispecialty hospital**, Apollo Hospitals on Greams Road is a prominent option in central Chennai; other major choices include MIOT International in Manapakkam and MGM Healthcare in Aminjikarai.[1][8][9]\n\n“Near you” depends on your Chennai neighborhood, and the best choice also depends on the specialty. Share your **area or PIN code** and what care you need, and I can narrow it down. For a medical emergency, go to the nearest emergency department.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Apollo Hospitals",
+          "MIOT International",
+          "MGM Healthcare"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "apollohospitals.com",
+          "url": "https://www.apollohospitals.com/chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "hexahealth.com",
+          "url": "https://www.hexahealth.com/chennai/hospitals",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": "https://www.practo.com/chennai/hospitals",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "us-uk.bookimed.com",
+          "url": "https://us-uk.bookimed.com/clinics/country=india/city=chennai/best/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Chennai/Private-Hospitals/nct-10390288",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "drlogy.com",
+          "url": "https://www.drlogy.com/chennai/hospital",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "practo.com",
+          "url": "https://www.practo.com/chennai/hospitals/amp/h",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "vaidam.com",
+          "url": "https://www.vaidam.com/hospitals/india/chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "starhealth.in",
+          "url": "https://www.starhealth.in/hospitals-info/top-hospitals-in-chennai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "qualityhealth.in",
+          "url": "https://qualityhealth.in/nabh_hospitals_chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00112
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which hospital in Chennai has the best reviews and results",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one hospital that’s objectively “best” for every condition—and online reviews don’t measure treatment outcomes.\n\n- **Best by review score and volume:** **MGM Healthcare** is listed at 4.8/5 from about 21,000 Google reviews in a Chennai hospital comparison updated in October 2026. ([healthfinder.in](https://healthfinder.in/chennai/hospitals/?utm_source=openai))\n- **Strong overall options:** **Apollo, Kauvery, and MGM** were tied at the top of Outlook’s 2026 Chennai multispecialty ranking. Apollo was also ranked #2 among South India multispecialty hospitals in *The Week–Hansa* 2026 survey. These are rankings, not direct proof of better results for a particular treatment. ([images.assettype.com](https://images.assettype.com/outlookindia/2026-06-19/a1388inr/HR_2026.pdf?utm_source=openai#page=24))\n\n**If you want one starting point for general multispecialty care, compare Apollo and MGM**—but for a serious condition or surgery, the right specialist and that team’s experience with the specific procedure matter more than the hospital’s overall rating. Tell me the condition or specialty and your area of Chennai, and I can narrow it down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "MGM Healthcare"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/chennai/hospitals/?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "images.assettype.com",
+          "url": "https://images.assettype.com/outlookindia/2026-06-19/a1388inr/HR_2026.pdf?utm_source=openai#page=24",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.011485
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which hospital in Chennai has the best reviews and results",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Because \"best reviews and clinical results\" often depend on the specific medical condition or surgery you need, there isn’t just one single hospital that fits every situation. However, based on clinical outcomes, surgeon credentials, accreditation (JCI/NABH), and patient satisfaction ratings, Chennai’s top-tier hospitals are recognized as follows:\n\n---\n\n### 1. Overall Best & Highest Clinical Reputation: **Apollo Hospitals (Greams Road)**\n* **Reputation:** Consistently ranked as the **#1 hospital in Chennai** and among the top in India by national surveys (*The Week*, *India Today*).\n* **Best for:** Complex surgeries, cardiology, neurology, robotic surgeries, and multi-organ transplants.\n* **Why it excels:** As the flagship hospital of the Apollo Group, it attracts some of the country’s top senior surgeons. Their clinical outcomes for complex, high-risk cases are comparable to global benchmarks.\n* **Drawback:** Can feel very busy and bureaucratic, with longer waiting times.\n\n---\n\n### 2. Best for High Patient Satisfaction & Modern Infrastructure: **MGM Healthcare (Aminjikarai)**\n* **Reputation:** Among the highest-reviewed modern quaternary-care hospitals in the city.\n* **Best for:** Advanced heart & lung transplants, ECMO, mechanical circulatory support, and critical care.\n* **Why it excels:** Led by world-renowned specialists (such as Dr. K. R. Balakrishnan for heart/lung transplants), MGM is known for an ultra-modern facility, lower infection rates, and attentive nursing staff.\n\n---\n\n### 3. Best for Patient-Centric Care & Doctor Accessibility: **Kauvery Hospital (Alwarpet & Vadapalani)**\n* **Reputation:** Often receives the **best organic patient reviews** for bedside manner, transparent billing, and compassionate nursing care.\n* **Best for:** Cardiology, geriatrics, vascular surgery, gastroenterology, and emergency trauma.\n* **Why it excels:** If you prefer avoiding the impersonal, crowded environment of mega-hospitals, Kauvery strikes an excellent balance between multi-specialty technical capability and personalized attention.\n\n---\n\n### 4. Best for Liver & Multi-Organ Transplants: **Gleneagles Health City (Perumbakkam)**\n* **Reputation:** One of Asia’s largest organ-transplant centers.\n* **Best for:** Liver transplants, Hepato-Pancreato-Biliary (HPB) surgery, nephrology, and kidney transplants.\n* **Why it excels:** World-class success rates in pediatric and adult liver transplants, with specialized dedicated ICUs for transplant recovery.\n\n---\n\n### 5. Best for Orthopedics, Spine & Joint Replacement: **MIOT International (Manapakkam)**\n* **Reputation:** A pioneer in bone, joint, and trauma care in India.\n* **Best for:** Knee/hip replacements, complex fracture reconstruction, spine surgery, and thoracic care.\n* **Why it excels:** Infection control protocols in their laminar-flow operation theaters are top-tier, leading to very low revision surgery rates.\n\n---\n\n### Top Specialty-Specific Centers (World-Class)\nIf your need falls strictly into one of these specialties, these non-profit/specialty institutes outrank general hospitals:\n* **Eye Care (Ophthalmology):** **Sankara Nethralaya** — Universally regarded as one of the best eye hospitals in Asia.\n* **Affordable / Comprehensive Cancer Care:** **Cancer Institute (WIA), Adyar** (for trust and legacy) or **Apollo Proton Cancer Centre, Teynampet** (for the most advanced radiation therapy).\n\n---\n\n### Summary Recommendation\n* Choose **Apollo (Greams Road)** for rare, complex conditions and highest overall clinical expertise.\n* Choose **Kauvery Hospital** if you want the best patient experience, shorter wait times, and warm communication.\n* Choose **MGM Healthcare** for advanced heart/lung failure and modern quaternary care.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Apollo Hospitals",
+          "MGM Healthcare",
+          "Kauvery Hospital",
+          "Gleneagles Health City",
+          "MIOT International",
+          "Sankara Nethralaya",
+          "Apollo Proton Cancer Centre"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.006571
+    },
+    {
+      "promptIndex": 3,
+      "prompt": "Which hospital in Chennai has the best reviews and results",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one hospital that can be called “best” for every condition—and review scores don’t prove better clinical outcomes. **For a general multispecialty option, MGM Healthcare is a strong starting point:** a recent Chennai comparison lists it at 4.8/5 from about 21,000 Google reviews and identifies it as NABH-accredited.[4]\n\nOther highly reviewed options include **Apollo Hospital, Greams Road** (4.7/5 from more than 55,000 reviews) and **SIMS Hospitals** (4.7/5, with high patient sentiment in one comparison).[2][5] For a specialist need—such as cancer care, a transplant, maternity care, or pediatrics—the right hospital may differ.\n\nFor “results,” ask the relevant specialist for outcome data for **your specific diagnosis and procedure**, including complication and infection rates, and compare the doctor’s experience, accreditation, cost, and location. If you share the condition or treatment and your area of Chennai, I can narrow down the options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "MGM Healthcare"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "relainstitute.com",
+          "url": "https://www.relainstitute.com/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "locationreviewx.com",
+          "url": "https://www.locationreviewx.com/post/top-10-hospitals-in-chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "humanhealhealthcare.com",
+          "url": "https://humanhealhealthcare.com/hospitals-in-chennai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/chennai/hospitals/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "hospidio.com",
+          "url": "https://hospidio.com/best-hospitals-in-chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "medijourney.co.in",
+          "url": "https://www.medijourney.co.in/hospital/gleneagles-healthcity-chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/chennai/clinics/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "us-uk.bookimed.com",
+          "url": "https://us-uk.bookimed.com/clinics/country=india/city=chennai/best/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/chennai/hospitals/?page=2",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/hospital/desire-aesthetics-hospital/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00118
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a hospital cost in Chennai and which one is worth it",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "If you mean **the cost of treatment or a hospital stay**, there isn’t one standard price in Chennai—it depends mainly on the procedure, room type, doctor, and whether complications arise.\n\nFor a rough idea, published Chennai estimates put **normal delivery at around ₹40,000+, C-section at ₹70,000–₹2.5 lakh, one-knee replacement at ₹1.8–₹3.5 lakh, and angioplasty at ₹1–₹3.6 lakh**. Treat these as ballpark figures, not a quote; ask the hospital what’s included. ([nivabupa.com](https://www.nivabupa.com/health-insurance/chennai.html?utm_source=openai))\n\n**Which is worth it?** It depends on what care you need. For a complex condition, prioritize a hospital with a strong team for that specialty—not just a famous name. Apollo Chennai says it can provide an estimate after reviewing the diagnosis and proposed care; Kauvery is another multispecialty option in Chennai. ([apollohospitals.com](https://www.apollohospitals.com/chennai?utm_source=openai))\n\nBefore choosing, request a **written estimate** from two hospitals and check whether it includes the surgeon, tests, medicines, room/ICU, and follow-up. Also confirm your insurance’s cashless network.\n\nTell me **the treatment or diagnosis**, whether you have insurance, and your approximate budget, and I can narrow down the likely cost and options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "nivabupa.com",
+          "url": "https://www.nivabupa.com/health-insurance/chennai.html?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apollohospitals.com",
+          "url": "https://www.apollohospitals.com/chennai?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.021866
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a hospital cost in Chennai and which one is worth it",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "The cost of hospital treatment in Chennai depends heavily on the type of facility (premium corporate hospital vs. trust/charitable hospital) and the medical condition. Chennai is known as the \"Health Capital of India\" because it offers world-class medical care at 20% to 40% lower costs than cities like Mumbai or Delhi.\n\nHere is an overview of hospital costs in Chennai and a breakdown of which hospitals offer the best value depending on your needs.\n\n---\n\n### 1. General Hospital Costs in Chennai\n\n#### Room & Stay Rates (Per Day)\n* **General / Shared Ward:** ₹1,000 – ₹2,500\n* **Semi-Private Room (Twin Sharing):** ₹3,000 – ₹5,500\n* **Single Private / Deluxe Room:** ₹6,000 – ₹15,000+\n* **ICU / CCU Charges:** ₹15,000 – ₹45,000+ (includes monitoring and nursing; doctor visits are extra)\n\n#### Doctor & Consultation Fees\n* **General Physician:** ₹400 – ₹800\n* **Super-Specialist (Cardiologist, Neurologist, Oncologist):** ₹800 – ₹2,000\n\n#### Common Procedure & Surgery Cost Ranges\n* **Normal / C-Section Delivery:** ₹60,000 – ₹1,80,000\n* **Laparoscopic Surgery (Appendix, Gallbladder, Hernia):** ₹70,000 – ₹1,60,000\n* **Angioplasty (Single Stent):** ₹1,80,000 – ₹3,50,000\n* **Coronary Artery Bypass (CABG):** ₹2,50,000 – ₹5,50,000\n* **Total Knee / Hip Replacement (Single Joint):** ₹1,80,000 – ₹3,50,000\n* **Organ Transplants (Liver/Kidney):** ₹10,00,000 – ₹28,00,000\n\n---\n\n### 2. Which Hospital is \"Worth It\"?\n\nNo single hospital is best for everything. The right choice depends on the medical specialty, budget, and whether you are paying out-of-pocket or through health insurance.\n\n#### A. Best for Complex / Critical Cases (Premium Tier)\n* **Apollo Hospitals (Greams Road):**\n  * **Best for:** Complex surgeries, cardiology, oncology, neurosurgery, organ transplants.\n  * **Is it worth it?** Yes, if you face a high-risk or rare condition requiring top-tier surgical teams. It is among the most expensive in Chennai, but the clinical expertise is globally recognized.\n* **Gleneagles Health City (Perumbakkam):**\n  * **Best for:** Liver, kidney, and multi-organ transplants, HPB surgery.\n  * **Is it worth it?** Yes, especially for organ transplants and critical gastrointestinal issues where survival rates are top priorities.\n\n#### B. Best Balance of Quality & Cost (Mid-to-High Tier)\n* **Kauvery Hospital (Alwarpet / Vadapalani):**\n  * **Best for:** Cardiology, geriatrics, general surgery, emergency medicine.\n  * **Is it worth it?** Highly regarded for patient-centric care, transparent billing, and shorter waiting times than larger corporate giants.\n* **SIMS Hospital (Vadapalani):**\n  * **Best for:** Robotic surgery, orthopedics, neurosciences, IVF.\n  * **Is it worth it?** Modern infrastructure with pricing slightly lower than flagship Apollo, with excellent post-operative care.\n* **MIOT International (Manapakkam):**\n  * **Best for:** Orthopedics, joint replacement, trauma, thoracic surgery.\n  * **Is it worth it?** If you need bone, spine, or trauma care, MIOT has high surgical volumes and specialized infrastructure tailored for fast recovery.\n\n#### C. Best for Value, Affordability & Specific Specialties (Trust / Non-Profit)\n* **Madras Medical Mission (MMM, Mogappair):**\n  * **Best for:** Adult & pediatric cardiology, cardiac surgery, nephrology.\n  * **Is it worth it?** **Extremely high value.** It operates as a non-profit trust; cardiac bypass and pediatric heart procedures here cost significantly less than corporate chains, while offering equal or better clinical outcomes.\n* **Sri Ramachandra Medical Centre (SRMC, Porur):**\n  * **Best for:** Multispecialty care, obstetrics, high-risk pregnancies, trauma.\n  * **Is it worth it?** As a premier university teaching hospital, it provides university-subsidized rates in its general blocks and corporate-style care in its private wings.\n* **Sankara Nethralaya (College Road / Nungambakkam):**\n  * **Best for:** Eye care and ophthalmology.\n  * **Is it worth it?** Widely considered one of the best eye hospitals in Asia. Fixed, transparent packages with free/subsidized care for lower-income groups alongside a paid tier.\n* **Cancer Institute (WIA, Adyar):**\n  * **Best for:** Cancer treatments (oncology, radiation, chemotherapy).\n  * **Is it worth it?** A legendary non-profit cancer center that offers cutting-edge cancer protocols at nominal rates compared to corporate centers.\n\n---\n\n### How to Choose the Right One\n\n1. **Check Your Insurance Empanelment:** If you have private health insurance, verify whether the hospital is on your insurer's **cashless network** (Apollo, Kauvery, SIMS, and MIOT are on almost all major TPA networks).\n2. **Opt for Package Rates:** For planned procedures (like joint replacements, deliveries, or hernia repairs), always ask the hospital’s billing desk for a **comprehensive package quote** before admission.\n3. **Room Category Dictates the Entire Bill:** In Indian private hospitals, the room type you choose (General, Semi-Private, or Suite) usually scales the doctor’s visit charges, surgical fees, and OT charges proportionately. Choosing a semi-private or twin-sharing room can cut the final bill by 25–40% without compromising medical quality.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Apollo Hospitals",
+          "Gleneagles Health City",
+          "Kauvery Hospital",
+          "SIMS Hospital",
+          "MIOT International",
+          "Madras Medical Mission",
+          "Sri Ramachandra Medical Centre",
+          "Sankara Nethralaya"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.009338
+    },
+    {
+      "promptIndex": 4,
+      "prompt": "How much does a hospital cost in Chennai and which one is worth it",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "Hospital costs in Chennai vary widely by treatment: a consultation is typically ₹500–₹2,500, a private room roughly ₹3,000–₹15,000 per day, knee replacement about ₹1.8–₹4.5 lakh, and heart bypass around ₹2.5–₹6.25 lakh. These are planning estimates, not guaranteed quotes; room category, surgeon, implants, length of stay, and complications can change the bill.[6][7][8]\n\n**Which is worth it?** There isn’t one best hospital for every case. For a broad private-hospital shortlist, compare **Apollo, MIOT, MGM, Gleneagles, and SIMS** based on the exact department and treating doctor; available comparisons suggest MIOT, MGM, and SIMS can be competitively priced, while Apollo may suit complex multispecialty care.[1] If cost is the main concern, ask a government or teaching hospital about care, though these may be crowded.[3]\n\nBefore choosing, get **two or three written, itemised estimates for the same treatment** and check what each includes—especially implants, medicines, ICU, tests, and follow-up. Also confirm your insurance’s cashless eligibility and room limits.[4][7] If you share the treatment or diagnosis, budget, and whether you have insurance, I can narrow down the options.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": []
+      },
+      "citations": [
+        {
+          "domain": "hospidio.com",
+          "url": "https://hospidio.com/medical-travel/apollo-vs-miot-vs-gleneagles-vs-mgm-vs-sims-best-hospital-in-chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "snewsz.com",
+          "url": "https://snewsz.com/top-10-best-hospitals-in-chennai-2026-guide/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "neimhaans.in",
+          "url": "https://neimhaans.in/best-hospital-in-chennai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healyourtrip.com",
+          "url": "https://healyourtrip.com/hospitals-chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "premium-medical-hospitals.itamaljyothi.in",
+          "url": "https://premium-medical-hospitals.itamaljyothi.in/medical-tourism-in-chennai-treatment-costs-surgery-packages-top-hospitals/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "bajajfinserv.in",
+          "url": "https://www.bajajfinserv.in/insurance/health-insurance-in-chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "nivabupa.com",
+          "url": "https://www.nivabupa.com/health-insurance/chennai.html",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "justdial.com",
+          "url": "https://www.justdial.com/Chennai/Private-Hospitals/nct-10390288",
+          "channelType": "directory",
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apexhospital.mkneet.in",
+          "url": "https://apexhospital.mkneet.in/top-hospitals-in-chennai-best-hospitals-in-2026/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "maphospitals.com",
+          "url": "https://maphospitals.com/chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00121
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which hospital in Chennai should I trust",
+      "engine": "chatgpt",
+      "model": "gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one best hospital for every condition. **For a general starting point, Apollo Main Hospital on Greams Road and Kauvery Hospital in Alwarpet are reasonable established options**: Apollo reports recent JCI accreditation for its Chennai hospital, and Kauvery’s Mylapore hospital has a NABH certificate valid through April 2030. Accreditation is a useful quality signal, not a guarantee of a particular outcome. ([apollohospitals.com](https://www.apollohospitals.com/accreditations?utm_source=openai))\n\nThe **right specialist and team for the specific problem** matter more than the hospital’s name. Tell me what care is needed and which part of Chennai you’re in, and I can narrow it down. If this is an emergency, go to the nearest emergency department rather than crossing the city.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Kauvery Hospital"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "apollohospitals.com",
+          "url": "https://www.apollohospitals.com/accreditations?utm_source=openai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.01163
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which hospital in Chennai should I trust",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash",
+      "badge": "—",
+      "text": "Chennai is often called the healthcare capital of India, attracting patients from across the country and the world. Because it has many world-class, accredited hospitals (NABH and JCI), **the hospital you should trust most depends heavily on the specific medical condition, procedure, or specialty you need.**\n\nHere is a breakdown of the most reputable and trusted hospitals in Chennai based on their areas of excellence:\n\n---\n\n### 1. Premier Multi-Specialty Hospitals\n*Best for complex diagnoses, multi-organ conditions, and comprehensive tertiary care.*\n\n* **Apollo Hospitals (Greams Road)**\n  * **Why trust it:** Apollo’s flagship hospital is an internationally recognized institution with advanced infrastructure and some of the country’s most senior consultants.\n  * **Key Strengths:** Cardiology, oncology, neurology, critical care, and robotic surgery.\n* **MGM Healthcare (Aminjikarai)**\n  * **Why trust it:** Rapidly recognized as one of the best facilities in Asia for advanced cardiovascular and thoracic care, backed by modern infrastructure.\n  * **Key Strengths:** Heart & lung transplants, pediatric cardiology, neurosciences, and ECMO management.\n* **Kauvery Hospital (Alwarpet / Vadapalani)**\n  * **Why trust it:** Highly regarded locally for ethical medical practices, excellent patient communication, and strong clinical outcomes without aggressive over-commercialization.\n  * **Key Strengths:** Cardiology, vascular surgery, geriatrics, gastroenterology, and emergency care.\n* **Sri Ramachandra Medical Centre (SRMC, Porur)**\n  * **Why trust it:** A premier university teaching hospital with a massive campus, highly experienced academic doctors, and relatively moderate treatment costs compared to private corporate chains.\n  * **Key Strengths:** Multi-disciplinary medical and surgical specialties, rheumatology, and pediatric sub-specialties.\n\n---\n\n### 2. Renowned Specialty Centers of Excellence\n*If you are dealing with a specific condition, Chennai has several world-renowned institutions that specialize in single domains:*\n\n* **Liver Diseases & Organ Transplants:**\n  * **Dr. Rela Institute & Medical Centre (Chromepet):** Led by Prof. Mohamed Rela, this is one of the world’s leading centers for liver transplantation, pediatric hepatology, and complex hepatobiliary surgeries.\n  * **Gleneagles HealthCity (Perumbakkam):** A pioneer in multi-organ transplants (liver, kidney, pancreas).\n* **Orthopedics & Trauma:**\n  * **MIOT International (Manapakkam):** Known throughout South Asia for complex joint replacements, spinal surgeries, trauma care, and bone-infection management.\n* **Cardiac Sciences (Heart Care):**\n  * **Madras Medical Mission (MMM, Mogappair):** A non-profit trust known for outstanding clinical ethics in adult and pediatric cardiac surgery and cardiology.\n* **Eye Care (Ophthalmology):**\n  * **Sankara Nethralaya (College Road / Nungambakkam):** One of Asia’s premier non-profit ophthalmic institutions. For complex eye surgeries, vitreoretinal conditions, or cornea issues, it is the benchmark.\n* **Cancer Care (Oncology):**\n  * **Cancer Institute (WIA), Adyar:** A historic, highly respected non-profit cancer hospital known for affordable, evidence-based oncology.\n  * **Apollo Cancer Centre (Teynampet):** Top-tier private oncology facility equipped with advanced radiation tech (including Proton Beam Therapy).\n\n---\n\n### How to Choose the Right One for Your Situation\n\n1. **Match the Specialty:** For complex liver cases, look at Rela Institute; for eye issues, Sankara Nethralaya; for high-end heart transplants, MGM or Apollo.\n2. **Prioritize the Doctor Over the Brand:** In Chennai, many renowned surgeons consult at specific hospitals on certain days. Once you identify the specialist you need, check their primary surgical base.\n3. **Emergency vs. Planned Care:** If you are dealing with an emergency (stroke, heart attack, trauma), **distance and golden-hour response matter most**. Choose the nearest major multi-specialty center with a 24/7 cath lab and stroke unit rather than traveling across town.\n4. **Insurance & Approvals:** Check whether the hospital is in your insurer’s cashless network (or empanelled under your corporate policy or TPA).\n\n***\n\n*If you share the specific medical condition, department, or procedure you need care for, I can provide a more tailored recommendation of hospitals and top specialists.*",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Apollo Hospitals",
+          "MGM Healthcare",
+          "Kauvery Hospital",
+          "Sri Ramachandra Medical Centre",
+          "Dr. Rela Institute & Medical Centre",
+          "MIOT International",
+          "Madras Medical Mission",
+          "Sankara Nethralaya",
+          "Apollo Cancer Centre"
+        ]
+      },
+      "citations": [],
+      "costUsd": 0.006835
+    },
+    {
+      "promptIndex": 5,
+      "prompt": "Which hospital in Chennai should I trust",
+      "engine": "perplexity",
+      "model": "openai/gpt-6-luna",
+      "badge": "—",
+      "text": "There isn’t one hospital that’s right for every condition. For **general multispecialty or complex care**, Apollo Hospitals (Greams Road), MGM Healthcare, MIOT International, SIMS, and Sri Ramachandra Medical Centre are established Chennai options; the best fit depends on the specialty, doctor, location, insurance, and cost.[3][4][5]\n\nBefore a planned admission, check that the hospital and doctor handle your specific condition, verify current accreditation and insurance coverage, and ask for a written estimate. For an emergency, go to the nearest hospital with a 24-hour emergency department rather than traveling across the city.[5]\n\nIf you share the **medical issue, area of Chennai, and budget or insurance**, I can narrow this down.",
+      "analysis": {
+        "mentioned": false,
+        "position": null,
+        "competitorsMentioned": [
+          "Apollo Hospitals",
+          "MGM Healthcare",
+          "MIOT International",
+          "Sri Ramachandra Medical Centre"
+        ]
+      },
+      "citations": [
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/chennai/hospitals/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "locationreviewx.com",
+          "url": "https://www.locationreviewx.com/post/top-10-hospitals-in-chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "vaidam.com",
+          "url": "https://www.vaidam.com/hospitals/india/chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "kanagahospitals.com",
+          "url": "https://kanagahospitals.com/best-multispeciality-hospitals-in-chennai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "spiritofchennai.com",
+          "url": "https://spiritofchennai.com/best-hospitals-chennai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "edhacare.com",
+          "url": "https://www.edhacare.com/blogs/best-hospitals-in-chennai/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "us-uk.bookimed.com",
+          "url": "https://us-uk.bookimed.com/clinics/country=india/city=chennai/best/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "healthfinder.in",
+          "url": "https://healthfinder.in/chennai/hospitals/?page=2",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "impactguru.com",
+          "url": "https://www.impactguru.com/info/best-hospitals-in-tamil-nadu/",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        },
+        {
+          "domain": "apollohospitals.com",
+          "url": "https://www.apollohospitals.com/chennai",
+          "channelType": null,
+          "brandMentioned": null,
+          "competitorsMentioned": []
+        }
+      ],
+      "costUsd": 0.00115
+    }
+  ]
+}
