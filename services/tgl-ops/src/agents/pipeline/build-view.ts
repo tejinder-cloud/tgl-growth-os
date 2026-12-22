@@ -124,7 +124,8 @@ function areaDetail(a: ProductArea, today: string): string {
   const done = a.milestones.filter((m) => m.status === "done");
   return `<h2 class="band" id="${esc(a.key)}">${esc(a.name)} <small>${esc(a.status)}</small></h2>
 <div class="row two"><section class="panel"><h2>Where it stands <span class="count">${p.done} of ${p.total}</span></h2><p class="lead">${esc(a.what)}</p>${a.facts?.length ? `<ul class="facts">${a.facts.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}<p class="sub">Checked against the code and the database on ${esc(shortDay(a.checked))}.</p></section>
-<section class="panel"><h2>What is left <span class="count">${open.length}</span></h2><ul class="tasks">${open.map((m) => milestoneRow(m, today)).join("")}</ul><details><summary>${done.length} done</summary><ul class="tasks">${done.map((m) => milestoneRow(m, today)).join("")}</ul></details></section></div>`;
+<section class="panel"><h2>What is left <span class="count">${open.length}</span></h2><ul class="tasks">${open.map((m) => milestoneRow(m, today)).join("")}</ul></section></div>
+<section class="panel"><h2>Every build day <span class="count">${done.length} of ${a.milestones.length} done</span></h2><p class="lead">Every step in order, done and not done, so nothing is hidden.</p><ul class="tasks">${a.milestones.map((m) => milestoneRow(m, today)).join("")}</ul></section>`;
 }
 
 /**
