@@ -12,8 +12,8 @@ function main() {
 
   // 2. The page: one card per area at the top, a section for each below, anchors that match.
   const html = renderBuildMain(null, new Date("2026-11-30T11:00:00Z"));
-  for (const name of ["Outreach machine", "TrueVisible", "TrueLead (Falkan Media)"]) assert.ok(html.includes(`<b>${name}</b>`), `${name} card`);
-  for (const id of ["outreach", "truevisible", "truelead"]) {
+  for (const name of ["Outreach machine", "TrueVisible", "TrueVisible Pro", "TrueLead (Falkan Media)"]) assert.ok(html.includes(`<b>${name}</b>`), `${name} card`);
+  for (const id of ["outreach", "truevisible", "truevisible-pro", "truelead"]) {
     assert.ok(html.includes(`href="#${id}"`), `link to ${id}`);
     assert.ok(html.includes(`id="${id}"`), `section ${id}`);
   }

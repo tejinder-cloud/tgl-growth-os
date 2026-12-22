@@ -64,6 +64,34 @@ export const TRUEVISIBLE: ProductArea = {
   ],
 };
 
+export const TRUEVISIBLE_PRO: ProductArea = {
+  key: "truevisible-pro",
+  name: "TrueVisible Pro",
+  what: "Full SEO on top of AI visibility: technical, on-page and off-page SEO, with Google rank tracking. A separate project; its build days continue from TrueVisible's Day 33. No price set yet.",
+  status: "Building",
+  next: "Day 34: write the Pro spec and measure what keyword, ranking and backlink data costs per customer per month.",
+  checked: "2026-12-22",
+  milestones: [
+    { title: "Day 34: Pro spec, and the measured cost of SEO data per customer per month", status: "todo", owner: "Claude", note: "Data from DataForSEO is paid per lookup; approach borrowed from OpenSEO (MIT licence)" },
+    { title: "Day 35: Technical SEO: weekly crawl of the whole site (broken links, missing titles, pages Google can't index)", status: "todo", owner: "Claude", note: "No data cost; extends the existing site-health check" },
+    { title: "Day 36: Technical SEO: speed and mobile scores per page", status: "todo", owner: "Claude", note: "Google Lighthouse; no data cost" },
+    { title: "Day 37: Technical SEO tab, with fixes published to WordPress", status: "todo", owner: "Claude", note: "Reuses the WordPress publishing built on Days 28 and 29" },
+    { title: "Day 38: Google Search Console connection (clicks, impressions, queries)", status: "todo", owner: "Claude", note: "Needs Google's approval of the extra permission" },
+    { title: "Day 39: On-page SEO: keyword research", status: "todo", owner: "Claude", note: "Paid data; waits for the Day 34 cost" },
+    { title: "Day 40: Google rank tracking per keyword", status: "todo", owner: "Claude", note: "Paid data; waits for the Day 34 cost" },
+    { title: "Day 41: On-page SEO: a target keyword per page, with title and content rewrites", status: "todo", owner: "Claude" },
+    { title: "Day 42: Off-page SEO: backlink profile and the link gap against competitors", status: "todo", owner: "Claude", note: "Paid data; waits for the Day 34 cost" },
+    { title: "Day 43: Off-page SEO: listings and outreach drafts", status: "todo", owner: "Claude", note: "No paid links" },
+    { title: "Day 44: SEO in the weekly email and the monthly PDF", status: "todo", owner: "Claude" },
+    { title: "Day 45: Pro plan: price and checkout", status: "todo", owner: "You", note: "Price is decided in the company project, after the Day 34 cost" },
+    { title: "Day 46: Rehearsal with a test account", status: "todo", owner: "Claude" },
+  ],
+  facts: [
+    "Started as a project on 22 Dec 2026. Nothing is built yet.",
+    "No plan guarantees a Google ranking or a place in AI answers.",
+  ],
+};
+
 export const TRUELEAD: ProductArea = {
   key: "truelead",
   name: "TrueLead (Falkan Media)",
@@ -82,7 +110,7 @@ export const TRUELEAD: ProductArea = {
   facts: ["The method already runs for Navkiran Nursing Classes as a client service; the product itself is not built."],
 };
 
-export const OTHER_AREAS: ProductArea[] = [TRUEVISIBLE, TRUELEAD];
+export const OTHER_AREAS: ProductArea[] = [TRUEVISIBLE, TRUEVISIBLE_PRO, TRUELEAD];
 
 export function areaProgress(a: ProductArea): { done: number; total: number; percent: number } {
   const done = a.milestones.filter((m) => m.status === "done").length;

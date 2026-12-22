@@ -832,8 +832,18 @@ await t("site snapshot: meta read by attribute (content before name, single quot
   assert.equal(extractSite(`<html><head><meta property="og:description" content="OG only"></head><body></body></html>`, "u").description, "OG only");
 });
 await t("site evidence scraper strips style/script/noscript/svg, extracts schema.org & meta, caps at 4,000 chars, and contains 'Growth Lab' with no 'font-family'", async () => {
-  const site = await fetchSite("thegrowthlab.co.in");
-  assert.ok(site && site.ok, "fetchSite for thegrowthlab.co.in must succeed");
+  // A stored page, not the live website: this check used to fail whenever thegrowthlab.co.in was slow, down or
+  // refused the test runner, which blocked every PR (22 Dec 2026). What the scraper does to a page is what is tested.
+  const page = `<!doctype html><html><head><title>The Growth Lab</title><style>body{font-family:Georgia}</style>
+    <meta name="description" content="AI visibility by The Growth Lab">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"The Growth Lab"}</script>
+    <script>var x = "font-family";</script></head><body><noscript><p style="font-family:Arial">Enable JavaScript</p></noscript>
+    <svg><text style="font-family:Arial">icon</text></svg><h1>The Growth Lab</h1><p>${"Answer engine optimisation for Indian businesses. ".repeat(200)}</p></body></html>`;
+  const fakeFetch = (async () => new Response(page, { status: 200, headers: { "content-type": "text/html" } })) as unknown as typeof fetch;
+  const site = await fetchSite("thegrowthlab.co.in", fakeFetch);
+  assert.ok(site && site.ok, "fetchSite must succeed on a stored page");
+  const down = await fetchSite("thegrowthlab.co.in", (async () => { throw new Error("connect ETIMEDOUT"); }) as unknown as typeof fetch);
+  assert.ok(down && !down.ok && /ETIMEDOUT/.test(String(down.error)), "an unreachable site is reported, not thrown");
   assert.ok(site.text.includes("Growth Lab"), "Site text must contain 'Growth Lab'");
   assert.ok(!site.text.includes("font-family"), "Site text must not contain 'font-family'");
   assert.ok(site.text.length <= 4000, `Site text must be capped at 4000 characters, got ${site.text.length}`);
