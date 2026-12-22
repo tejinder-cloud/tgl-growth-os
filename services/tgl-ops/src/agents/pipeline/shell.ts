@@ -2,7 +2,7 @@
 // One frame for the private pages (25 Nov 2026): Overview, Outreach, Pipeline and Build share a centred column,
 // a header aligned to it, the same tabs (HQ first since 9 Dec 2026), and the same panel, table and pill styles. A page adds only its own CSS.
 
-export type Tab = "hq" | "overview" | "outreach" | "pipeline" | "build";
+export type Tab = "hq" | "overview" | "outreach" | "pipeline" | "build" | "truevisible";
 
 const TABS: { id: Tab; label: string; href: string }[] = [
   { id: "hq", label: "HQ", href: "/pipeline/hq" },
@@ -10,6 +10,7 @@ const TABS: { id: Tab; label: string; href: string }[] = [
   { id: "outreach", label: "Outreach", href: "/pipeline/outreach" },
   { id: "pipeline", label: "Pipeline", href: "/pipeline" },
   { id: "build", label: "Build", href: "/pipeline/build" },
+  { id: "truevisible", label: "TrueVisible", href: "/pipeline/truevisible" },
 ];
 
 export function esc(s: unknown): string {
