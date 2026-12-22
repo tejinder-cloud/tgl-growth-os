@@ -42,7 +42,7 @@ const LABOS = "https://www.getmylabos.com";
 
 export const HQ_BUILDS: HqBuild[] = [
   { name: "WhatsApp outreach", business: "The Growth Lab", href: "/pipeline/build", key: "tgl" },
-  { name: "TrueVisible", business: "The Growth Lab", href: "/pipeline/build", key: "truevisible" },
+  { name: "TrueVisible", business: "The Growth Lab", href: "/pipeline/truevisible", key: "truevisible" },
   { name: "Lead generation agency", business: "Falkan Media", href: "https://falkanmedia.com/builddashboard/", key: "falkan" },
   { name: "Outreach agents", business: "My LabOS", href: `${LABOS}/ops`, key: "mylabos_outreach" },
   { name: "Onboarding", business: "My LabOS", href: `${LABOS}/ops?project=onboarding`, key: "mylabos_onboarding" },
@@ -88,7 +88,7 @@ export const HQ_GROUPS: HqGroup[] = [
     lead: "What ChatGPT, Gemini and Perplexity say about a business.",
     links: [
       { name: "TrueVisible app", what: "The AI visibility dashboard, Google sign-in", href: "https://truevisible-app-production.up.railway.app", where: "TrueVisible app" },
-      { name: "Milestones", what: "On the build tracker", href: "/pipeline/build" },
+      { name: "Build room", what: "Every build day, agents, risks and costs", href: "/pipeline/truevisible" },
     ],
   },
   {

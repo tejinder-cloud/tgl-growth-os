@@ -9,6 +9,7 @@
 // GET /pipeline/live                Overview: the journey, needs you, problems, today's activity, money (?part=main: the refreshing part)
 // GET /pipeline/outreach            sent, next in line, waiting for WhatsApp, paused (?part=main)
 // GET /pipeline/build               the build tracker (?part=main)
+// GET /pipeline/truevisible         the TrueVisible build room
 // GET /pipeline/hq                  HQ: links to every dashboard, app and build board, and every brand's products
 // GET /pipeline/truesocial/:brand    a brand's TrueSocial (the same screen as Tejinder's own, with that brand's data)
 // POST /pipeline/truesocial/:brand/api/:tool  its tool calls, answered from that brand's rows only
@@ -148,6 +149,18 @@ pipelineRouter.get("/build", async (req: Request, res: Response) => {
   });
   const now = new Date();
   res.status(200).type("html").send(part ? renderBuildMain(view, now) : renderBuildPage(view, email, now));
+});
+
+// The TrueVisible build room (22 Dec 2026): TrueVisible only, day by day. Kept by hand in truevisible-room.ts.
+pipelineRouter.get("/truevisible", async (req: Request, res: Response) => {
+  noStore(res);
+  const email = signedIn(req);
+  if (!email) {
+    res.status(200).type("html").send(loginPage());
+    return;
+  }
+  const { renderTrueVisibleRoomPage } = await import("../agents/pipeline/truevisible-room-view.js");
+  res.status(200).type("html").send(renderTrueVisibleRoomPage(email));
 });
 
 // HQ: links to every dashboard, app and build board, with each build's progress (9 Dec 2026). A build source that

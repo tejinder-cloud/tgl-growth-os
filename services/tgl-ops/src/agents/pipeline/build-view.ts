@@ -106,7 +106,7 @@ function areasOverview(s: BuildSummary, plan: BuildPlan): string {
     // A parked area with only decisions made shows no progress bar: nothing of it is built.
     const built = a.milestones.some((m) => m.status === "done" && m.owner !== "You");
     const progress = built || a.status !== "Parked" ? `<b>${p.done} of ${p.total}</b> milestones done.` : `<b>Nothing built yet.</b> ${p.done} decisions made.`;
-    return `<li class="area"><div class="ahead"><b>${esc(a.name)}</b><span class="pill ${AREA_PILL[a.status] || ""}">${esc(a.status)}</span></div><span class="sub">${esc(a.what)}</span><i class="bar"><i style="width:${built || a.status !== "Parked" ? p.percent : 0}%"></i></i><span class="sub">${progress} Next: ${esc(a.next)}</span><a href="#${esc(a.key)}">See the detail</a></li>`;
+    return `<li class="area"><div class="ahead"><b>${esc(a.name)}</b><span class="pill ${AREA_PILL[a.status] || ""}">${esc(a.status)}</span></div><span class="sub">${esc(a.what)}</span><i class="bar"><i style="width:${built || a.status !== "Parked" ? p.percent : 0}%"></i></i><span class="sub">${progress} Next: ${esc(a.next)}</span><a href="${esc(a.room || `#${a.key}`)}">${a.room ? "Open the build room" : "See the detail"}</a></li>`;
   }).join("");
   return `<section class="panel areas-wrap"><h2>All areas</h2><p class="lead">Target: ${plan.target.clients} paying clients by ${esc(shortDay(plan.target.by))}. Every area below serves that number.</p><ul class="areas">${outreach}${others}</ul></section>`;
 }
@@ -124,8 +124,8 @@ function areaDetail(a: ProductArea, today: string): string {
   const done = a.milestones.filter((m) => m.status === "done");
   return `<h2 class="band" id="${esc(a.key)}">${esc(a.name)} <small>${esc(a.status)}</small></h2>
 <div class="row two"><section class="panel"><h2>Where it stands <span class="count">${p.done} of ${p.total}</span></h2><p class="lead">${esc(a.what)}</p>${a.facts?.length ? `<ul class="facts">${a.facts.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}<p class="sub">Checked against the code and the database on ${esc(shortDay(a.checked))}.</p></section>
-<section class="panel"><h2>What is left <span class="count">${open.length}</span></h2><ul class="tasks">${open.map((m) => milestoneRow(m, today)).join("")}</ul></section></div>
-<section class="panel"><h2>Every build day <span class="count">${done.length} of ${a.milestones.length} done</span></h2><p class="lead">Every step in order, done and not done, so nothing is hidden.</p><ul class="tasks">${a.milestones.map((m) => milestoneRow(m, today)).join("")}</ul></section>`;
+<section class="panel"><h2>What is left <span class="count">${open.length}</span></h2><ul class="tasks">${(a.room ? open.slice(0, 5) : open).map((m) => milestoneRow(m, today)).join("")}</ul>${a.room && open.length > 5 ? `<p class="foot">And ${open.length - 5} more, in the build room.</p>` : ""}</section></div>
+${a.room ? `<p class="foot"><a href="${esc(a.room)}"><b>Open the ${esc(a.name)} build room</b></a> for every build day, the agents, risks and costs.</p>` : `<section class="panel"><h2>Every build day <span class="count">${done.length} of ${a.milestones.length} done</span></h2><p class="lead">Every step in order, done and not done, so nothing is hidden.</p><ul class="tasks">${a.milestones.map((m) => milestoneRow(m, today)).join("")}</ul></section>`}`;
 }
 
 /**
