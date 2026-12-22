@@ -64,27 +64,55 @@ export const TRUEVISIBLE: ProductArea = {
   ],
 };
 
+export const TRUEVISIBLE_TEAM: ProductArea = {
+  key: "truevisible-team",
+  name: "TrueVisible: your AI AEO team",
+  what: "Makes Managed AEO a truly automated service: agents do the work on schedule, the customer sees what each agent did, and a person only sees flagged items and a spot-check sample. Build days continue from TrueVisible's Day 33.",
+  status: "Building",
+  next: "Day 34: the system watches itself, so a provider running out of credit or a check that stops is flagged the same day and keeps being flagged.",
+  checked: "2026-12-22",
+  milestones: [
+    { title: "Day 34: Self-monitoring: stopped checks and empty provider credit are flagged daily until fixed", status: "todo", owner: "Claude", note: "Gemini ran out of credit on 12 Dec and its checks stopped for 10 days" },
+    { title: "Day 35: Setups and 90-day plans go through on their own; only flagged ones and a spot-check sample reach a person", status: "todo", owner: "Claude", note: "The plan side is built but switched off (AEO_PLAN_REVIEW)" },
+    { title: "Day 36: Each week's plan items are drafted and published to WordPress on schedule", status: "todo", owner: "Claude", note: "Today a person clicks for each item" },
+    { title: "Day 37: An agent asks the customer for missing facts once, then fills them into the drafts", status: "todo", owner: "Claude", note: "Drafts with placeholders are still never published" },
+    { title: "Day 38: Did the fix work: each published page is tracked to whether AI now cites it", status: "todo", owner: "Claude" },
+    { title: "Day 39: The team on screen: named agents and a weekly feed of what each one did", status: "todo", owner: "Claude" },
+    { title: "Day 40: Ask your team: questions answered from the customer's own stored data", status: "todo", owner: "Claude" },
+    { title: "Day 41: Managed bought by self-serve checkout, with the agreement accepted online", status: "todo", owner: "Claude", note: "The agreement text needs Tejinder's approval first" },
+    { title: "Day 42: Alerts by email and WhatsApp (visibility drop, competitor overtakes, report ready)", status: "todo", owner: "Claude", note: "Was Day 25 in the first plan; not built" },
+    { title: "Day 43: Off-site agents: listing submissions and outreach messages prepared, a person does only the final step", status: "todo", owner: "Claude", note: "No paid links" },
+    { title: "Day 44: Google Business Profile connection", status: "todo", owner: "Claude", note: "Needs Google's approval of the extra permission" },
+    { title: "Day 45: Schema and llms.txt applied on WordPress; a path for sites that are not WordPress", status: "todo", owner: "Claude" },
+    { title: "Day 46: Rehearsal: one test brand runs a full month with no clicks from us", status: "todo", owner: "Claude" },
+  ],
+  facts: [
+    "Started as a project on 22 Dec 2026. Nothing in it is built yet; the agents it builds on are live.",
+    "Stays with a person: refunds, data-deletion requests, pricing, the Managed Plus monthly call, and a spot check of what agents publish.",
+  ],
+};
+
 export const TRUEVISIBLE_PRO: ProductArea = {
   key: "truevisible-pro",
   name: "TrueVisible Pro",
-  what: "Full SEO on top of AI visibility: technical, on-page and off-page SEO, with Google rank tracking. A separate project; its build days continue from TrueVisible's Day 33. No price set yet.",
+  what: "Full SEO on top of AI visibility: technical, on-page and off-page SEO, with Google rank tracking. A separate project; its build days follow the AI AEO team project, from Day 47. No price set yet.",
   status: "Building",
-  next: "Day 34: write the Pro spec and measure what keyword, ranking and backlink data costs per customer per month.",
+  next: "Day 47: write the Pro spec and measure what keyword, ranking and backlink data costs per customer per month.",
   checked: "2026-12-22",
   milestones: [
-    { title: "Day 34: Pro spec, and the measured cost of SEO data per customer per month", status: "todo", owner: "Claude", note: "Data from DataForSEO is paid per lookup; approach borrowed from OpenSEO (MIT licence)" },
-    { title: "Day 35: Technical SEO: weekly crawl of the whole site (broken links, missing titles, pages Google can't index)", status: "todo", owner: "Claude", note: "No data cost; extends the existing site-health check" },
-    { title: "Day 36: Technical SEO: speed and mobile scores per page", status: "todo", owner: "Claude", note: "Google Lighthouse; no data cost" },
-    { title: "Day 37: Technical SEO tab, with fixes published to WordPress", status: "todo", owner: "Claude", note: "Reuses the WordPress publishing built on Days 28 and 29" },
-    { title: "Day 38: Google Search Console connection (clicks, impressions, queries)", status: "todo", owner: "Claude", note: "Needs Google's approval of the extra permission" },
-    { title: "Day 39: On-page SEO: keyword research", status: "todo", owner: "Claude", note: "Paid data; waits for the Day 34 cost" },
-    { title: "Day 40: Google rank tracking per keyword", status: "todo", owner: "Claude", note: "Paid data; waits for the Day 34 cost" },
-    { title: "Day 41: On-page SEO: a target keyword per page, with title and content rewrites", status: "todo", owner: "Claude" },
-    { title: "Day 42: Off-page SEO: backlink profile and the link gap against competitors", status: "todo", owner: "Claude", note: "Paid data; waits for the Day 34 cost" },
-    { title: "Day 43: Off-page SEO: listings and outreach drafts", status: "todo", owner: "Claude", note: "No paid links" },
-    { title: "Day 44: SEO in the weekly email and the monthly PDF", status: "todo", owner: "Claude" },
-    { title: "Day 45: Pro plan: price and checkout", status: "todo", owner: "You", note: "Price is decided in the company project, after the Day 34 cost" },
-    { title: "Day 46: Rehearsal with a test account", status: "todo", owner: "Claude" },
+    { title: "Day 47: Pro spec, and the measured cost of SEO data per customer per month", status: "todo", owner: "Claude", note: "Data from DataForSEO is paid per lookup; approach borrowed from OpenSEO (MIT licence)" },
+    { title: "Day 48: Technical SEO: weekly crawl of the whole site (broken links, missing titles, pages Google can't index)", status: "todo", owner: "Claude", note: "No data cost; extends the existing site-health check" },
+    { title: "Day 49: Technical SEO: speed and mobile scores per page", status: "todo", owner: "Claude", note: "Google Lighthouse; no data cost" },
+    { title: "Day 50: Technical SEO tab, with fixes published to WordPress", status: "todo", owner: "Claude", note: "Reuses the WordPress publishing built on Days 28 and 29" },
+    { title: "Day 51: Google Search Console connection (clicks, impressions, queries)", status: "todo", owner: "Claude", note: "Needs Google's approval of the extra permission" },
+    { title: "Day 52: On-page SEO: keyword research", status: "todo", owner: "Claude", note: "Paid data; waits for the Day 47 cost" },
+    { title: "Day 53: Google rank tracking per keyword", status: "todo", owner: "Claude", note: "Paid data; waits for the Day 47 cost" },
+    { title: "Day 54: On-page SEO: a target keyword per page, with title and content rewrites", status: "todo", owner: "Claude" },
+    { title: "Day 55: Off-page SEO: backlink profile and the link gap against competitors", status: "todo", owner: "Claude", note: "Paid data; waits for the Day 47 cost" },
+    { title: "Day 56: Off-page SEO: listings and outreach drafts", status: "todo", owner: "Claude", note: "No paid links" },
+    { title: "Day 57: SEO in the weekly email and the monthly PDF", status: "todo", owner: "Claude" },
+    { title: "Day 58: Pro plan: price and checkout", status: "todo", owner: "You", note: "Price is decided in the company project, after the Day 47 cost" },
+    { title: "Day 59: Rehearsal with a test account", status: "todo", owner: "Claude" },
   ],
   facts: [
     "Started as a project on 22 Dec 2026. Nothing is built yet.",
@@ -110,7 +138,7 @@ export const TRUELEAD: ProductArea = {
   facts: ["The method already runs for Navkiran Nursing Classes as a client service; the product itself is not built."],
 };
 
-export const OTHER_AREAS: ProductArea[] = [TRUEVISIBLE, TRUEVISIBLE_PRO, TRUELEAD];
+export const OTHER_AREAS: ProductArea[] = [TRUEVISIBLE, TRUEVISIBLE_TEAM, TRUEVISIBLE_PRO, TRUELEAD];
 
 export function areaProgress(a: ProductArea): { done: number; total: number; percent: number } {
   const done = a.milestones.filter((m) => m.status === "done").length;
