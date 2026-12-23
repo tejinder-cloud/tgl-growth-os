@@ -2,5 +2,15 @@
   "date": "2026-12-23",
   "posted": false,
   "standupTs": "1797942600.617019",
-  "channel": "C0ASF13879Q"
+  "channel": "C0ASF13879Q",
+  "compiledAt": "2026-12-23T12:20:17.024Z",
+  "digestText": "Good evening. Brief for Wed 23 Dec.\n*Outreach:* 0 emails sent today, 0 replies. 2 businesses are in a sequence, 9 paused. Daily limit tomorrow: 25.\n*Money:* 0 audit requests, 0 calls booked, 0 proposals, 0 retainers, ₹0 invoiced. Today's spend was ₹70.31.\n*Needs you:*\n1. An AI provider has run out of credits: check the billing page of each AI provider → held first emails go out at the next hourly run, with nothing to resume.\nThat is the Daily Standup Digest for 2026-12-23, compiled at 17:50 IST.",
+  "synthesis": {
+    "model": "claude-sonnet-5-5",
+    "inputTokens": 3373,
+    "outputTokens": 498,
+    "totalCostUsd": 0.0176,
+    "costLine": "Standup compilation: 3373 input, 498 output (claude-sonnet-5-5) · Cost: $0.0176 USD"
+  },
+  "source": "cron"
 }
