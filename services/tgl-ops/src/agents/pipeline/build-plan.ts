@@ -1,6 +1,6 @@
 // services/tgl-ops/src/agents/pipeline/build-plan.ts
 // The TGL build plan shown at /pipeline/build. Finish line (Architect, 24 Nov 2026): WhatsApp outreach live by
-// 15 Dec 2026. A "day" is a block of work, not a calendar day (Architect, 25 Nov 2026): several can be finished
+// 20 Dec 2026 (moved from 15 Dec on 8 Dec while Meta App Review was still in progress). A "day" is a block of work, not a calendar day (Architect, 25 Nov 2026): several can be finished
 // in one sitting. Calendar dates appear only where someone else sets the pace (Meta) and on the go-live target.
 // Claude keeps this file current in each PR; Tejinder can edit it too. Only facts and his decisions.
 
@@ -44,7 +44,7 @@ export const BUILD_PLAN: BuildPlan = {
   title: "WhatsApp outreach build",
   goal: "Email and WhatsApp outreach both running on their own, so phone-only businesses are reached too.",
   start: "2026-11-24",
-  goLive: "2026-12-15",
+  goLive: "2026-12-20",
   totalDays: 22,
   phases: [
     { name: "Fix and widen", from: 1, to: 3 },
@@ -72,15 +72,15 @@ export const BUILD_PLAN: BuildPlan = {
     { day: 11, title: "WhatsApp first message, dry run: exact message per business on the Outreach page", owner: "Claude", status: "done", note: "Sending is locked until Meta approves the template." },
     { day: 14, title: "Inbound WhatsApp replies reach Slack and the pipeline; YES gets the one-page report", owner: "Claude", status: "done" },
     { day: 15, title: "Set the WhatsApp webhook: verify token and app secret in Railway, subscribe the app", owner: "You", status: "todo", note: "Claude gives the steps; after Meta approves." },
-    { day: 16, title: "Meta approves the app (Tech Provider)", owner: "Meta", status: "doing", date: "2026-12-08", note: "In review. Meta says most reviews finish within 20 days; the date is our planning guess." },
+    { day: 16, title: "Meta approves the app (Tech Provider)", owner: "Meta", status: "doing", date: "2026-12-15", note: "Still in review on 8 Dec. Meta says most reviews finish within 20 days, which runs to 15 Dec." },
     { day: 17, title: "Publish the app and connect 98720 09997 by coexistence", owner: "You", status: "todo", note: "After Meta approves. Not through the new-number flow." },
     { day: 18, title: "Submit template tgl_ai_visibility_first_touch", owner: "Claude", status: "todo" },
-    { day: 19, title: "Meta approves the template", owner: "Meta", status: "todo", date: "2026-12-13" },
+    { day: 19, title: "Meta approves the template", owner: "Meta", status: "todo", date: "2026-12-17" },
     { day: 20, title: "Test send to your own number, then approve the first batch", owner: "You", status: "todo" },
-    { day: 22, title: "First WhatsApp messages go to phone-only businesses", owner: "Claude", status: "todo", date: "2026-12-15" },
+    { day: 22, title: "First WhatsApp messages go to phone-only businesses", owner: "Claude", status: "todo", date: "2026-12-20" },
   ],
   risks: [
-    { kind: "Risk", what: "Meta App Review is slow or rejected", impact: "High", owner: "You", action: "Submitted and in review (25 Nov); Meta says most finish within 20 days. If Meta asks for changes, we answer the same day. If not approved by 10 Dec, the go-live date moves.", status: "Open" },
+    { kind: "Risk", what: "Meta App Review is slow or rejected", impact: "High", owner: "You", action: "Submitted and in review (25 Nov); Meta says most finish within 20 days. If Meta asks for changes, we answer the same day. Still in review on 8 Dec, so go-live moved from 15 Dec to 20 Dec.", status: "Open" },
     { kind: "Risk", what: "Resend's rules do not allow cold email", impact: "Medium", owner: "You", action: "Your decision: stay on Resend. Gmail sending is built and switched off; switching is one Railway setting.", status: "Watching" },
     { kind: "Issue", what: "{phone_only} approved businesses have only a phone number", impact: "Medium", owner: "Claude", action: "No cold calls. Their AI checks run in advance, 5 a day; WhatsApp reaches them once live.", status: "Open" },
     { kind: "Risk", what: "Gemini credits run out", impact: "Medium", owner: "You", action: "Rs 500 prepaid on 23 Nov. A failure holds sending and posts one line in alerts.", status: "Watching" },
@@ -90,6 +90,7 @@ export const BUILD_PLAN: BuildPlan = {
   decisions: [
     { date: "2026-11-26", what: "Target: 5 paying clients by 28 Feb 2027", why: "Every build day is judged by whether it moves this number." },
     { date: "2026-11-25", what: "A build day is a block of work, not a calendar day; several can be done in one sitting" },
+    { date: "2026-12-08", what: "WhatsApp go-live moved from 15 Dec to 20 Dec 2026", why: "Meta App Review was still in progress on 8 Dec; its 20-day window runs to 15 Dec, and setup after approval takes a few days." },
     { date: "2026-11-24", what: "Finish line: WhatsApp outreach live by 15 Dec 2026", why: "Phone-only businesses can only be reached on WhatsApp." },
     { date: "2026-11-24", what: "No cold calls. Phone-only businesses wait for WhatsApp" },
     { date: "2026-11-24", what: "Outreach starts at fit 65 (was 70)" },
