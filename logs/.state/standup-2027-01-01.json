@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
-  "posted": false,
-  "standupTs": "1798720200.851489",
+  "posted": true,
+  "standupTs": "1798806600.697149",
   "channel": "C0ASF13879Q",
   "compiledAt": "2027-01-01T12:20:17.918Z",
   "digestText": "Good evening. Brief for Fri 1 Jan.\n*Outreach:* 0 emails sent today, 0 replies. 2 businesses are in a sequence, 9 paused. Daily limit tomorrow: 35.\n*Money:* 0 audit requests, 0 calls booked, 0 proposals, 0 retainers, ₹0 invoiced. Today's spend was ₹64.84.\n*Needs you:*\n1. An AI provider has run out of credits: check the billing page of each AI provider → held first emails go out at the next hourly run, with nothing to resume.\nThat is the Daily Standup Digest for 2027-01-01, compiled at 17:50 IST.",
@@ -12,5 +12,7 @@
     "totalCostUsd": 0.0171,
     "costLine": "Standup compilation: 3418 input, 458 output (claude-sonnet-5-5) · Cost: $0.0171 USD"
   },
-  "source": "cron"
+  "source": "cron",
+  "postedAt": "2027-01-01T12:30:01.138Z",
+  "threadPromptTs": "1798806601.065039"
 }
